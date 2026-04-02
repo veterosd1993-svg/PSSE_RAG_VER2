@@ -1,0 +1,4 @@
+interface:
+  display_name: "PSS/E API Reference"
+  short_description: "Use the PSS/E API reference safely"
+  default_prompt: "Use $psse-api-reference to write or review PSS/E automation code against the local API reference."

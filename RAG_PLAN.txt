@@ -1,0 +1,90 @@
+# RAG PSS/E API cho Antigravity
+# Ngày tạo: 2026-03-03 (Revised)
+
+================================================================================
+## Mục tiêu
+================================================================================
+
+Tích hợp dữ liệu API.pdf (2000+ hàm psspy) trực tiếp vào Antigravity,
+để khi sinh code PSS/E, Antigravity tham chiếu API chính xác.
+
+Cách tiếp cận: KHÔNG CẦN RAG server riêng. Antigravity đã có sẵn các công cụ
+tìm kiếm (grep_search, view_file). Chỉ cần:
+  1. Parse PDF → markdown files có cấu trúc tốt
+  2. Tạo SKILL.md → hướng dẫn Antigravity sử dụng tài liệu
+  3. Tạo function index JSON → tra cứu nhanh
+
+================================================================================
+## Kiến trúc
+================================================================================
+
+  API.pdf → [build_reference.py] → reference/*.md + function_index.json
+                                 → SKILL.md (Antigravity skill)
+                                 → Antigravity dùng grep_search/view_file để tra cứu
+
+================================================================================
+## Các file cần tạo
+================================================================================
+
+1. build_reference.py    - Script parse PDF → markdown (chạy 1 lần)
+2. requirements.txt      - Chỉ cần pymupdf
+3. reference/             - Thư mục chứa markdown files theo category:
+     power_flow.md        - Hàm Power Flow (FNSL, FDNS, ...)
+     bus_data.md           - Hàm Bus Data (BUSINT, BUSDAT, ...)
+     branch_data.md        - Hàm Branch Data
+     load_data.md          - Hàm Load Data (LOAD_CHNG_4, ...)
+     machine_data.md       - Hàm Machine/Generator
+     dynamic_simulation.md - Hàm Dynamic Simulation
+     output_functions.md   - Hàm Output/Report
+     case_data.md          - Hàm Case/System Data
+     _all_functions.md     - Quick reference: tên + 1 dòng mô tả
+     function_index.json   - Index để tra cứu nhanh
+4. SKILL.md               - Antigravity skill definition
+
+================================================================================
+## Format mỗi hàm trong markdown
+================================================================================
+
+  ## FUNCTION_NAME
+  - Module: psspy
+  - Syntax: psspy.function_name(param1, param2, ...)
+  - Description: ...
+  - Parameters:
+    - param1 (int): ...
+    - param2 (str): ...
+  - Returns: ...
+  - Error Codes: ...
+  - Example: ...
+
+================================================================================
+## SKILL.md hướng dẫn Antigravity
+================================================================================
+
+  - Khi nào dùng: Mỗi khi viết code psspy, psse34, dyntools
+  - Cách tra cứu:
+    + grep_search trong function_index.json → tìm hàm theo tên
+    + grep_search trong reference/ → tìm hàm theo chức năng
+    + view_file → xem chi tiết hàm
+  - Quy tắc:
+    + KHÔNG BAO GIỜ sinh tên hàm psspy mà không kiểm tra reference
+    + LUÔN kiểm tra đúng signature và kiểu parameter
+    + Nếu không tìm thấy → thông báo user, không bịa ra
+
+================================================================================
+## Câu hỏi cần quyết định
+================================================================================
+
+Skill đặt ở đâu?
+  A) Project-level: c:\Users\nhanlp\Documents\GitHub\RAG_API_PSSE\
+     → Chỉ hoạt động khi mở project này
+  B) Global: c:\Users\nhanlp\.gemini\antigravity\skills\skills\psse-api-reference\
+     → Hoạt động ở mọi project
+
+================================================================================
+## Verification
+================================================================================
+
+1. Chạy build_reference.py → kiểm tra tạo đủ file markdown
+2. Kiểm tra function_index.json có ~2000+ entries
+3. grep_search thử tìm BUSINT, LOAD_CHNG_4, FNSL
+4. Yêu cầu Antigravity viết code PSS/E → kiểm tra skill kích hoạt đúng

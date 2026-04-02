@@ -1,0 +1,148 @@
+# RAG PSS/E API cho Antigravity
+
+## Bối cảnh & Mục tiêu
+
+File [API.pdf](file:///c:/Users/nhanlp/Documents/GitHub/RAG_API_PSSE/API.pdf) (~14MB) chứa hơn 2000 hàm `psspy` cho PSS/E. Mục tiêu: tích hợp trực tiếp vào **Antigravity** để khi sinh code PSS/E, tôi có thể tham chiếu API chính xác, tránh hallucination.
+
+## Cách tiếp cận
+
+Thay vì xây RAG server riêng, ta sẽ:
+1. **Parse API.pdf** → các file Markdown có cấu trúc tốt
+2. **Tạo custom Antigravity skill** → hướng dẫn tôi sử dụng tài liệu khi sinh code
+3. **Tạo function index** → file JSON để tra cứu nhanh hàm theo tên
+
+Antigravity đã có sẵn các công cụ tìm kiếm (`grep_search`, `find_by_name`, `view_file`) — chỉ cần dữ liệu ở dạng searchable text files là đủ.
+
+```mermaid
+graph LR
+    A[API.pdf] -->|build script| B[Markdown Reference Files]
+    B --> C[function_index.json]
+    B --> D[SKILL.md]
+    D --> E[Antigravity reads skill]
+    E -->|grep_search / view_file| B
+    E --> F[Accurate PSS/E code generation]
+```
+
+---
+
+## Proposed Changes
+
+### Component 1: PDF Parser & Build Script
+
+#### [NEW] [build_reference.py](file:///c:/Users/nhanlp/Documents/GitHub/RAG_API_PSSE/build_reference.py)
+
+Script một lần, chạy để chuyển [API.pdf](file:///c:/Users/nhanlp/Documents/GitHub/RAG_API_PSSE/API.pdf) → markdown files:
+
+- Dùng **PyMuPDF (fitz)** trích xuất text
+- Nhận diện từng hàm API dựa trên pattern cấu trúc
+- Tạo 1 file markdown cho mỗi **category** (Power Flow, Dynamic Simulation, Bus Data, etc.)
+- Tạo `function_index.json` — danh sách tất cả hàm
+
+#### [NEW] [requirements.txt](file:///c:/Users/nhanlp/Documents/GitHub/RAG_API_PSSE/requirements.txt)
+
+```
+pymupdf>=1.24.0
+```
+
+Chỉ cần 1 dependency duy nhất.
+
+---
+
+### Component 2: Structured Reference Files
+
+#### [NEW] [reference/](file:///c:/Users/nhanlp/Documents/GitHub/RAG_API_PSSE/reference/) (thư mục)
+
+Cấu trúc output:
+
+```
+reference/
+├── power_flow.md          # Các hàm Power Flow (FNSL, FDNS, ...)
+├── bus_data.md             # Các hàm Bus Data (BUSINT, BUSDAT, ...)
+├── branch_data.md          # Các hàm Branch Data
+├── load_data.md            # Các hàm Load Data (LOAD_CHNG_4, ...)
+├── machine_data.md         # Các hàm Machine/Generator Data
+├── dynamic_simulation.md   # Các hàm Dynamic Simulation
+├── output_functions.md     # Các hàm Output/Report
+├── case_data.md            # Các hàm Case/System Data
+├── ...                     # Các category khác
+└── _all_functions.md       # Quick reference: tên hàm + 1 dòng mô tả
+```
+
+Mỗi file có format:
+
+```markdown
+# Category Name
+
+## FUNCTION_NAME
+- **Module**: `psspy`
+- **Syntax**: `psspy.function_name(param1, param2, ...)`
+- **Description**: ...
+- **Parameters**:
+  - `param1` (int): ...
+  - `param2` (str): ...
+- **Returns**: ...
+- **Error Codes**: ...
+- **Example**: ...
+```
+
+#### [NEW] [reference/function_index.json](file:///c:/Users/nhanlp/Documents/GitHub/RAG_API_PSSE/reference/function_index.json)
+
+```json
+{
+  "BUSINT": {"file": "bus_data.md", "description": "Retrieve bus integer data"},
+  "BUSDAT": {"file": "bus_data.md", "description": "Retrieve bus real data"},
+  "FNSL":   {"file": "power_flow.md", "description": "Full Newton solution"},
+  ...
+}
+```
+
+---
+
+### Component 3: Antigravity Skill
+
+#### [NEW] [SKILL.md](file:///c:/Users/nhanlp/Documents/GitHub/RAG_API_PSSE/SKILL.md)
+
+```yaml
+---
+name: psse-api-reference
+description: |
+  PSS/E Python API reference for psspy module. Use this skill when
+  generating PSS/E automation code to ensure correct function names,
+  parameters, and syntax. ALWAYS reference this before writing psspy code.
+---
+```
+
+Nội dung SKILL.md sẽ hướng dẫn Antigravity:
+
+1. **Khi nào dùng**: Mỗi khi cần viết code sử dụng `psspy`, `psse34`, `dyntools`
+2. **Cách tra cứu**:
+   - Tìm hàm theo tên: `grep_search` trong `reference/function_index.json`
+   - Tìm hàm theo chức năng: `grep_search` trong thư mục `reference/`
+   - Xem chi tiết hàm: `view_file` file markdown tương ứng
+3. **Quy tắc bắt buộc**:
+   - KHÔNG BAO GIỜ sinh tên hàm psspy mà không kiểm tra trong reference
+   - LUÔN kiểm tra đúng signature và kiểu parameter
+   - Nếu không tìm thấy hàm → thông báo cho user thay vì bịa ra
+
+---
+
+## User Review Required
+
+> [!IMPORTANT]
+> **Vị trí cài đặt skill**: Skill có thể đặt tại:
+> - `c:\Users\nhanlp\Documents\GitHub\RAG_API_PSSE\` (project-level, chỉ dùng khi mở project này)
+> - `c:\Users\nhanlp\.gemini\antigravity\skills\skills\psse-api-reference\` (global, dùng ở mọi project)
+>
+> Bạn muốn đặt ở đâu?
+
+---
+
+## Verification Plan
+
+### Automated Tests
+1. Chạy `python build_reference.py` → kiểm tra tạo đủ file markdown
+2. Kiểm tra `function_index.json` có ~2000+ entries
+3. `grep_search` thử tìm `BUSINT`, `LOAD_CHNG_4`, `FNSL` trong reference files
+
+### Manual Verification
+- Mở một project PSS/E bất kỳ, yêu cầu Antigravity viết code và kiểm tra skill được kích hoạt, hàm chính xác

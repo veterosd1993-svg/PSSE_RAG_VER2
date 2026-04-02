@@ -1,0 +1,2326 @@
+# PSS/E API - All Functions Quick Reference
+
+Total functions: 2322
+
+- **A2TRMDCCHAR**: The two-terminal dc line data family of subsystem data retrieval APIs returns arrays of data for two
+- **A2TRMDCCONVCHAR**: The two-terminal dc line converter data family of subsystem data retrieval APIs returns arrays of da
+- **A2TRMDCCONVCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **A2TRMDCCONVCPLX**: Use this API to return an array of complex values for subsystem two-terminal dc line converters. Thi
+- **A2TRMDCCONVINT**: Use this API to return an array of integer values for subsystem two-terminal dc line converters. Thi
+- **A2TRMDCCONVREAL**: Use this API to return an array of real values for subsystem two-terminal dc line converters. This A
+- **A2TRMDCCONVTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **A2TRMDCCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **A2TRMDCCPLX**: Use this API to return an array of complex values for subsystem two-terminal dc lines. This API rout
+- **A2TRMDCINT**: Use this API to return an array of integer values for subsystem two-terminal dc lines. This API rout
+- **A2TRMDCREAL**: Use this API to return an array of real values for subsystem two-terminal dc lines. This API routine
+- **A2TRMDCTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **AAREACHAR**: The area data family of subsystem data retrieval APIs returns arrays of data for areas in a specifie
+- **AAREACOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AAREACPLX**: Use this API to return an array of complex values for subsystem areas. This API routine was first in
+- **AAREAINT**: Use this API to return an array of integer values for subsystem areas. This API routine was first in
+- **AAREAREAL**: Use this API to return an array of real values for subsystem areas. This API routine was first intro
+- **AAREATYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **ABRNCHAR**: The branch data family of subsystem data retrieval APIs returns arrays of data for two-terminal ac b
+- **ABRNCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **ABRNCPLX**: Use this API to return an array of complex values for subsystem branches. This API routine was first
+- **ABRNINT**: Use this API to return an array of integer values for subsystem branches. This API routine was first
+- **ABRNREAL**: Use this API to return an array of real values for subsystem branches. This API routine was first in
+- **ABRNTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **ABUSCHAR**: The bus data family of subsystem data retrieval APIs returns arrays of data for buses in a specified
+- **ABUSCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **ABUSCPLX**: Use this API to return an array of complex values for subsystem buses. This API routine was first in
+- **ABUSINT**: Use this API to return an array of integer values for subsystem buses. This API routine was first in
+- **ABUSREAL**: Use this API to return an array of real values for subsystem buses. This API routine was first intro
+- **ABUSTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **ACCC**: This section describes the API routines corresponding to the operational functions of the PSS®E Powe
+- **ACCC_2**: This API routine is obsolete. It has been replaced by the API routine  accc_with_dsp_3 . Use this AP
+- **ACCC_MULTIPLE_MERGE**: Use this API to merge a number of AC contingency solution files (acc files) into one acc file. The a
+- **ACCC_MULTIPLE_RUN_REPORT**: This API routine is obsolete. It has been replaced by the API routine  accc_multiple_run_report_2 . 
+- **ACCC_MULTIPLE_RUN_REPORT_2**: Use this API to report the results of up to twenty two executions of the AC Contingency Calculation 
+- **ACCC_PARALLEL**: This API routine is obsolete. It has been replaced by the API routine  accc_parallel_2 . Use this AP
+- **ACCC_PARALLEL_2**: Use this API routine to run the second release of the parallel implementation of the AC contingency 
+- **ACCC_SINGLE_RUN_REPORT**: This API routine is obsolete. It has been replaced by the API routine  accc_single_run_report_2 . Us
+- **ACCC_SINGLE_RUN_REPORT_2**: This API routine is obsolete. It has been replaced by the API routine  accc_single_run_report_3 . Th
+- **ACCC_SINGLE_RUN_REPORT_3**: This API routine is obsolete. It has been replaced by the API routine  accc_single_run_report_4 . Th
+- **ACCC_SINGLE_RUN_REPORT_4**: This API routine is obsolete. It has been replaced by the API routine  accc_single_run_report_5 . Th
+- **ACCC_SINGLE_RUN_REPORT_5**: This API routine is obsolete. It has been replaced by the API routine  accc_single_run_report_6 . Th
+- **ACCC_SINGLE_RUN_REPORT_6**: This API is the sixth release of the AC Contingency Report function. Use this API to report the resu
+- **ACCC_TRIP_COR**: This API routine is obsolete. It has been replaced by the API routine  accc_trip_cor_2 . Use this AP
+- **ACCC_TRIP_COR_2**: This API routine is obsolete. It has been replaced by the API routine  accc_trip_cor_3 . This API is
+- **ACCC_TRIP_COR_3**: This API is the third release of the function to run AC contingency analysis with tripping simulatio
+- **ACCC_WITH_COR**: This API routine is obsolete. It has been replaced by the API routine  accc_with_cor_2 . Use this AP
+- **ACCC_WITH_COR_2**: This API routine is obsolete. It has been replaced by the API routine  accc_with_cor_3 . This API is
+- **ACCC_WITH_COR_3**: This API is the third release of function to run AC contingency analysis with corrective actions. Co
+- **ACCC_WITH_DSP**: This API routine is obsolete. It has been replaced by the API routine  accc_with_dsp_2 . Use this AP
+- **ACCC_WITH_DSP_2**: This API routine is obsolete. It has been replaced by the API routine  accc_with_dsp_3 . Use this AP
+- **ACCC_WITH_DSP_3**: Use this API to run the second release of AC contingency calculation function (ACCC, ACCC_WITH_DSP).
+- **ACCC_WITH_TRIP**: This API routine is obsolete. It has been replaced by the API routine  accc_with_trip_2 . Use this A
+- **ACCC_WITH_TRIP_2**: Use this API to run the second version of AC contingency calculation function with a post-contingenc
+- **ACCC_WITH_TRIP_PARALLEL**: Use this API to run the parallel version of AC contingency calculation function with a post-continge
+- **ACCDEFAULTS**: These API routines are recordable and perform system analysis functions. Use this function to enter 
+- **ACCONTBYCONT**: Use this function to generate an AC contingency report by contingency options This API routine was f
+- **ACCONTBYMONEL**: Use this function to generate an AC contingency report by monitored elements This API routine was fi
+- **ACCOR**: This API routine is obsolete. It has been replaced by the API routine  accor_2 . Use this API to app
+- **ACCOR_2**: This API routine is obsolete. It has been replaced by the API routine  accor_3 . This API is the sec
+- **ACCOR_3**: This API is the third release of corrective action function. Use this API to specify voltage limits 
+- **ACCSOLVE**: Use this function to run the AC contingency analysis solution with the specified calculation options
+- **ACLFDC**: Use this function to execute an AC load flow solution using the Fast Decoupled Method and the specif
+- **ACLFNS**: Use this function to execute an AC load flow solution using the Full Newton Method and the specified
+- **ACSOLVE_LFD**: Use this function to execute an AC load flow solution using the Fast Decoupled Method. This API rout
+- **ACSOLVE_LFN**: Use this function to execute an AC load flow solution using the Full Newton Method. This API routine
+- **ACTIVITYACCONT**: Use this function to initiate or startup the ACCONT Activities. This function sets up the memory all
+- **ACTIVITYMUST**: Use this function to initiate or startup the PSSE MUST module Activities. This function sets up the 
+- **ACTRANSFERLIMITSTUDY**: Use this function to execute an AC Study Transfer. This API routine was first introduced in release 
+- **ADDMODELLIBRARY**: Dynamic Simulation Operation contains API routines that deals with general operations of dynamics si
+- **ADDTRANSACTION**: Use this function to add any transaction for dispatch analysis. This API routine was first introduce
+- **ADD_CCT2DCO_MODEL**: Use this API to add an "other" type model attached to a 2-terminal dc line. If another model exists,
+- **ADD_CCT2WTD_MODEL**: Use this API to add a 2-winding transformer device model to the specified 2-winding transformer. If 
+- **ADD_CCT3WTD_MODEL**: Use this API to add a 3-winding transformer device model to the specified 3-winding transformer. If 
+- **ADD_CCTBRND_MODEL**: Use this API to add a branch device model to the specified branch. If a model already exists at the 
+- **ADD_CCTBRNO_MODEL**: Use this API to add a branch "other" model to the specified branch. If a model already exists at the
+- **ADD_CCTBUSO_MODEL**: Use this API to add an "other" type model attached to a bus. If another model exists, it is replaced
+- **ADD_CCTMCNO_MODEL**: Use this API to add a machine other model to the specified machine. If another model exists, it is r
+- **ADD_CCTMCNP_MODEL**: Use this API to add a machine protection model to the specified machine. If another model exists, it
+- **ADD_CCTMSCO_MODEL**: Use this API to add a miscellaneous "other" type model with the specified model instance. If another
+- **ADD_CCTSWSO_MODEL**: This API routine is obsolete. It has been replaced by the API routine  add_cctswso_model_2 . Use thi
+- **ADD_CCTSWSO_MODEL_2**: Use this API to add a switched shunt "other" model to the specified bus. If a model already exists a
+- **ADD_DETAILS_TO_OPF_LOG**: Use this API to specify or return the value of the OPF solution option to add details of the sensiti
+- **ADD_FACTS_DEVICE_MODEL**: Use this API to add a FACTS device model to the specified FACTS device. If a model already exists at
+- **ADD_FCTSAUXSIGNAL_MODEL**: Auxiliary Signal Model APIs handle the models that inject supplementary signals into dc lines and FA
+- **ADD_INDMAC_MODEL**: Use this API to add an induction machine model to a specified machine. If a model of the designated 
+- **ADD_LOADC_MODEL**: Use this API to add a load component model of a designated type to a specified load or subsystem. If
+- **ADD_LOAD_MODEL**: Use this API to add a load related model of a designated type to a specified load or subsystem. If a
+- **ADD_MTDCAUXSIGNAL_MODEL**: Use this API to add a multi-terminal dc line auxiliary signal model at the specified auxiliary signa
+- **ADD_MTDCLINE_MODEL**: Use this API to add a multi-terminal dc line model to the specified multi-terminal dc line. If a mod
+- **ADD_PLANT_MODEL**: Use this API to add a plant related model of a designated type to a specified machine. If a model of
+- **ADD_RELAY_MODEL**: Use this API to add a line relay model in the designated relay slot of the from bus end of a specifi
+- **ADD_SWSHUNT_MODEL**: This API routine is obsolete. It has been replaced by the API routine  add_swshunt_model_2 . Use thi
+- **ADD_SWSHUNT_MODEL_2**: Use this API to add a switched shunt model to the specified switched shunt device. If a model alread
+- **ADD_TTDCAUXSIGNAL_MODEL**: Use this API to add a two-terminal dc line auxiliary signal model at the specified injection point o
+- **ADD_TTDCLINE_MODEL**: Use this API to add a two-terminal dc line model to the specified two-terminal dc line. If a model a
+- **ADD_VSDCAUXSIGNAL_MODEL**: Use this API to add a VSC dc line auxiliary signal model at the specified injection point of the des
+- **ADD_VSDCLINE_MODEL**: Use this API to add a VSC dc line model to the specified VSC dc line. If a model already exists at t
+- **ADD_WIND_MODEL**: Use this API to add a renewable related model of a designated type to a specified renewable machine.
+- **AFACTSBUSCHAR**: The FACTS device bus data family of subsystem data retrieval APIs returns arrays of data for buses t
+- **AFACTSBUSCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AFACTSBUSCPLX**: Use this API to return an array of complex values for subsystem FACTS device buses. This API routine
+- **AFACTSBUSINT**: Use this API to return an array of integer values for subsystem FACTS device buses. This API routine
+- **AFACTSBUSREAL**: Use this API to return an array of real values for subsystem FACTS device buses. This API routine wa
+- **AFACTSBUSTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **AFACTSCHAR**: The FACTS device data family of subsystem data retrieval APIs returns arrays of data for FACTS devic
+- **AFACTSCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AFACTSCPLX**: Use this API to return an array of complex values for subsystem FACTS devices. This API routine was 
+- **AFACTSINT**: Use this API to return an array of integer values for subsystem FACTS devices. This API routine was 
+- **AFACTSREAL**: Use this API to return an array of real values for subsystem FACTS devices. This API routine was fir
+- **AFACTSTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **AFLOWCHAR**: The branch flow data family of subsystem data retrieval APIs returns arrays of loading data for ac b
+- **AFLOWCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AFLOWCPLX**: Use this API to return an array of complex values for subsystem branches. This API routine was first
+- **AFLOWINT**: Use this API to return an array of integer values for subsystem branches. This API routine was first
+- **AFLOWREAL**: Use this API to return an array of real values for subsystem branches. This API routine was first in
+- **AFLOWTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **AFXSHNTBUSCHAR**: The fixed shunt bus data family of subsystem data retrieval APIs returns arrays of data for buses in
+- **AFXSHNTBUSCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AFXSHNTBUSCPLX**: Use this API to return an array of complex values for subsystem buses. This API routine was first in
+- **AFXSHNTBUSINT**: Use this API to return an array of integer values for subsystem buses. This API routine was first in
+- **AFXSHNTBUSREAL**: Use this API to return an array of real values for subsystem buses. This API routine was first intro
+- **AFXSHNTBUSTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **AFXSHUNTCHAR**: The fixed shunt data family of subsystem data retrieval APIs returns arrays of data for fixed bus sh
+- **AFXSHUNTCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AFXSHUNTCPLX**: Use this API to return an array of complex values for subsystem fixed shunts. This API routine was f
+- **AFXSHUNTINT**: Use this API to return an array of integer values for subsystem fixed shunts. This API routine was f
+- **AFXSHUNTREAL**: Use this API to return an array of real values for subsystem fixed shunts. This API routine was firs
+- **AFXSHUNTTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **AGENBUSCHAR**: The plant bus data family of subsystem data retrieval APIs returns arrays of data for buses in a spe
+- **AGENBUSCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AGENBUSCPLX**: Use this API to return an array of complex values for subsystem buses. This API routine was first in
+- **AGENBUSINT**: Use this API to return an array of integer values for subsystem buses. This API routine was first in
+- **AGENBUSREAL**: Use this API to return an array of real values for subsystem buses. This API routine was first intro
+- **AGENBUSTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **AINDMACBUSCHAR**: The induction machine bus data family of subsystem data retrieval API routines returns arrays of dat
+- **AINDMACBUSCOUNT**: Use this API routine to obtain the number of array entries required to accommodate the data to be re
+- **AINDMACBUSCPLX**: Use this API routine to return an array of complex values for subsystem buses. This API routine was 
+- **AINDMACBUSINT**: Use this API routine to return an array of integer values for subsystem buses. This API routine was 
+- **AINDMACBUSREAL**: Use this API routine to return an array of real values for subsystem buses. This API routine was fir
+- **AINDMACBUSTYPES**: Use this API routine to return an array of character values indicating the data types corresponding 
+- **AINDMACCHAR**: The induction machine data family of subsystem data retrieval API routines returns arrays of data fo
+- **AINDMACCOUNT**: Use this API routine to obtain the number of array entries required to accommodate the data to be re
+- **AINDMACCPLX**: Use this API routine to return an array of complex values for subsystem induction machines. This API
+- **AINDMACINT**: Use this API routine to return an array of integer values for subsystem induction machines. This API
+- **AINDMACREAL**: Use this API routine to return an array of real values for subsystem induction machines. This API ro
+- **AINDMACTYPES**: Use this API routine to return an array of character values indicating the data types corresponding 
+- **ALERT_OUTPUT**: Use this API to specify the alert device. This API routine was first introduced in release 30.0.0.
+- **ALLOW_PSSUSERPF**: Use this API to specify or return the option to allow or disallow the loading or use of the Powerflo
+- **ALOADCHAR**: The load data family of subsystem data retrieval APIs returns arrays of data for loads in a specifie
+- **ALOADCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **ALOADCPLX**: Use this API to return an array of complex values for subsystem loads. This API routine was first in
+- **ALOADINT**: Use this API to return an array of integer values for subsystem loads. This API routine was first in
+- **ALOADREAL**: Use this API to return an array of real values for subsystem loads. This API routine was first intro
+- **ALOADTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **ALODBUSCHAR**: The load bus data family of subsystem data retrieval APIs returns arrays of data for buses in a spec
+- **ALODBUSCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **ALODBUSCPLX**: Use this API to return an array of complex values for subsystem buses. This API routine was first in
+- **ALODBUSINT**: Use this API to return an array of integer values for subsystem buses. This API routine was first in
+- **ALODBUSREAL**: Use this API to return an array of real values for subsystem buses. This API routine was first intro
+- **ALODBUSTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **ALPH**: Use this API to print an alphabetically sorted table of all buses in a specified subsystem of the wo
+- **AMACHCHAR**: The machine data family of subsystem data retrieval APIs returns arrays of data for machines in a sp
+- **AMACHCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AMACHCPLX**: Use this API to return an array of complex values for subsystem machines. This API routine was first
+- **AMACHINT**: Use this API to return an array of integer values for subsystem machines. This API routine was first
+- **AMACHREAL**: Use this API to return an array of real values for subsystem machines. This API routine was first in
+- **AMACHTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **AMULTITRMDCCHAR**: The multi-terminal dc line data family of subsystem data retrieval APIs returns arrays of data for m
+- **AMULTITRMDCCONVCHAR**: The multi-terminal dc line converter data family of subsystem data retrieval APIs returns arrays of 
+- **AMULTITRMDCCONVCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AMULTITRMDCCONVCPLX**: Use this API to return an array of complex values for subsystem multi-terminal dc line converters. T
+- **AMULTITRMDCCONVINT**: Use this API to return an array of integer values for subsystem multi-terminal dc line converters. T
+- **AMULTITRMDCCONVREAL**: Use this API to return an array of real values for subsystem multi-terminal dc line converters. This
+- **AMULTITRMDCCONVTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **AMULTITRMDCCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AMULTITRMDCCPLX**: Use this API to return an array of complex values for subsystem multi-terminal dc lines. This API ro
+- **AMULTITRMDCINT**: Use this API to return an array of integer values for subsystem multi-terminal dc lines. This API ro
+- **AMULTITRMDCREAL**: Use this API to return an array of real values for subsystem multi-terminal dc lines. This API routi
+- **AMULTITRMDCTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **ANODECHAR**: The substation node data family of subsystem data retrieval APIs returns arrays of data for substati
+- **ANODECOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **ANODEINT**: Use this API to return an array of integer values for subsystem substation nodes. This API routine w
+- **ANODEREAL**: Use this API to return an array of real values for subsystem substation nodes. This API routine was 
+- **ANODETYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **ANSI**: This API routine is obsolete. It has been replaced by the API routine  ansi_2 . Use this API to calc
+- **ANSI_2**: This API routine is obsolete. It has been replaced by the API routine  ansi_3 . This API routine exe
+- **ANSI_3**: This API routine executes the third release of the ANSI fault calculation function. Use this API rou
+- **AOWNERCHAR**: The owner data family of subsystem data retrieval APIs returns arrays of data for owners in a specif
+- **AOWNERCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AOWNERCPLX**: Use this API to return an array of complex values for subsystem owners. This API routine was first i
+- **AOWNERINT**: Use this API to return an array of integer values for subsystem owners. This API routine was first i
+- **AOWNERREAL**: Use this API to return an array of real values for subsystem owners. This API routine was first intr
+- **AOWNERTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **APPEND_ACCC**: Use this API to replicate system conditions of a contingency case solution, as contained in a design
+- **APPLYSINGLECONT**: Use this function to modify the case by applying a single contingency. This API routine was first in
+- **APPLY_ALTERNATE_STEP_SIZE**: Use this API to specify or return the value of the OPF solution option for applying an alternate lam
+- **APPLY_AUTOMATIC_SCALING**: Use this API to specify or return the value of the OPF solution option to apply automatic scaling of
+- **APPLY_VAR_LIMITS**: Use this API to specify or return the option for the default VAR limits setting; either apply automa
+- **AREA**: This API routine is obsolete. It has been replaced by the API routine  area_2 . Use this API to tabu
+- **AREABUBBLE**: Use this function to update values for the Area Bubble Diagram. This API routine was first introduce
+- **AREAIMPACT**: Use this function to generate the impact report between Areas, Zones and/or Subsystems This API rout
+- **AREASINZONES**: Use this function to a report of areas in zones. This API routine was first introduced in release 35
+- **AREASLACKS**: Use this function to a report of slack buses. This API routine was first introduced in release 35.0.
+- **AREASUMMARY**: Use this function to generate an area summary report. This API routine was first introduced in relea
+- **AREA_2**: Use this API to tabulate area totals by area, as well as the desired area net interchange (activity 
+- **AREA_DATA**: This section describes the API routines used to add, modify, or remove power flow data, other than s
+- **AREA_ZONE**: Use this API to tabulate area totals by area, along with subtotals by zone. The desired net intercha
+- **ARNM**: This API routine is obsolete. It has been replaced by the API routine  arnm_2 . Use this API to reas
+- **ARNM_2**: This API routine is the second release of the area renumbering function. Use this API routine to rea
+- **ASCC**: This API routine is obsolete. It has been replaced by the API routine  ASCC_1A . This API is used to
+- **ASCC_1A**: This API routine is obsolete. It has been replaced by the API routine  ASCC_2 . This API is used to 
+- **ASCC_2**: This API routine is obsolete. It has been replaced by the API routine  ASCC_3 . This API is used to 
+- **ASCC_3**: This API is used to apply a series of faults at various locations in the working case. This API rout
+- **ASCC_SCFILE**: This API reads ASCC short circuit results from SCFILE and produces same ASCC output report that was 
+- **ASTASWDEVCHAR**: The substation switching device data family of subsystem data retrieval APIs returns arrays of data 
+- **ASTASWDEVCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **ASTASWDEVCPLX**: Use this API to return an array of complex values for subsystem substation switching devices. This A
+- **ASTASWDEVINT**: Use this API to return an array of integer values for subsystem substation switching devices. This A
+- **ASTASWDEVREAL**: Use this API to return an array of real values for subsystem substation switching devices. This API 
+- **ASTASWDEVTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **ASTATIONCHAR**: The substation data family of subsystem data retrieval APIs returns arrays of data for substations i
+- **ASTATIONCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **ASTATIONINT**: Use this API to return an array of integer values for subsystem substations. This API routine was fi
+- **ASTATIONREAL**: Use this API to return an array of real values for subsystem substations. This API routine was first
+- **ASTATIONTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **ASTR**: Use this API to calculate and replicates the state variable system matrices in the form required by 
+- **ASWSHCHAR**: The switched shunt data family of subsystem data retrieval APIs returns arrays of data for switched 
+- **ASWSHCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **ASWSHCPLX**: Use this API to return an array of complex values for subsystem switched shunts. This API routine wa
+- **ASWSHINT**: Use this API to return an array of integer values for subsystem switched shunts. This API routine wa
+- **ASWSHREAL**: Use this API to return an array of real values for subsystem switched shunts. This API routine was f
+- **ASWSHTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **ASWSHUNTBUSCHAR**: The switched shunt bus data family of subsystem data retrieval APIs returns arrays of data for buses
+- **ASWSHUNTBUSCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **ASWSHUNTBUSCPLX**: Use this API to return an array of complex values for subsystem buses. This API routine was first in
+- **ASWSHUNTBUSINT**: Use this API to return an array of integer values for subsystem buses. This API routine was first in
+- **ASWSHUNTBUSREAL**: Use this API to return an array of real values for subsystem buses. This API routine was first intro
+- **ASWSHUNTBUSTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **ASYS**: Use this API to define an area subsystem. This API routine was first introduced in release 30.0.0.
+- **ASYSDEF**: Use this API to set the definition of an area subsystem. This can be used to toggle a particular are
+- **ASYSINIT**: Use this API to initialize or re-initialize an area subsystem. This API routine was first introduced
+- **ATERMINALCHAR**: The substation terminal data family of subsystem data retrieval APIs returns arrays of data for subs
+- **ATERMINALCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **ATERMINALINT**: Use this API to return an array of integer values for subsystem substation terminals. This API routi
+- **ATERMINALTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **ATR3CHAR**: The three-winding transformer data family of subsystem data retrieval APIs returns arrays of data fo
+- **ATR3COUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **ATR3CPLX**: Use this API to return an array of complex values for subsystem three-winding transformers. This API
+- **ATR3INT**: Use this API to return an array of integer values for subsystem three-winding transformers. This API
+- **ATR3REAL**: Use this API to return an array of real values for subsystem three-winding transformers. This API ro
+- **ATR3TYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **ATRNCHAR**: The two-winding transformer data family of subsystem data retrieval APIs returns arrays of data for 
+- **ATRNCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **ATRNCPLX**: Use this API to return an array of complex values for subsystem two-winding transformers. This API r
+- **ATRNINT**: Use this API to return an array of integer values for subsystem two-winding transformers. This API r
+- **ATRNREAL**: Use this API to return an array of real values for subsystem two-winding transformers. This API rout
+- **ATRNTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **AULIST**: Use this API to list auxiliary signal models that inject signals into dc lines or FACTS devices conn
+- **AUXMOD_PACK**: Use this API to remove entries that are marked as unused from the auxiliary signal model connection 
+- **AUXMOD_UNCONNECTED**: Use this API to list or remove from dynamics working memory those auxiliary signal models that are a
+- **AUXMOD_USER**: Use this API to list user-written auxiliary signal model definitions or to remove user-written auxil
+- **AUXOUT**: ics models This section describes routines that can perform a variety of useful functions for dynami
+- **AVSCDCCHAR**: The VSC dc line data family of subsystem data retrieval APIs returns arrays of data for VSC dc lines
+- **AVSCDCCONVCHAR**: The VSC dc line converter data family of subsystem data retrieval APIs returns arrays of data for VS
+- **AVSCDCCONVCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AVSCDCCONVCPLX**: Use this API to return an array of complex values for subsystem VSC dc line converters. This API rou
+- **AVSCDCCONVINT**: Use this API to return an array of integer values for subsystem VSC dc line converters. This API rou
+- **AVSCDCCONVREAL**: Use this API to return an array of real values for subsystem VSC dc line converters. This API routin
+- **AVSCDCCONVTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **AVSCDCCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AVSCDCCPLX**: Use this API to return an array of complex values for subsystem VSC dc lines. This API routine was f
+- **AVSCDCINT**: Use this API to return an array of integer values for subsystem VSC dc lines. This API routine was f
+- **AVSCDCREAL**: Use this API to return an array of real values for subsystem VSC dc lines. This API routine was firs
+- **AVSCDCTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **AWNDCHAR**: The three-winding transformer winding data family of subsystem data retrieval APIs returns arrays of
+- **AWNDCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AWNDCPLX**: Use this API to return an array of complex values for subsystem three-winding transformer windings. 
+- **AWNDINT**: Use this API to return an array of integer values for subsystem three-winding transformer windings. 
+- **AWNDREAL**: Use this API to return an array of real values for subsystem three-winding transformer windings. Thi
+- **AWNDTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **AZMUTCHAR**: Use this API to return an array of character values for subsystem zero sequence mutual branches. Thi
+- **AZMUTCOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AZMUTCPLX**: Use this API to return an array of complex values for subsystem zero sequence mutual branches. This 
+- **AZMUTINT**: Use this API to return an array of integer values for subsystem zero sequence mutual branches. This 
+- **AZMUTREAL**: Use this API to return an array of real values for subsystem zero sequence mutual branches. This API
+- **AZMUTTYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **AZONECHAR**: The zone data family of subsystem data retrieval APIs returns arrays of data for zones in a specifie
+- **AZONECOUNT**: Use this API to return the number of array entries required to accommodate the data to be returned b
+- **AZONECPLX**: Use this API to return an array of complex values for subsystem zones. This API routine was first in
+- **AZONEINT**: Use this API to return an array of integer values for subsystem zones. This API routine was first in
+- **AZONEREAL**: Use this API to return an array of real values for subsystem zones. This API routine was first intro
+- **AZONETYPES**: Use this API to return an array of character values indicating the data types corresponding to a set
+- **Assign Branch Quantities to Output Channels**: BRANCH_APP_R_X_CHANNEL Use this API to add a pair of output channels containing the apparent impedan
+- **Assign Machine Quantities to Output Channels**: MACHINE_APP_R_X_CHANNEL Use this API to add a pair of output channels containing the apparent impeda
+- **Assign Other Quantities to Output Channels**: BUS_FREQUENCY_CHANNEL Use this API to add an output channel containing the per unit frequency deviat
+- **BAD_ITER_COARSE_LIMIT**: Use this API to specify or return the number of bad iterations allowed when the barrier coefficient 
+- **BAD_ITER_FINE_LIMIT**: Use this API to specify or return the the bad iteration limit when the barrier coefficient is less t
+- **BASE_FREQUENCY**: Use this API to specify or return the value of the base frequency option setting. This API routine w
+- **BGEN**: Use this API to convert the mismatch at boundary buses to equivalent load and/or generation (activit
+- **BKDY**: Use this API to calculate and report circuit breaker interrupting duty for 3-phase faults at all bus
+- **BLSTAT**: Use this API to get the switched shunt block status. This API routine was first introduced in releas
+- **BRANCHSENSITIVITY**: Use this function to generate the monitored elements sensitivities for specified branches This API r
+- **BRANCH_CHNG**: This API routine is obsolete. It has been replaced by the API routine  branch_chng_3 . Use this API 
+- **BRANCH_CHNG_3**: This API routine is obsolete. It has been replaced by the API routine  branch_chng_4 . Use this API 
+- **BRANCH_CHNG_4**: Use this API routine to modify the data of an existing non-transformer branch in the working case (s
+- **BRANCH_DATA**: This API routine is obsolete. It has been replaced by the API routine  branch_data_3 . Use this API 
+- **BRANCH_DATA_3**: This API routine is obsolete. It has been replaced by the API routine  branch_data_4 . Use this API 
+- **BRANCH_DATA_4**: Use this API to modify the data of an existing non-transformer branch in the working case or to add 
+- **BRCH**: This API routine is obsolete. It has been replaced by the API routine  brch_2 . Use this API to tabu
+- **BRCH_2**: Use this API to tabulate those branches where impedances or other characteristics are such that they
+- **BRN_RATING_DEFAULT**: Use this API to specify or return the current default branch rating name. This API routine was first
+- **BRN_RATING_NAME_SET**: Use this API to change the column and descriptions for a particular branch rating name set used in r
+- **BSDSCN**: Use this API to disconnect bus . Usage is described in the Model Functions Chapter of the Model Libr
+- **BSDSCN1**: Use this API to disconnect bus. Usage is described in the Model Functions Chapter of the Model Libra
+- **BSNM**: Use this API to change the bus numbers of specified network buses in the working case and retain a t
+- **BSSQNC**: Use this API to bus array index from external bus number. This API routine was first introduced in r
+- **BSYS**: Use this API to define a bus subsystem. The criteria used to define the bus subsystem are evaluated 
+- **BSYSADD**: Use this API to add elements to an existing bus subsystem. The criteria used to define a bus subsyst
+- **BSYSDEF**: Use this API to set the definition of a bus subsystem. This can be used to toggle a particular bus s
+- **BSYSDELO**: Use this API to delete a single bus from a bus subsystem. This API routine was first introduced in r
+- **BSYSINIT**: Use this API to initialize or re-initialize a bus subsystem. This API routine was first introduced i
+- **BSYSMEM**: Use this API to replicate the specified bus subsystem in a bus subsystem file. This bus subsystem fi
+- **BSYSO**: Use this API to build a bus subsystem one bus at a time. This API routine was first introduced in re
+- **BSYSRCL**: Use this API to recall a specified bus subsystem saved in a bus subsystem file. This API routine was
+- **BUBBLEREPORT**: Use this function to generate values for a Bubble Diagram. This API routine was first introduced in 
+- **BUSN**: Use this API to tabulate unused bus numbers within a specified bus number range (activity BUSN). Thi
+- **BUS_CHNG_3**: This API routine is obsolete. It has been replaced by the API routine  bus_chng_4 . Use this API rou
+- **BUS_CHNG_4**: Use this API routine to modify the data of an existing bus in the working case (see PSSE Program Ope
+- **BUS_DATA**: This API routine is obsolete. It has been replaced by the API routine  bus_data_2 . Use this API to 
+- **BUS_DATA_2**: This API routine is obsolete. It has been replaced by the API routine  bus_data_3 . Use this API to 
+- **BUS_DATA_3**: This API routine is obsolete. It has been replaced by the API routine  bus_data_4 . Use this API rou
+- **BUS_DATA_4**: Use this API routine to modify the data of an existing bus in the working case, or to add a new bus 
+- **BUS_ENCODE_TRIM**: Use this API to encode bus number, bus section, name and base voltage left justified in outbuf. This
+- **BUS_INPUT**: Use this API to specify or return the bus input option setting, for either numbers or names. This AP
+- **BUS_NUMBER**: Use this API to change the bus number of an existing bus in the working case. This API routine was f
+- **BUS_OUTPUT**: Use this API to specify or return the bus output option setting, for either numbers or names. This A
+- **BUS_SIZE_LEVEL**: Use this API to specify or return the value of the PSSE size level option setting to a multiple of 1
+- **CALCULATE_VFE**: Use this API to calculate the exciter field current (VFE). Usage is described in the Model Functions
+- **CASE**: Use this API to open a PSSE Saved Case file and transfers its data into the PSSE working case. This 
+- **CASE_TITLE_DATA**: Use this API to change the two line case title in the working case (see PSSE Program Operation Manua
+- **CASOLUTION_PARAMETERS**: Use this API to modify the contingency analysis solution parameters. This API routine was first intr
+- **CASOLUTION_PARAMETERS_2**: Use this API to modify the contingency analysis solution parameters. This API routine was first intr
+- **CASOLUTION_PARAMETERS_3**: Use this API to modify the contingency analysis solution parameters. This API routine was first intr
+- **CA_ITERATIONS**: Use this API to specify or return the contingency iterations limit setting. This API routine was fir
+- **CCT2DCOMOD_REMOVE**: Use this API to remove an "other" type model attached to a 2-terminal dc line. This API routine was 
+- **CCT2DCOMOD_STATUS**: Use this API to change status of an "other" type model attached to a 2-terminal dc line. This API ro
+- **CCT2DCO_LIST**: Use this API to list "other" type models attached to 2-terminal dc lines. This API routine was first
+- **CCT2WTDMOD_REMOVE**: Use this API to remove a 2-winding transformer device model attached to the specified 2-winding tran
+- **CCT2WTDMOD_STATUS**: Use this API to change the status of a 2-winding transformer device model attached to the specified 
+- **CCT2WTD_LIST**: Use this API to list "other" type models attached to 2-winding transformers. This API routine was fi
+- **CCT3WTDMOD_REMOVE**: Use this API to remove a 3-winding transformer device model attached to the specified 3-winding tran
+- **CCT3WTDMOD_STATUS**: Use this API to change the status of a 3-winding transformer device model attached to the specified 
+- **CCT3WTD_LIST**: Use this API to list "other" type models attached to 3-winding transformers. This API routine was fi
+- **CCTBRNDMOD_REMOVE**: Use this API to remove a branch device model attached to the specified branch. This API routine was 
+- **CCTBRNDMOD_STATUS**: Use this API to change the status of a branch device model attached to the specified branch. This AP
+- **CCTBRND_LIST**: Use this API to list device type models attached to branches. This API routine was first introduced 
+- **CCTBRNOMOD_REMOVE**: Use this API to remove a branch "other" model attached to the specified branch. This API routine was
+- **CCTBRNOMOD_STATUS**: Use this API to change the status of a branch "other" model attached to the specified branch. This A
+- **CCTBRNO_LIST**: Use this API to list "other" type models attached to branches. This API routine was first introduced
+- **CCTBUSOMOD_REMOVE**: Use this API to remove an "other" type model attached to a bus. This API routine was first introduce
+- **CCTBUSOMOD_STATUS**: Use this API to change status of an "other" type model attached to a bus. This API routine was first
+- **CCTBUSO_LIST**: Use this API to list "other" type models attached to buses. This API routine was first introduced in
+- **CCTMCNOMOD_REMOVE**: Use this API to remove a machine "other" model attached to the specified machine. This API routine w
+- **CCTMCNOMOD_STATUS**: Use this API to change status of a machine "other" model attached to the specified machine. This API
+- **CCTMCNO_LIST**: Use this API to list "other" type models attached to machines. This API routine was first introduced
+- **CCTMCNPMOD_REMOVE**: Use this API to remove a machine protection model attached to the specified machine. This API routin
+- **CCTMCNPMOD_STATUS**: Use this API to change status of a machine protection model attached to the specified machine. This 
+- **CCTMCNP_LIST**: Use this API to list protection models attached to machines. This API routine was first introduced i
+- **CCTMOD_PACK**: Use this API to pack CCT model definition tables. This API routine was first introduced in release 3
+- **CCTMOD_USER**: Use this API to list or remove user-written CCT model definitions. This API routine was first introd
+- **CCTMSCOMOD_REMOVE**: Use this API to remove a miscellaneous "other" type model with the specified model instance. This AP
+- **CCTMSCOMOD_STATUS**: Use this API to change status of a miscellaneous "other" type model with the specified model instanc
+- **CCTMSCO_LIST**: Use this API to list miscellaneous "other" type models. This API routine was first introduced in rel
+- **CCTSWSOMOD_REMOVE**: This API routine is obsolete. It has been replaced by the API routine  cctswsomod_remove_2 . Use thi
+- **CCTSWSOMOD_REMOVE_2**: Use this API to remove an "other" type model attached to a switched shunt. This API routine was firs
+- **CCTSWSOMOD_STATUS**: This API routine is obsolete. It has been replaced by the API routine  cctswsomod_status_2 . Use thi
+- **CCTSWSOMOD_STATUS_2**: Use this API to change status of an "other" type model attached to a switched shunt. This API routin
+- **CCTSWSO_LIST**: Use this API to list "other" type models attached to switched shunts. This API routine was first int
+- **CDETAILBRANCHES**: Use this function to generate a detailed report by contingencies for the selected branches. This API
+- **CDETAILINTERFACES**: Use this function to generate a detailed report by contingencies for the selected interfaces. This A
+- **CDETAILVOLTAGEBUSES**: Use this function to generate a detailed report by contingencies for the selected voltage buses. Thi
+- **CHANGEPARAMS**: Use this function to change any of the option parameters used in the PSSE MUST module.
+- **CHANGE_CCT2DCOMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the "
+- **CHANGE_CCT2DCOMOD_CON**: Use this API to change the value of a real constant (CON) of the "other" type model attached to a sp
+- **CHANGE_CCT2DCOMOD_ICON**: Use this API to change the value of an integer ICON of the "other" type model attached to a specifie
+- **CHANGE_CCT2DCOMOD_VAR**: Use this API to change the value of VAR of the "other" type model attached to a specified 2-terminal
+- **CHANGE_CCT2WTDMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the 2
+- **CHANGE_CCT2WTDMOD_CON**: Use this API to change the value of a real constant (CON) of the 2-winding transformer device model 
+- **CHANGE_CCT2WTDMOD_ICON**: Use this API to change the value of an integer ICON of the 2-winding transformer device model of a s
+- **CHANGE_CCT2WTDMOD_VAR**: Use this API to change the value of VAR of the 2-winding transformer device model of a specified bra
+- **CHANGE_CCT3WTDMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the 3
+- **CHANGE_CCT3WTDMOD_CON**: Use this API to change the value of a real constant (CON) of the 3-winding transformer device model 
+- **CHANGE_CCT3WTDMOD_ICON**: Use this API to change the value of an integer ICON of the 3-winding transformer device model of a s
+- **CHANGE_CCT3WTDMOD_VAR**: Use this API to change the value of VAR of the 3-winding transformer device model of a specified bra
+- **CHANGE_CCTBRNDMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the b
+- **CHANGE_CCTBRNDMOD_CON**: Use this API to change the value of a real constant (CON) of the branch device model of a specified 
+- **CHANGE_CCTBRNDMOD_ICON**: Use this API to change the value of an integer ICON of the branch device model of a specified branch
+- **CHANGE_CCTBRNDMOD_VAR**: Use this API to change the value of VAR of the branch device model of a specified branch. This API r
+- **CHANGE_CCTBRNOMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the b
+- **CHANGE_CCTBRNOMOD_CON**: Use this API to change the value of a real constant (CON) of the branch "other" model of a specified
+- **CHANGE_CCTBRNOMOD_ICON**: Use this API to change the value of an integer ICON of the branch "other" model of a specified branc
+- **CHANGE_CCTBRNOMOD_VAR**: Use this API to change the value of VAR of the branch "other" model of a specified branch. This API 
+- **CHANGE_CCTBUSOMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the "
+- **CHANGE_CCTBUSOMOD_CON**: Use this API to change the value of a real constant (CON) of the "other" type model attached to a sp
+- **CHANGE_CCTBUSOMOD_ICON**: Use this API to change the value of an integer ICON of the "other" type model attached to a specifie
+- **CHANGE_CCTBUSOMOD_VAR**: Use this API to change the value of VAR of the "other" type model attached to a specified bus. This 
+- **CHANGE_CCTMCNOMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the m
+- **CHANGE_CCTMCNOMOD_CON**: Use this API to change the value of a real constant (CON) of the machine "other" model for a specifi
+- **CHANGE_CCTMCNOMOD_ICON**: Use this API to change the value of an integer ICON of the machine "other" model for a specified mac
+- **CHANGE_CCTMCNOMOD_VAR**: Use this API to change the value of VAR of the machine "other" model for a specified machine. This A
+- **CHANGE_CCTMCNPMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the m
+- **CHANGE_CCTMCNPMOD_CON**: Use this API to change the value of a real constant (CON) of the machine protection model of a speci
+- **CHANGE_CCTMCNPMOD_ICON**: Use this API to change the value of an integer ICON of the machine protection model of a specified m
+- **CHANGE_CCTMCNPMOD_VAR**: Use this API to change the value of VAR of the machine protection model of a specified machine. This
+- **CHANGE_CCTMSCOMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the m
+- **CHANGE_CCTMSCOMOD_CON**: Use this API to change the value of a real constant (CON) of the miscellaneous "other" type model wi
+- **CHANGE_CCTMSCOMOD_ICON**: Use this API to change the value of an integer ICON of the miscellaneous "other" type model with the
+- **CHANGE_CCTMSCOMOD_VAR**: Use this API to change the value of VAR of the miscellaneous "other" type model with the specified m
+- **CHANGE_CCTSWSOMOD_CHRICN**: This API routine is obsolete. It has been replaced by the API routine  change_cctswsomod_chricn_2 . 
+- **CHANGE_CCTSWSOMOD_CHRICN_2**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the "
+- **CHANGE_CCTSWSOMOD_CON**: This API routine is obsolete. It has been replaced by the API routine  change_cctswsomod_con_2 . Use
+- **CHANGE_CCTSWSOMOD_CON_2**: Use this API to change the value of a real constant (CON) of the "other" type model attached to a sp
+- **CHANGE_CCTSWSOMOD_ICON**: This API routine is obsolete. It has been replaced by the API routine  change_cctswsomod_icon_2 . Us
+- **CHANGE_CCTSWSOMOD_ICON_2**: Use this API to change the value of an integer ICON of the "other" type model attached to a specifie
+- **CHANGE_CCTSWSOMOD_VAR**: This API routine is obsolete. It has been replaced by the API routine  change_cctswsomod_var_2 . Use
+- **CHANGE_CCTSWSOMOD_VAR_2**: Use this API to change the value of VAR of the "other" type model attached to a specified switched s
+- **CHANGE_CHANNEL_OUT_FILE**: Use this API to modify the dynamic simulation channel output filename in dynamics working memory (se
+- **CHANGE_CHRICN**: Use this API to change the value of an element of the CHRICN array (a character ICON). The element i
+- **CHANGE_CON**: Use this API to change the value of an element of the CON array. The element is specified relative t
+- **CHANGE_FCTMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the F
+- **CHANGE_FCTMOD_CON**: Use this API to change the value of a CON of the FACTS device model of a specified FACTS device. Thi
+- **CHANGE_FCTMOD_DATA**: This API routine is obsolete. It has been replaced by the API routines CHANGE_FCTMOD_CON,  CHANGE_FC
+- **CHANGE_FCTMOD_ICON**: Use this API to change the value of an integer ICON of the FACTS device model of a specified FACTS d
+- **CHANGE_FCTMOD_VAR**: Use this API to change the value of a VAR of the FACTS device model of a specified FACTS device. Thi
+- **CHANGE_FCTSAUXMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of an au
+- **CHANGE_FCTSAUXMOD_CON**: Use this API to change the value of a CON of an auxiliary signal model of a specified FACTS device. 
+- **CHANGE_FCTSAUXMOD_DATA**: This API routine is obsolete. It has been replaced by the API routines CHANGE_FCTSAUXMOD_CON, CHANGE
+- **CHANGE_FCTSAUXMOD_ICON**: Use this API to change the value of an integer ICON of an auxiliary signal model of a specified FACT
+- **CHANGE_FCTSAUXMOD_VAR**: Use this API to change the value of a VAR of an auxiliary signal model of a specified FACTS device. 
+- **CHANGE_GREF**: Use this API to change the value of the element of the GREF (governor reference) array associated wi
+- **CHANGE_ICON**: Use this API to change the value of an element of the ICON array (an integer ICON). The element is s
+- **CHANGE_IMMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of an in
+- **CHANGE_IMMOD_CON**: Use this API to change the value of a CON of a designated induction machine model at a specified ma-
+- **CHANGE_IMMOD_ICON**: Use this API to change the value of an integer ICON of a designated induction machine model at a spe
+- **CHANGE_IMMOD_VAR**: Use this API to change the value of a VAR of a designated induction machine model at a specified mac
+- **CHANGE_LDMODC_CDESC**: Use this API to change the value of a Model Description of a load component model at a specified loa
+- **CHANGE_LDMODC_CHRICN**: Use this API to change the value of a CHRICN of a load component model at a specified load or subsys
+- **CHANGE_LDMODC_CON**: Use this API to change the value of a CON of a load component model at a specified load or subsystem
+- **CHANGE_LDMODC_ICON**: Use this API to change the value of a ICON of a load component model at a specified load or subsyste
+- **CHANGE_LDMODC_VAR**: Use this API to change the value of a VAR of a load component model at a specified load or subsystem
+- **CHANGE_LDMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of a loa
+- **CHANGE_LDMOD_CON**: Use this API to change the value of a CON of a load related model at a specified load or subsystem. 
+- **CHANGE_LDMOD_DATA**: This API routine is obsolete. It has been replaced by the API routines CHANGE_LDMOD_CON,  CHANGE_LD-
+- **CHANGE_LDMOD_ICON**: Use this API to change the value of an integer ICON of a load related model at a specified load or s
+- **CHANGE_LDMOD_VAR**: Use this API to change the value of a VAR of a load related model at a specified load or subsystem. 
+- **CHANGE_MTDCAUXMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of an au
+- **CHANGE_MTDCAUXMOD_CON**: Use this API to change the value of a CON of an auxiliary signal model of a specified multi-terminal
+- **CHANGE_MTDCAUXMOD_DATA**: This API routine is obsolete. It has been replaced by the API routines CHANGE_MTDCAUXMOD_CON, CHANGE
+- **CHANGE_MTDCAUXMOD_ICON**: Use this API to change the value of an integer ICON of an auxiliary signal model of a specified mult
+- **CHANGE_MTDCAUXMOD_VAR**: Use this API to change the value of a VAR of an auxiliary signal model of a specified multi-terminal
+- **CHANGE_MTDCLMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the m
+- **CHANGE_MTDCLMOD_CON**: Use this API to change the value of a CON of the multi-terminal dc line model of a specified multi-t
+- **CHANGE_MTDCLMOD_DATA**: This API routine is obsolete. It has been replaced by the API routines CHANGE_MTDCLMOD_CON, CHANGE_M
+- **CHANGE_MTDCLMOD_ICON**: Use this API to change the value of an integer ICON of the multi-terminal dc line model of a specifi
+- **CHANGE_MTDCLMOD_VAR**: Use this API to change the value of a VAR of the multi-terminal dc line model of a specified multi-t
+- **CHANGE_PLMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of a des
+- **CHANGE_PLMOD_CON**: Use this API to change the value of a CON of a designated plant related model at a specified machine
+- **CHANGE_PLMOD_DATA**: This API routine is obsolete. It has been replaced by the API routines CHANGE_PLMOD_CON, CHANGE_PLMO
+- **CHANGE_PLMOD_ICON**: Use this API to change the value of an integer ICON of a designated plant related model at a specifi
+- **CHANGE_PLMOD_VAR**: Use this API to change the value of a VAR of a designated plant related model at a specified machine
+- **CHANGE_PREF**: Use this API to change the value of PREF (Plant Controller active power reference) associated with a
+- **CHANGE_QVREF**: Use this API to change the value of QVREF (Plant Controller reactive power / voltage reference) asso
+- **CHANGE_RLMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the l
+- **CHANGE_RLMOD_CON**: Use this API to change the value of a CON of the line relay model in the designated relay slot of th
+- **CHANGE_RLMOD_DATA**: This API routine is obsolete. It has been replaced by the API routines CHANGE_RLMOD_CON, CHANGE_RLMO
+- **CHANGE_RLMOD_ICON**: Use this API to change the value of an integer ICON of the line relay model in the designated relay 
+- **CHANGE_RLMOD_VAR**: Use this API to change the value of a VAR of the line relay model in the designated relay slot of th
+- **CHANGE_STATE**: Use this API to change the value of an element of the STATE array, as well as the values of the corr
+- **CHANGE_SWSMOD_CHRICN**: This API routine is obsolete. It has been replaced by the API routine  change_swsmod_chricn_2 . Use 
+- **CHANGE_SWSMOD_CHRICN_2**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the s
+- **CHANGE_SWSMOD_CON**: This API routine is obsolete. It has been replaced by the API routine  change_swsmod_con_2 . Use thi
+- **CHANGE_SWSMOD_CON_2**: Use this API to change the value of a CON of the switched shunt model of a specified switched shunt 
+- **CHANGE_SWSMOD_ICON**: This API routine is obsolete. It has been replaced by the API routine  change_swsmod_icon_2 . Use th
+- **CHANGE_SWSMOD_ICON_2**: Use this API to change the value of an integer ICON (i.e., an element of the ICON array) of the swit
+- **CHANGE_SWSMOD_VAR**: This API routine is obsolete. It has been replaced by the API routine  change_swsmod_var_2 . Use thi
+- **CHANGE_SWSMOD_VAR_2**: Use this API to change the value of a VAR of the switched shunt model of a specified switched shunt 
+- **CHANGE_SWSREF**: This API routine is obsolete. It has been replaced by the API routine  change_swsref_2 . Use this AP
+- **CHANGE_SWSREF_2**: Use this API to change the value of the element of the SWREF array associated with a specified switc
+- **CHANGE_TTDCAUXMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of an au
+- **CHANGE_TTDCAUXMOD_CON**: Use this API to change the value of a CON of an auxiliary signal model of a specified two-terminal d
+- **CHANGE_TTDCAUXMOD_DATA**: This API routine is obsolete. It has been replaced by the API routines CHANGE_TTDCAUXMOD_CON, CHANGE
+- **CHANGE_TTDCAUXMOD_ICON**: Use this API to change the value of an integer ICON of an auxiliary signal model of a specified two-
+- **CHANGE_TTDCAUXMOD_VAR**: Use this API to change the value of a VAR of an auxiliary signal model of a specified two-terminal d
+- **CHANGE_TTDCLMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the t
+- **CHANGE_TTDCLMOD_CON**: Use this API to change the value of a CON of the two-terminal dc line model of a specified two-termi
+- **CHANGE_TTDCLMOD_DATA**: This API routine is obsolete. It has been replaced by the API routines CHANGE_TTDCLMOD_CON, CHANGE_T
+- **CHANGE_TTDCLMOD_ICON**: Use this API to change the value of an integer ICON of the two-terminal dc line model of a specified
+- **CHANGE_TTDCLMOD_VAR**: Use this API to change the value of a VAR of the two-terminal dc line model of a specified two-termi
+- **CHANGE_VAR**: Use this API to change the value of an element of the VAR array. The element is specified relative t
+- **CHANGE_VREF**: Use this API to change the value of the element of the VREF (voltage reference) array associated wit
+- **CHANGE_VSDCAUXMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of an au
+- **CHANGE_VSDCAUXMOD_CON**: Use this API to change the value of a CON of an auxiliary signal model of a specified VSC dc line. T
+- **CHANGE_VSDCAUXMOD_DATA**: This API routine is obsolete. It has been replaced by the API routines CHANGE_VSDCAUXMOD_CON, CHANGE
+- **CHANGE_VSDCAUXMOD_ICON**: Use this API to change the value of an integer ICON of an auxiliary signal model of a specified VSC 
+- **CHANGE_VSDCAUXMOD_VAR**: Use this API to change the value of a VAR of an auxiliary signal model of a specified VSC dc line. T
+- **CHANGE_VSDCLMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of the V
+- **CHANGE_VSDCLMOD_CON**: Use this API to change the value of a CON of the VSC dc line model of a specified VSC dc line. This 
+- **CHANGE_VSDCLMOD_DATA**: This API routine is obsolete. It has been replaced by the API routines CHANGE_VSDCLMOD_CON, CHANGE_V
+- **CHANGE_VSDCLMOD_ICON**: Use this API to change the value of an integer ICON of the VSC dc line model of a specified VSC dc l
+- **CHANGE_VSDCLMOD_VAR**: Use this API to change the value of a VAR of the VSC dc line model of a specified VSC dc line. This 
+- **CHANGE_WNMOD_CHRICN**: Use this API to change the value of a character ICON (i.e., an element of the CHRICN array) of a des
+- **CHANGE_WNMOD_CON**: Use this API to change the value of a CON of a designated renewable machine related model at a speci
+- **CHANGE_WNMOD_ICON**: Use this API to change the value of an integer ICON of a designated renewable machine related model 
+- **CHANGE_WNMOD_VAR**: Use this API to change the value of a VAR of a designated renewable machine related model at a speci
+- **CHECKVOLTAGELIMITS**: Use this API to tabulate those buses where voltage magnitude is beyond their normal or emergency vol
+- **CHECK_POWERFLOW_DATA**: Use this API routine to perform data checks on the selected categories of powerflow data for all bus
+- **CHECK_SEQUENCE_DATA**: Use this API routine to perform data checks on the selected categories of sequence data for all buse
+- **CHKCNTDUPLICON**: Check duplicate labels in Contingency (CON) file. This API routine was first introduced in release 3
+- **CHKCNTDUPLIDFX**: Check duplicate labels in DFAX file. This API routine was first introduced in release 33.10.0 and 34
+- **CKTIDS**: Use this API to encode circuit IDs for DOCU and DYDA output of lines and 2-winding transformers. Usa
+- **CLAMP_NONOPTIMIZED_GENS**: Use this API to specify or return the value of the OPF solution option to apply the clamp equation t
+- **CLEARMULTISTUDY**: The Multiple Study Transfer will continually add transfers to an existing report unless the function
+- **CLOSE_POWERFLOW**: Removes the current powerflow working case from PSSE's working memory. Thus, the PSSE powerflow ar- 
+- **CLOSE_REPORT**: Sets the report output device to the standard output and sets the command line to request device sel
+- **CMPR**: Use this API to tabulate certain case totals, as contained in the working case, with those of a desi
+- **CNALLTRANSELBRANCHES**: Use this function to display the transactions impact on ALL branches. This API routine was first int
+- **CNALLTRANSELFLOWGATES**: Use this function to display the transactions impact on ALL flowgates. This API routine was first in
+- **CNALLTRANSELINTERFACES**: Use this function to display the transactions impact on ALL interfaces. This API routine was first i
+- **CNALLVIOLATED**: Use this function to show all violated constraints for the selected contingencies. This API routine 
+- **CNALLVIOLFREQ**: Use this function to show the frequency of violations for the selected contingencies This API routin
+- **CNBASEVIOLATED**: Use this function to report all base case violations. This API routine was first introduced in relea
+- **CNCINITSELBRANCHES**: Use this function to compare INITIAL contingency flows for selected contingencies for the selected b
+- **CNCINITSELINTERFACES**: Use this function to compare INITIAL contingency flows for selected contingencies for the selected i
+- **CNCOMPSELBRANCHES**: Use this function to compare INITIAL flows for selected contingencies for the selected branches. Thi
+- **CNCOMPSELINTERFACES**: Use this function to compare INITIAL flows for selected contingencies for the selected interfaces. T
+- **CNCOMPSELVOLTAGEBUSES**: Use this function to compare INITIAL contingency flows for selected contingencies for the selected v
+- **CNCRESULTSSELBRANCHES**: Use this function to compare RESULTING contingency flows for selected contingencies for the selected
+- **CNCRESULTSSELINTERFACES**: Use this function to compare RESULTING contingency flows for selected contingencies for the selected
+- **CNDETAILSELFLOWGATES**: Use this function to display a detailed report of the selected flowgates. This API routine was first
+- **CNDETAILSELINTERFACES**: Use this function to display a detailed report of the selected interfaces. This API routine was firs
+- **CNFACTORSSELFLOWGATES**: Use this function to display the OTDF variation factors for the selected flowgates. This API routine
+- **CNFREQSELBRANCHES**: Use this function to generate a violations frequency report for selected branches. This API routine 
+- **CNFREQSELINTERFACES**: Use this function to generate a violations frequency report for the selected interfaces. This API ro
+- **CNFREQSELVOLTAGEBUSES**: Use this function to generate a violations frequency report for the selected buses with monitored vo
+- **CNGAPPSELBRANCHES**: Use this function to display the GAPP factors for the selected branches. This API routine was first 
+- **CNGAPPSELFLOWGATES**: Use this function to display the GAPP factors for the selected flowgates. This API routine was first
+- **CNGAPPSELINTERFACES**: Use this function to display the GAPP factors for the selected interfaces. This API routine was firs
+- **CNIMPACTSELBRANCHES**: Use this function to report on constraints impacted by transfer for the selected branches. This API 
+- **CNIMPACTSELFLOWGATES**: Use this function to report on constraints impacted by transfer for the selected flowgates. This API
+- **CNIMPACTSELINTERFACES**: Use this function to report on constraints impacted by transfer for the selected interfaces. This AP
+- **CNLISTSELBRANCHES**: Use this function to generate a list of selected branches. This API routine was first introduced in 
+- **CNLISTSELFLOWGATES**: Use this function to generate a list of selected flowgates. This API routine was first introduced in
+- **CNLISTSELINTERFACES**: Use this function to generate a list of selected interfaces. This API routine was first introduced i
+- **CNLISTSELVOLTAGEBUSES**: Use this function to generate a list of selected buses with monitored voltages. This API routine was
+- **CNOTDFSELBRANCHES**: Use this function to display the OTDF variation factors for the selected branches. This API routine 
+- **CNOTDFSELINTERFACES**: Use this function to display the OTDF variation factors for the selected interfaces. This API routin
+- **CNSELECTBRANCHBYALL**: Use this function to select ALL branches for a constraints analysis. This API routine was first intr
+- **CNSELECTBRANCHBYAREAS**: Use this function to select branches by areas for a constraints analysis. This API routine was first
+- **CNSELECTBRANCHBYBRANCHES**: Use this function to select branches for a constraints analysis. This API routine was first introduc
+- **CNSELECTBRANCHBYBUSES**: Use this function to select branches by buses for a constraints analysis. This API routine was first
+- **CNSELECTBRANCHBYIMPACT**: Use this function to select branches by impact for a constraints analysis. This API routine was firs
+- **CNSELECTBRANCHBYTIES**: Use this function to select branches by ties for a constraints analysis. This API routine was first 
+- **CNSELECTBRANCHBYVIOL**: Use this function to select branches by violation for a constraints analysis. This API routine was f
+- **CNSELECTBRANCHBYZONES**: Use this function to select branches by zones for a constraints analysis. This API routine was first
+- **CNSELECTFGATEBYALL**: Use this function to select ALL flowgates for a constraints analysis. This API routine was first int
+- **CNSELECTFGATEBYCONT**: Use this function to select Contingenct Flowgates Only for a constraints analysis. This API routine 
+- **CNSELECTFGATEBYID**: Use this function to select flowgates by flowgate ID for a constraints analysis. This API routine wa
+- **CNSELECTFGATEBYIMPACT**: Use this function to select flowgates by impact for a constraints analysis. This API routine was fir
+- **CNSELECTFGATEBYVIOL**: Use this function to select flowgates by violation for a constraints analysis. This API routine was 
+- **CNSELECTINTERBYALL**: Use this function to select ALL interfaces for a constraints analysis. This API routine was first in
+- **CNSELECTINTERBYIMPACT**: Use this function to select interfaces by impact for a constraints analysis. This API routine was fi
+- **CNSELECTINTERBYNAME**: Use this function to select interfaces by interface name for a constraints analysis. This API routin
+- **CNSELECTINTERBYNUMBER**: Use this function to select interfaces by interface number for a constraints analysis. This API rout
+- **CNSELECTINTERBYVIOL**: Use this function to select interfaces by violation for a constraints analysis. This API routine was
+- **CNSELECTVOLTAGEBUSESBYVIOL**: Use this function to select buses with monitored voltages by violation. This API routine was first i
+- **CNSELECTVOLTBUSBYALL**: Use this function to select ALL buses with monitored voltages. This API routine was first introduced
+- **CNSELECTVOLTBUSBYAREAS**: Use this function to select buses with monitored voltages by areas. This API routine was first intro
+- **CNSELECTVOLTBUSBYBUSES**: Use this function to select buses with monitored voltages by bus number. This API routine was first 
+- **CNSELECTVOLTBUSBYZONES**: Use this function to select buses with monitored voltages by zones. This API routine was first intro
+- **CNSELECTVOLTBUSESBYDEVIATION**: Use this function to select branches by deviation. This API routine was first introduced in release 
+- **CNSENSUBSELBRANCHES**: Use this function to display the subsystem sensitivities for the first selected branch. This API rou
+- **CNSENSUBSELFLOWGATES**: Use this function to display the subsystem sensitivities for the first selected flowgate. This API r
+- **CNSENSUBSELINTERFACES**: Use this function to display the subsystem sensitivities for the first selected interface. This API 
+- **CNSTCR**: Use this API to get the the factor by which nominal current load is to be multiplied when bus voltag
+- **CNSTPQ**: Use this API to get the the factor by which nominal mva load is to be multiplied when bus voltage ma
+- **CNSTUDYSELBRANCHES**: Use this function to generate a sensitivity analysis for study transfer on the selected branches. Th
+- **CNSTUDYSELFLOWGATES**: Use this function to generate a sensitivity analysis for study transfer on the selected flowgates. T
+- **CNSTUDYSELINTERFACES**: Use this function to generate a sensitivity analysis for study transfer on the selected interfaces. 
+- **CNSUBSELBRANCHES**: Use this function to report on the subsystem branch factors for the selected branches. This API rout
+- **CNSUBSELFLOWGATES**: Use this function to report on the subsystem branch factors for the selected flowgates. This API rou
+- **CNSUBSELINTERFACES**: Use this function to report on the subsystem branch factors for the selected interfaces. This API ro
+- **CNSUMMARYVIOLATIONS**: Use this function to report a summary of violations. This API routine was first introduced in releas
+- **CNTB**: Use this API to tabulate the voltage setpoints and desired voltage bands of voltage-controlling equi
+- **CNTRANSACTSELBRANCHES**: Use this function to display the transactions impact on the selected branches. This API routine was 
+- **CNTRANSACTSELFLOWGATES**: Use this function to display the transactions impact on the selected flowgates. This API routine was
+- **CNTRANSACTSELINTERFACES**: Use this function to display the transactions impact on the selected interfaces. This API routine wa
+- **CNVARSELBRANCHES**: Use this function to display the variations report for the selected branches. This API routine was f
+- **CNVARSELINTERFACES**: Use this function to display the variations report for the selected interfaces. This API routine was
+- **CNVARSELVOLTAGEBUSES**: Use this function to display the variations report for the selected voltage buses. This API routine 
+- **CNVIOLSELBRANCHES**: Use this function to generate a violations report for selected branches. This API routine was first 
+- **CNVIOLSELFLOWGATES**: Use this function to generate a violations report for the selected flowgates. This API routine was f
+- **CNVIOLSELINTERFACES**: Use this function to generate a violations report for the selected interfaces. This API routine was 
+- **CNVIOLSELVOLTAGEBUSES**: Use this function to generate a violations report for the selected buses with monitored voltages. Th
+- **COMPAREFCITC**: Use this function to compare two FCITC reports. This API routine was first introduced in release 35.
+- **CONG**: Use this API to convert generators from their power flow representation in preparation for switching
+- **CONL**: Use this API to convert the constant MVA load for a specified grouping of network loads to a specifi
+- **CONNECTIVITY_CHECK**: Use this API to specify or return the option to enable or disable the solution connectivity checking
+- **CONSTRAIN_INTERFACE_FLOWS**: Use this API to specify or return the value of the OPF option to constrain interface flows. The sett
+- **CONSTRDEFS**: Use this function to enter a set of default MUST Options for later use in Transfer Analysis calculat
+- **CONTROL_AREA_INTERCHANGE**: Use this API to to specify or return the area interchange control option setting to disabled, or ena
+- **CONVERT_SECTION_TO_BUS**: Use this API routine to convert a bus section, one that had been automatically created within a subs
+- **CRCTRUN**: Use this API to run critical clearing time calculation in dynamic simulations. This API routine was 
+- **CSV_TO_RAWX**: Use this API to import a rawx (extended raw data) data table from a CSV (comma-separated values) fil
+- **CSV_TO_RAWX_WITH_METAMODEL**: Use this API to import a rawx (extended raw data) data table from a CSV (comma-separated values) fil
+- **DCCC**: This API routine is obsolete. It has been replaced by the API routine  dccc_2 . Use this API to run 
+- **DCCC_2**: Use this API to run contingency case solutions using a linear network (dc) model (activity DCCC). Th
+- **DCCONTBYCONT**: Use this function to generate a DC contingency report by contingency options This API routine was fi
+- **DCCONTBYMONEL**: Use this function to generate a DC contingency report by monitored elements This API routine was fir
+- **DCCOR**: Use this API to apply corrective actions to the base case using linear programming methods. The corr
+- **DCCOR_2**: Use this API to apply corrective actions to the base case using linear programming methods. The corr
+- **DCLF**: This API routine is obsolete. It has been replaced by the API routine  dclf_2 . Use this API to appl
+- **DCLF_2**: Use this API routine to apply the dc analogy network solution algorithm to the network modeled in th
+- **DCLIST**: Use this API to list dc line models connected to subsystem buses along with their storage locations 
+- **DCLMOD_PACK**: Use this API to remove entries that are marked as unused from the dc line model connection tables an
+- **DCLMOD_UNCONNECTED**: Use this API to list or remove from dynamics working memory those dc line models that are assigned t
+- **DCLMOD_USER**: Use this API to list user-written dc line model definitions or to remove user-written dc line model 
+- **DCPSCOPF**: This API is the DC based Preventive Security Constrained Optimal Power Flow solution (DCPSCOPF). Thi
+- **DCSOLVE**: Use this function to solve the DC load flow . This API routine was first introduced in release 35.0.
+- **DCTRANSFERLIMITSTUDY**: Use this function to execute a DC Study Transfer. This API routine was first introduced in release 3
+- **DC_TAP_ADJUSTMENT**: Use this API to specify or return the option to enable or disable the dc tap adjustment option setti
+- **DEADBD2**: Use this API to Intentional deadband . Usage is described in the Model Functions Chapter of the Mode
+- **DEADBN2**: Use this API to model intentional deadband with "Bow-Tie" hysteresis. Usage is described in the Mode
+- **DELAYU**: Use this API to simulate time delay. Usage is described in the Model Functions Chapter of the Model 
+- **DELTMPFILES**: Delete closed temporary files. PSSE creates a subdirectory within the user's "temporary" directory; 
+- **DETAILSELCONTINGENCIES**: Use this function to display details of the selected contingencies. This API routine was first intro
+- **DETAILSELCONTINGENCIESSP**: Use this function to display details report on the selected contingencies using the Selected Paramet
+- **DFAX**: This API routine is obsolete. It has been replaced by the API routine  dfax_2 . Use this API to cons
+- **DFAX_2**: Use this API to construct a Distribution Factor Data File (activity DFAX). This API routine was firs
+- **DFAX_CONTINGENCY**: Use this API to combine one contingency in the first Distribution Factor file with one contingency i
+- **DFTI**: Use this API to compare tie lines, as contained in the working case, with those of a designated Save
+- **DIFF**: Use this API to compare specified power flow data and solution results, as contained in the working 
+- **DIRECT**: Use this function to capture the terminal output to a file. Also use this function to terminate capt
+- **DIST_3PHASE_BUS_FAULT**: Set Disturbance, contains API routines for applying and removing disturbances during dynamics simula
+- **DIST_3WIND_CLOSE**: Use this API to set a three-winding transformer to in-service during dynamic simulations. This API r
+- **DIST_3WIND_FAULT**: Use this API to apply a fault at the IBUS end of a three-winding transformer during dynamic simulati
+- **DIST_3WIND_TRIP**: Use this API to set a three-winding transformer to out-of-service during dynamic simulations. This A
+- **DIST_BRANCH_CLOSE**: Use this API to set a non-transformer branch or a two-winding transformer to in-service during dynam
+- **DIST_BRANCH_FAULT**: Use this API to apply a fault at the IBUS end of a non-transformer branch or a two-winding transform
+- **DIST_BRANCH_TRIP**: Use this API to set a non-transformer branch or a two-winding transformer to out-of-service during d
+- **DIST_BUS_FAULT**: This API routine is obsolete. It has been replaced by the API routine  dist_3phase_bus_fault . Use t
+- **DIST_BUS_FAULT_2**: This API routine is obsolete. It has been replaced by the API routine  dist_bus_fault_3 . Use this A
+- **DIST_BUS_FAULT_3**: Use this API to apply an unbalanced fault at a bus during dynamic simulations. This API routine was 
+- **DIST_BUS_TRIP**: Use this API to disconnect a bus during dynamic simulations. This API routine was first introduced i
+- **DIST_CLEAR_FAULT**: Use this API to clear a fault during dynamic simulations. The fault must have previously been applie
+- **DIST_DEF_3PHASE_BUS_FAULT**: Set Disturbance Definition, contains API routines for Critical Clearing Time Calculation. Use this A
+- **DIST_DEF_3WIND_FAULT**: Use this API to define a fault at the IBUS end of a three-winding transformer in dynamic simulations
+- **DIST_DEF_BRANCH_FAULT**: Use this API to define a fault at the IBUS end of a non-transformer branch or a two-winding transfor
+- **DIST_DEF_SCMU_FAULT_3**: Use this API to define an unbalanced fault at a bus in dynamic simulations. This API routine was fir
+- **DIST_DEF_SPCB_FAULT_2**: Use this API routine to define a branch unbalance in dynamic simulations. This API routine was first
+- **DIST_MACHINE_TRIP**: Use this API to set a machine to out-of-service during dynamic simulations. This API routine was fir
+- **DIST_SCMU_FAULT**: This API routine is obsolete. It has been replaced by the API routine  dist_scmu_fault_2 . Use this 
+- **DIST_SCMU_FAULT_2**: This API routine is obsolete. It has been replaced by the API routine  dist_scmu_fault_3 . Use this 
+- **DIST_SCMU_FAULT_3**: Use this API to calculate an unbalanced fault and apply the equivalent positive sequence fault admit
+- **DIST_SPCB_FAULT**: This API routine is obsolete. It has been replaced by the API routine  dist_spcb_fault_2 . Use this 
+- **DIST_SPCB_FAULT_2**: Use this API routine to run the second release of the dynamics branch unbalance function. Use this A
+- **DLST**: Use this API to tabulate specified portions of one or more of the PSSE dynamics data storage arrays.
+- **DOCU**: Use this API to tabulate the data associated with equipment models referenced in the user's simulati
+- **DOCUCHK**: Use this API to validate a CON inputs using test flag. Usage is described in the Model Functions Cha
+- **DOCUCHKBRANCH**: Use this API to perform DOCU check of a branch and 2-winding transformer specified as ICONs in model
+- **DOCUCHKICON**: Use this API to validate an ICON against a range. Usage is described in the Model Functions Chapter 
+- **DOCUCHKICONABS**: Use this API to validate absolute value of an ICON against a range. Usage is described in the Model 
+- **DOCUCHKICONMSG**: Use this API to produce messages for icon violations. Usage is described in the Model Functions Chap
+- **DOCUCHKINT**: Use this API to validate a CON against an integer range. Usage is described in the Model Functions C
+- **DOCUCHKLOAD**: Use this API to perform DOCU check of load specified as ICONs in models. Usage is described in the M
+- **DOCUCHKMACHINE**: Use this API to perform DOCU check of machine specified as ICONs in models. Usage is described in th
+- **DOCUCHKMSG**: Use this API to produce messages for con violations. Usage is described in the Model Functions Chapt
+- **DOCUCHKPAIR**: Use this API to validate a pair of scaled CON inputs using test flag. Usage is described in the Mode
+- **DOCUCHKPARALLELBRANCH**: Use this API to DOCU check of parallel branches specified as ICONs in models. Usage is described in 
+- **DOCUCHKREMBUS**: Use this API to DOCU check of remote bus specified in models. Usage is described in the Model Functi
+- **DOCUHEADING**: Use this API to display model heading and model ID. This API routine was first introduced in release
+- **DROPMODELLIBRARY**: Use this API to remove a library from the list being searched for library models. This API routine w
+- **DROPMODELPROGRAM**: Use this API to remove a model from the list of known library models; library models are added to th
+- **DSCN**: Use this API to electrically disconnect a bus (activity DSCN). This API routine was first introduced
+- **DUPLICATE_CNTLABEL_CHECK**: Use this API to specify or return the option to enable or disable the duplicated contingency labels 
+- **DYDA**: Use this API to replicate dynamics model data in the form of a Dynamics Data Input file. This API ro
+- **DYNAMICSMODE**: Use this API to return PSSE to dynamics mode following the use of the POWERFLOWMODE API while in dy-
+- **DYNAMICS_SOLUTION_PARAMS**: This API routine is obsolete. It has been replaced by the API routine  dynamics_solution_param_2 . U
+- **DYNAMICS_SOLUTION_PARAM_2**: Use this API to modify the dynamic simulation solution parameters (except the channel output filenam
+- **DYNEXPORTCSV**: Use this API to export dynamics engine and dynamics model messages that are displayed after running 
+- **DYN_ADD_SHUNT**: Use this API to add a shunt in a model. Usage is described in the Model Functions Chapter of the Mod
+- **DYN_REMOVE_SHUNT**: Use this API to remove a shunt in a model. Usage is described in the Model Functions Chapter of the 
+- **DYRE_ADD**: This API routine is obsolete. It has been replaced by the API routine  dyre_add_2 . Use this API to 
+- **DYRE_ADD_2**: Use this API to read a Dynamics Model Raw Data File and append the model references specified in its
+- **DYRE_NEW**: This API routine is obsolete. It has been replaced by the API routine  dyre_new_2 . Use this API to 
+- **DYRE_NEW_2**: Use this API to clear dynamics working memory, read a Dynamics Data File, and place the model refere
+- **Dynamic Simulation Output Channel Operation**: Output Channel Operations contains API routines that deals with managing channel output operations, 
+- **ECDI**: Use this API to place machines in a specified subsystem on- or off-line to satisfy a given subsystem
+- **ECHO**: Use this API to enable or disable response echoing (activity ECHO). This API routine was first intro
+- **EEQV**: Use this API to construct an electrical equivalent of a specified subsystem of the working case (act
+- **ENCODE_BUS_NAME**: Use this API to encode bus name and base voltage left justified in outbuf. This API routine was firs
+- **EQRD**: Use this API to build an electrical equivalent of radial and, optionally, two-point Type 1 buses in 
+- **ERUN**: Use this API to calculate PSSE state-space dynamic simulations of excitation system response tests. 
+- **ESTR_OPEN_CIRCUIT_TEST**: Use this API to initialize a PSSE dynamic simulation for excitation system open circuit response sim
+- **ESTR_RESPONSE_RATIO_TEST**: Use this API to initialize a PSSE dynamic simulation for excitation system response ratio test simul
+- **EXAM**: Use this API to tabulate all power flow data pertaining to a specified bus (activity EXAM). This API
+- **EXCLUDESELECTEDCONTS**: Use this function to exclude the selected contingencies. This API routine was first introduced in re
+- **EXCSAT**: Use this API to calculate Exciter saturation factor. Usage is described in the Model Functions Chapt
+- **EXC_FEX**: Use this API to Calculates the Fex output (rectfiier regulation equation in IEEE 421p5 Standard). Us
+- **EXC_FEX_INI**: Use this API to Initializes the Fex block (rectifier regulation block). Usage is described in the Mo
+- **EXC_PW_SOURCE_2**: Use this API to Calculate exciter power source output. Usage is described in the Model Functions Cha
+- **EXC_PW_SOURCE_A**: Use this API to Calculate exciter power source output. Usage is described in the Model Functions Cha
+- **EXC_PW_SOURCE_B**: Use this API to Calculate exciter power source output. Usage is described in the Model Functions Cha
+- **EXECUTEACCONT**: Use this function to run the AC contingency analysis load flow. This API routine was first introduce
+- **EXITACTIVITYACCONT**: Use this function to terminate the ACCONT Activities. This function frees up the memory allocations 
+- **EXITACTIVITYMUST**: Use this function to terminate the pss must module Activities. This function frees up the memory all
+- **EXTR**: Use this API to purge specified buses and all branches connected to them from the working case (acti
+- **FACT**: Use this API to factorize the network admittance matrix in preparation for switching studies and dyn
+- **FACTDS_NOGINT**: Use this API to admittance matrix factorization without Generic Network Element (GNE) initialization
+- **FACTS_CHNG_2**: This API routine is obsolete. It has been replaced by the API routine  facts_chng_3 . Use this API r
+- **FACTS_CHNG_3**: Use this API routine to modify the data of an existing FACTS device in the working case (see PSSE Pr
+- **FACTS_DATA**: This API routine is obsolete. It has been replaced by the API routine  facts_data_2 . Use this API t
+- **FACTS_DATA_2**: This API routine is obsolete. It has been replaced by the API routine  facts_data_3 . Use this API t
+- **FACTS_DATA_3**: Use this API to modify the data of an existing FACTS device in the working case, or to add a new FAC
+- **FCITC2LINE**: Use this function to generate a 2 LINE multiple fcitc report. This API routine was first introduced 
+- **FCITCAC**: Use this function to generate an AC multiple fcitc report. This API routine was first introduced in 
+- **FCITCACMULT**: This API routine was first introduced in release 35.1.0.
+- **FCITCACSINGLE**: This API routine was first introduced in release 35.1.0.
+- **FCITCBASE**: Use this function to generate a BASE multiple fcitc report. This API routine was first introduced in
+- **FCITCBASEMULT**: This API routine was first introduced in release 35.1.0.
+- **FCITCBASESINGLE**: This API routine was first introduced in release 35.1.0.
+- **FCITCMULT**: This API routine was first introduced in release 35.1.0.
+- **FCITCSINGLE**: This API routine was first introduced in release 35.1.0.
+- **FCITCSUBS**: This API routine was first introduced in release 35.1.0.
+- **FCITCTLTG**: Use this function to generate a TLTG multiple fcitc report. This API routine was first introduced in
+- **FCITCWIDE**: Use this function to generate a WIDE multiple fcitc report. This API routine was first introduced in
+- **FCLIST**: Use this API to list FACTS device models connected to subsystem buses along with their storage locat
+- **FCTBLOCK**: Use this API to block a FACTS device. This API routine was first introduced in release 36.0.0.
+- **FCTCNTL0**: Use this API to set control mode of a FACTS device to zero. This API routine was first introduced in
+- **FCTMOD_PACK**: Use this API to remove entries that are marked as unused from the FACTS device model connection tabl
+- **FCTMOD_REMOVE**: Use this API to remove the FACTS device model from a specified FACTS device. This API routine was fi
+- **FCTMOD_STATUS**: Use this API to change the status of the FACTS device model at a specified FACTS device. This API ro
+- **FCTMOD_UNCONNECTED**: Use this API to list or remove from dynamics working memory those FACTS device models that are assig
+- **FCTMOD_USER**: Use this API to list user-written FACTS device model definitions or to remove user-written FACTS dev
+- **FCTSAUXMOD_REMOVE**: Use this API to remove an auxiliary signal model from the specified injection point of a designated 
+- **FCTSAUXMOD_STATUS**: Use this API to change the status of the auxiliary signal model at the specified injection point of 
+- **FCTSTAT**: Use this API to get the FACTS device status, true if blocked (i.e. not in-service). This API routine
+- **FDNS**: Use this API to apply the fixed slope decoupled Newton-Raphson power flow calculation (activity FDNS
+- **FETCH_ADJVAR_TERM_NODE**: Use this API to obtain the terminal node to which an OPF adjustable bus shunt is connected to. This 
+- **FETCH_INDMACHINE_TERM_NODE**: Use this API to obtain the terminal node to which a machine is connected to. This API routine was fi
+- **FETCH_LOAD_TERM_NODE**: Use this API to obtain the terminal node to which a load is connected to. This API routine was first
+- **FETCH_MACHINE_TERM_NODE**: Use this API to obtain the terminal node to which a machine is connected to. This API routine was fi
+- **FETCH_SHUNT_TERM_NODE**: Use this API to obtain the terminal node to which a shunt is connected to. This API routine was firs
+- **FETCH_SWS_SHUNT_TERM_NODE**: This API routine is obsolete. It has been replaced by the API routine  fetch_sws_shunt_term_node_2 .
+- **FETCH_SWS_SHUNT_TERM_NODE_2**: Use this API to obtain the terminal node to which a switched shunt is connected to. This API routine
+- **FILE_OVERWRITE**: Use this API to specify or return the option to set the file overwrite option setting to either ask 
+- **FINAL_OPF_BARRIER_COEFF**: Use this API to specify or return the value of the final coefficient value that the barrier function
+- **FIND**: Use this API to tabulate a list of buses matching a partial extended bus name (activity FIND). This 
+- **FLAT**: This API routine is obsolete. It has been replaced by the API routine  flat_2 . Use this API to spec
+- **FLAT_2**: This API routine is the second release of the flat conditions function. Use this API routine to spec
+- **FLAT_START**: Use this API to specify or return the option to enable or disable the voltage flat start option sett
+- **FLOW1M**: Use this API to calculate flow on a branch . This API routine was first introduced in release 36.0.0
+- **FLOWGATESENSITIVITY**: Use this function to generate the monitored elements sensitivities for specified flowgates This API 
+- **FNSL**: Use this API to apply the Newton-Raphson power flow calculation (activity FNSL). This API routine wa
+- **FORGETSTUDYTRANSFER**: Use this function to remove the current Study Transfer from memory. This API routine was first intro
+- **GCAP**: This API routine is obsolete. It has been replaced by the API routines ReadCapCurves and GCAP_2 . Us
+- **GCAP_2**: Use this API to print a report of machine loading and reactive power limit data (activity GCAP). Opt
+- **GDIF**: Use this API to calculate differences between the working case and a designated Saved Case (activity
+- **GEESAT**: Use this API to calculate generator saturation factor (exponential saturation). Usage is described i
+- **GENCHK**: Use this API to the machine index. Usage is described in the Model Functions Chapter of the Model Li
+- **GENCHK2**: Use this API to the machine index. This API routine was first introduced in release 36.0.0.
+- **GENDETAILS**: Use this function to list the details for a specific subsystem. This API routine was first introduce
+- **GENDSP**: Use this API to impose a contingency specified in the Distribution Factor Data file and apply the ge
+- **GENDSP_2**: Use this API to impose a contingency specified in the Distribution Factor Data file and apply the ge
+- **GENERATIONSENSITIVITY**: Use this function to calculate the generator sensitivites for a given study transfer This API routin
+- **GENS**: Use this API to tabulate the loading and voltage conditions at plant buses (activity GENS). This API
+- **GENSAT**: Use this API to calculate generator saturation factor (quadratic saturation). Usage is described in 
+- **GENSENDETAIL**: Use this function to generate a detailed report for generator sensitivites on the current study tran
+- **GENSENSUMMARY**: Use this function to generate a summary table for generator sensitivites on the current study transf
+- **GENTRP**: Use this API to trip machine. Usage is described in the Model Functions Chapter of the Model Library
+- **GEOL**: Use this API to tabulate the loading and voltage conditions at the generator terminals for online ma
+- **GETAUTOBUBBLE**: These API routines return data and results of MUST operations. These routines do not record themselv
+- **GETBRANCHSEQCURRENTS**: Use this API to calculate branch sequence currents (p.u. of system MVA basse). Usage is described in
+- **GETCONTINGENCYSAVEDCASE**: Use this API routine to place the working case in the form of a specified system condition as calcul
+- **GETEXCLUDEDBRANCHES**: Use this function to get list of exclude branches. This API routine was first introduced in release 
+- **GETEXCLUDEDCONTINGENCIES**: Use this function to get list of exclude contingencies. This API routine was first introduced in rel
+- **GETEXCLUDEDFLOWGATES**: Use this function to get list of exclude flowgates. This API routine was first introduced in release
+- **GETEXCLUDEDINTERFACES**: Use this function to get list of exclude interfaces. This API routine was first introduced in releas
+- **GETEXCLUDEDVOLTAGEBUSES**: Use this function to get list of exclude voltagebuses. This API routine was first introduced in rele
+- **GETFINALBALANCE**: Use this API to return the value of the final balance flow for the given area or zone. This API rout
+- **GETFINALFLOW**: Use this API to return the value of the final flow between two given areas or zones. This API routin
+- **GETFTC**: Use this API to the "From", "to", bus index and the circuit id for branches incliding 2-winding tran
+- **GETFTC3**: Use this API to the "From", "to", "third" bus index and the circuit id for 3-winding transformer. Th
+- **GETIDOFCONTINGENCYBYNAME**: Use this API to return the contingency id by name . This API routine was first introduced in release
+- **GETIDOFFLOWGATEBYNAME**: Use this API to return the flowgate id by name . This API routine was first introduced in release 35
+- **GETIDOFINTERFACEBYNAME**: Use this API to return the interface id by name . This API routine was first introduced in release 3
+- **GETIDOFVOLTAGEBUSBYNAME**: Use this API to return the voltage bus id by name . This API routine was first introduced in release
+- **GETINITBALANCE**: Use this API to return the value of the initial balance flow for the given area or zone. This API ro
+- **GETINITIALFLOW**: Use this API to return the value of the initial flow between two given areas or zones. This API rout
+- **GETIPFFACTOR**: Use this API to return the IPF Factor between two given areas or zones. This API routine was first i
+- **GETMACHSEQCURRENTS**: Use this API to calculate machine sequence currents. Usage is described in the Model Functions Chapt
+- **GETNAMEOFCONTINGENCYBYID**: Use this API to return the contingency name by id . This API routine was first introduced in release
+- **GETNAMEOFFLOWGATEBYID**: Use this API to return the flowgate name by id . This API routine was first introduced in release 35
+- **GETNAMEOFINTERFACEBYID**: Use this API to return the interface name by id . This API routine was first introduced in release 3
+- **GETNAMEOFVOLTAGEBUSBYID**: Use this API to return the voltage bus name by id . This API routine was first introduced in release
+- **GETNUMAUTOBUBBLE**: Use this API to return the numbers for the given area or zone. This API routine was first introduced
+- **GETNUMOFEXCLUDEDBRANCHES**: Use this API to return the number of excluded branches. This API routine was first introduced in rel
+- **GETNUMOFEXCLUDEDCONTINGENCIES**: Use this API to return the number of excluded contingencies. This API routine was first introduced i
+- **GETNUMOFEXCLUDEDFLOWGATES**: Use this API to return the number of excluded flowgates. This API routine was first introduced in re
+- **GETNUMOFEXCLUDEDINTERFACES**: Use this API to return the number of excluded interfaces. This API routine was first introduced in r
+- **GETNUMOFEXCLUDEDVOLTAGEBUSES**: Use this API to return the number of excluded ac voltage buses. This API routine was first introduce
+- **GETPHASEVOLTAGES**: Use this API to calculate bus phase voltages. Usage is described in the Model Functions Chapter of t
+- **GETSEQUENCEVOLTAGES**: Use this API to calculate bus sequence voltages. Usage is described in the Model Functions Chapter o
+- **GETTPFBALANCE**: Use this API to return the value of the TPF factor for the given area or zone . This API routine was
+- **GET_ACBUS**: This section describes the routines that can return the current values of internal variables to the 
+- **GET_ALFA**: Use this API to return the two terminal dc line alpha. This API routine was first introduced in rele
+- **GET_ALFMIN**: Use this API to return the two terminal dc line maximum alpha. This API routine was first introduced
+- **GET_ALFMX**: Use this API to return the two terminal dc line minimum alpha. This API routine was first introduced
+- **GET_ANGLE**: Use this API to return the angle. This API routine was first introduced in release 36.0.0.
+- **GET_ANGMAX**: Use this API to return the commutating resistance. This API routine was first introduced in release 
+- **GET_ANGMIN**: Use this API to return the actual tap ratio. This API routine was first introduced in release 36.0.0
+- **GET_B2S**: Use this API to return the half of the line charging shunt. This API routine was first introduced in
+- **GET_BASFRQ**: Use this API to return the system base frequency (Hz). This API routine was first introduced in rele
+- **GET_BASVLT**: Use this API to return the bus base kV. This API routine was first introduced in release 36.0.0.
+- **GET_BSFREQ**: Use this API to return the bsfreq. This API routine was first introduced in release 36.0.0.
+- **GET_BSWICH**: Use this API to return the actual total shunt admittance presently switched on at the bus in MVA. Th
+- **GET_BUSNAM**: Use this API to return the bus name. This API routine was first introduced in release 36.0.0.
+- **GET_CDGNFR**: Use this API to return the distributed generation load quantities in pu of system MVA. This API rout
+- **GET_CFDLFR**: Use this API to return the complex (gross) constant power, current and admittance loads in p.u. of s
+- **GET_CHAR_LENGTH**: Prior to calling any of the subsystem data retrieval APIs, space for the array that is to receive th
+- **GET_CHRICN**: Use this API to return the used to stored character ICON (sized to as many as number of ICONs used b
+- **GET_CLODFR**: Use this API to return the complex (net) constant power, current and admittance loads in p.u. of sys
+- **GET_CNVANG**: Use this API to return the multi-terminal dc line converter dc current injection. This API routine w
+- **GET_CNVCUR**: Use this API to return the multi-terminal dc line converter minimum alpha/gamma angle. This API rout
+- **GET_CNVTAP**: Use this API to return the multi-terminal dc line converter power/current/voltage setpoint. This API
+- **GET_CNVTYP**: Use this API to return the multi-terminal dc line converter real power seen from ac network. This AP
+- **GET_CON**: Use this API to return the real (floating point) model data. This API routine was first introduced i
+- **GET_CONMSGERROR**: This section describes the routines that can return parameters, values that are fixed and do not cha
+- **GET_CONMSGNONE**: Use this API to return the severity value of "no error" for dsconchk* routines, used for error repor
+- **GET_CONMSGWARN**: Use this API to return the severity value of "warning" for dsconchk* routines, used for error report
+- **GET_CON_DSCRPT**: Use this API to return the con_dscrpt. This API routine was first introduced in release 36.0.0.
+- **GET_CURNT**: Use this API to return the current injection at a bus. This API routine was first introduced in rele
+- **GET_DC**: Use this API to return the two terminal dc line current . This API routine was first introduced in r
+- **GET_DC2NAM**: Use this API to return the two-terminal dc line name. This API routine was first introduced in relea
+- **GET_DC2SIG**: Use this API to return the dc2sig. This API routine was first introduced in release 36.0.0.
+- **GET_DCIND**: Use this API to return the multi-terminal dc line dc link inductance (millihenries). This API routin
+- **GET_DCMSIG**: Use this API to return the dcmsig. This API routine was first introduced in release 36.0.0.
+- **GET_DCNAME**: Use this API to return the multi-terminal dc line dc bus name. This API routine was first introduced
+- **GET_DCPF**: Use this API to return the multi-terminal dc line converter area number. This API routine was first 
+- **GET_DCRES**: Use this API to return the two terminal dc line converter dc link resistance (ohms). This API routin
+- **GET_DCSETP**: Use this API to return the multi-terminal dc line converter maximum alpha/gamma angle. This API rout
+- **GET_DELT**: Use this API to return the DELT. This API routine was first introduced in release 36.0.0.
+- **GET_DELTI**: Use this API to return the two terminal dc line margin entered in per unit of desired dc power or cu
+- **GET_DERMWTHRESH**: Use this API to return the DERMWThresh. This API routine was first introduced in release 36.0.0.
+- **GET_DERVTTHRESH**: Use this API to return the DERVtThresh. This API routine was first introduced in release 36.0.0.
+- **GET_DOCUCHKERR_EQUAL**: Use this API to return the value to signal if CON equal to test value. This API routine was first in
+- **GET_DOCUCHKERR_GREATEROREQ**: Use this API to return the value to signal if CON greater than or equal to test value. This API rout
+- **GET_DOCUCHKERR_GREATERTHAN**: Use this API to return the value to signal if CON greater than test value. This API routine was firs
+- **GET_DOCUCHKERR_INCLHIRANGE**: Use this API to return the value to signal if CON not within range, second value inclusive. This API
+- **GET_DOCUCHKERR_INCLLOWRANGE**: Use this API to return the value to signal if CON not within range, first value inclusive. This API 
+- **GET_DOCUCHKERR_INCLUSIVERANGE**: Use this API to return the value to signal if CON not within inclusive range. This API routine was f
+- **GET_DOCUCHKERR_LESSOREQ**: Use this API to return the value to signal if CON less than or equal to test value. This API routine
+- **GET_DOCUCHKERR_LESSTHAN**: Use this API to return the value to signal if CON less than test value. This API routine was first i
+- **GET_DOCUCHKERR_NOTEQUAL**: Use this API to return the value to signal if CON not equal to test value. This API routine was firs
+- **GET_DOCUCHKERR_NOTINCLHIRANGE**: Use this API to return the value to signal if CON not outside range, second value inclusive. This AP
+- **GET_DOCUCHKERR_NOTINCLLOWRANGE**: Use this API to return the value to signal if CON not outside range, first value inclusive. This API
+- **GET_DOCUCHKERR_NOTINCLRANGE**: Use this API to return the value to signal if CON not outside inclusive range. This API routine was 
+- **GET_DOCUCHKERR_NOTRANGE**: Use this API to return the value to signal if CON not outside exclusive range. This API routine was 
+- **GET_DOCUCHKERR_RANGE**: Use this API to return the value to signal if CON not within exclusive range. This API routine was f
+- **GET_DSTATE**: Use this API to return the derivative of state variable. This API routine was first introduced in re
+- **GET_EBASE**: Use this API to return the multi-terminal dc line converter dc bus voltage. This API routine was fir
+- **GET_EBASEI**: Use this API to return the two terminal dc line inverter primary base ac voltage in kV. This API rou
+- **GET_EBASER**: Use this API to return the two terminal dc line rectifier primary base ac voltage in kV. This API ro
+- **GET_ECOMP**: Use this API to return the ecomp. This API routine was first introduced in release 36.0.0.
+- **GET_EFD**: Use this API to return the efd. This API routine was first introduced in release 36.0.0.
+- **GET_ETERM**: Use this API to return the eterm. This API routine was first introduced in release 36.0.0.
+- **GET_EXCITER_VEMAX**: Use this API to Calculate exciter VEMAX limit (when VEMAX is a function of exciter saturation) . Usa
+- **GET_FCNAME**: Use this API to return the FACTS device name. This API routine was first introduced in release 36.0.
+- **GET_FCREM**: Use this API to return the FACTS device remotely regulated bus. This API routine was first introduce
+- **GET_FCSBUS**: Use this API to return the FACTS device sending bus index. This API routine was first introduced in 
+- **GET_FCSHMX**: Use this API to return the FACTS device sending end maximum shunt current. This API routine was firs
+- **GET_FCTBUS**: Use this API to return the FACTS device terminal bus index. This API routine was first introduced in
+- **GET_FCTREF**: Use this API to return the fctref. This API routine was first introduced in release 36.0.0.
+- **GET_FCTSIG**: Use this API to return the fctsig. This API routine was first introduced in release 36.0.0.
+- **GET_FCVSET**: Use this API to return the FACTS device sending end bus voltage set point. This API routine was firs
+- **GET_FQSHNT**: Use this API to return the FACTS sending reactive power. This API routine was first introduced in re
+- **GET_FRELVTHRESH**: Use this API to return the FRelVThresh. This API routine was first introduced in release 36.0.0.
+- **GET_FREQS**: Use this API to return the FREQS. This API routine was first introduced in release 36.0.0.
+- **GET_GAMA**: Use this API to return the two terminal dc line gamma. This API routine was first introduced in rele
+- **GET_GAMMIN**: Use this API to return the two terminal dc line minimum gamma. This API routine was first introduced
+- **GET_GAMMX**: Use this API to return the two terminal dc line maximum gamma. This API routine was first introduced
+- **GET_GB**: Use this API to return the negative reciprocal of the actual branch or transformer impedance in p.u.
+- **GET_GBLINE**: Use this API to return the negative reciprocal of the nominal ac line impedance. This API routine wa
+- **GET_GENTAP**: Use this API to return the machine transformer tap. This API routine was first introduced in release
+- **GET_GREF**: Use this API to return the gref. This API routine was first introduced in release 36.0.0.
+- **GET_ICOM**: Use this API to return the branch status. This API routine was first introduced in release 36.0.0.
+- **GET_ICON**: Use this API to return the Integer constants. This API routine was first introduced in release 36.0.
+- **GET_ICON_DSCRPT**: Use this API to return the icon_dscrpt. This API routine was first introduced in release 36.0.0.
+- **GET_IFLAG**: Use this API to return the IFLAG. This API routine was first introduced in release 36.0.0.
+- **GET_IMARYS**: Use this API to return the imarys. This API routine was first introduced in release 36.0.0.
+- **GET_IMCCNX**: Use this API to return the imccnx. This API routine was first introduced in release 36.0.0.
+- **GET_IMELTRQ**: Use this API to return the imeltrq. This API routine was first introduced in release 36.0.0.
+- **GET_IMLDTRQ**: Use this API to return the imldtrq. This API routine was first introduced in release 36.0.0.
+- **GET_IMSPARE**: Use this API to return the imspare. This API routine was first introduced in release 36.0.0.
+- **GET_IMTPLOD**: Use this API to return the imtplod. This API routine was first introduced in release 36.0.0.
+- **GET_IMTQLOD**: Use this API to return the imtqlod. This API routine was first introduced in release 36.0.0.
+- **GET_INDX3W**: Use this API to return the the 3-winding transformer index of a 2-winding transformer record used to
+- **GET_INTICN**: Use this API to return the scartch memory location for storing integer data (sized to as many as num
+- **GET_IPI**: Use this API to return the two terminal dc line inverter converter bus index. This API routine was f
+- **GET_IPR**: Use this API to return the two terminal dc line rectifier converter bus index. This API routine was 
+- **GET_IPRT**: Use this API to return the current report device unit number. This API routine was first introduced 
+- **GET_ISORCE**: Use this API to return the machine complex Norton current source (p.u. of system MVA) . This API rou
+- **GET_ITER**: Use this API to return the number of dynamic simulation iterations. This API routine was first intro
+- **GET_ITMXDS**: Use this API to return the ITMXDS. This API routine was first introduced in release 36.0.0.
+- **GET_JCODE**: Use this API to return the bus type code. This API routine was first introduced in release 36.0.0.
+- **GET_KNUM**: Use this API to return the single entry branch index. This API routine was first introduced in relea
+- **GET_KPAUSE**: Use this API to return the KPAUSE. This API routine was first introduced in release 36.0.0.
+- **GET_KTRIP**: Use this API to return the KTRIP. This API routine was first introduced in release 36.0.0.
+- **GET_LCREF**: Use this API to return the lcref. This API routine was first introduced in release 36.0.0.
+- **GET_LDAREA**: Use this API to return the area array index for load. This API routine was first introduced in relea
+- **GET_LDDGNFL**: Use this API to return the DER status on the load record. This API routine was first introduced in r
+- **GET_LDOWNR**: Use this API to return the owner array index for load. This API routine was first introduced in rele
+- **GET_LDSTAT**: Use this API to return the load status. This API routine was first introduced in release 36.0.0.
+- **GET_LDSTR2**: Use this API to return the ldstr2. This API routine was first introduced in release 36.0.0.
+- **GET_LDSTRT**: Use this API to return the ldstrt. This API routine was first introduced in release 36.0.0.
+- **GET_LDZONE**: Use this API to return the zone array index for load. This API routine was first introduced in relea
+- **GET_LOADID**: Use this API to return the load id. This API routine was first introduced in release 36.0.0.
+- **GET_LODBKVTHRESH**: Use this API to return the LodBkVThresh. This API routine was first introduced in release 36.0.0.
+- **GET_LODID**: Use this API to return the LODID. This API routine was first introduced in release 36.0.0.
+- **GET_LODMWTHRESH**: Use this API to return the LodMWThresh. This API routine was first introduced in release 36.0.0.
+- **GET_LODPQTHRESH**: Use this API to return the LodPQThresh. This API routine was first introduced in release 36.0.0.
+- **GET_LODVTTHRESH**: Use this API to return the LodVtThresh. This API routine was first introduced in release 36.0.0.
+- **GET_LSYSAN**: Use this API to return the LSYSAN. This API routine was first introduced in release 36.0.0.
+- **GET_MACBLKD**: Use this API to return the macblkd. This API routine was first introduced in release 36.0.0.
+- **GET_MACHID**: Use this API to return the machine id. This API routine was first introduced in release 36.0.0.
+- **GET_MACNUM**: Use this API to return the machine array index. This API routine was first introduced in release 36.
+- **GET_MARGIN**: Use this API to return the multi-terminal dc line converter resistance to ground. This API routine w
+- **GET_MBASE**: Use this API to return the machine MVA base. This API routine was first introduced in release 36.0.0
+- **GET_MCARYS**: Use this API to return the mcarys. This API routine was first introduced in release 36.0.0.
+- **GET_MCSTAT**: Use this API to return the machine staus. This API routine was first introduced in release 36.0.0.
+- **GET_MDC**: Use this API to return the two terminal dc line control mode: 0 = blocked, 1 = power, 2 = current. T
+- **GET_MDCNAM**: Use this API to return the multi-terminal dc line name. This API routine was first introduced in rel
+- **GET_MIDTRM**: Use this API to return the MIDTRM. This API routine was first introduced in release 36.0.0.
+- **GET_MODE**: Use this API to return the MODE. This API routine was first introduced in release 36.0.0.
+- **GET_MSGTYPE_ERROR**: Use this API to return the severity value of "error" for the outputmodelmsgs routine, used for error
+- **GET_MSGTYPE_INFO**: Use this API to return the severity value of "informational" for the outputmodelmsgs routine, used f
+- **GET_MSGTYPE_WARN**: Use this API to return the severity value of "warning" for the outputmodelmsgs routine, used for err
+- **GET_MSTATE**: Use this API to return the MSTATE value. MSTATE is meaningful in MODEs one through four and indicate
+- **GET_NBI**: Use this API to return the Number of bridges in series for inverter. This API routine was first intr
+- **GET_NBR**: Use this API to return the Number of bridges in series for rectifier. This API routine was first int
+- **GET_NBRIDG**: Use this API to return the multi-terminal dc line converter reactive power seen from ac network. Thi
+- **GET_NCONV**: Use this API to return the number of multi-terminal dc line terminals in dc network. This API routin
+- **GET_NINTEG**: Use this API to return the NINTEG. This API routine was first introduced in release 36.0.0.
+- **GET_NLWTRB**: Use this API to return the nlwtrb. This API routine was first introduced in release 36.0.0.
+- **GET_NSWSTP**: Use this API to return the switched shunt number of steps per block. This API routine was first intr
+- **GET_NTAPOS**: Use this API to return the transformer number of tap positions available. This API routine was first
+- **GET_NUMARE**: Use this API to return the area number. This API routine was first introduced in release 36.0.0.
+- **GET_NUMLOD**: Use this API to return the numlod. This API routine was first introduced in release 36.0.0.
+- **GET_NUMOWN**: Use this API to return the owner number. This API routine was first introduced in release 36.0.0.
+- **GET_NUMSWS**: Use this API to return the numsws. This API routine was first introduced in release 36.0.0.
+- **GET_NUMTRM**: Use this API to return the bus array index. This API routine was first introduced in release 36.0.0.
+- **GET_NUMZON**: Use this API to return the zone number. This API routine was first introduced in release 36.0.0.
+- **GET_OEL_ACTIVE**: Use this API to return the oel_active. This API routine was first introduced in release 36.0.0.
+- **GET_OLDERV**: Use this API to return the earlier value of derivative of state variable. This API routine was first
+- **GET_ORGDCMODE**: Use this API to return the original multi-terminal dc line mode. This API routine was first introduc
+- **GET_ORGFCSTAT**: Use this API to return the original FACTS device mode. This API routine was first introduced in rele
+- **GET_ORGICOM**: Use this API to return the original branch status. This API routine was first introduced in release 
+- **GET_ORGJCODE**: Use this API to return the original bus type code. This API routine was first introduced in release 
+- **GET_ORGMDC**: Use this API to return the original 2-terminal dc line status. This API routine was first introduced
+- **GET_ORGVSCMDC**: Use this API to return the original VSCDC control mode. This API routine was first introduced in rel
+- **GET_ORGVSCTYP**: Use this API to return the original VSCDC converter type. This API routine was first introduced in r
+- **GET_PAC**: Use this API to return the multi-terminal dc line converter alpha or gamma. This API routine was fir
+- **GET_PACI**: Use this API to return the two terminal dc line inverter ac active power. This API routine was first
+- **GET_PACR**: Use this API to return the two terminal dc line rectifier ac active power. This API routine was firs
+- **GET_PELEC**: Use this API to return the pelec. This API routine was first introduced in release 36.0.0.
+- **GET_PGENMC**: Use this API to return the machine active power (p.u. of system MVA). This API routine was first int
+- **GET_PHSHTB**: Use this API to return the flag to indicate if the transformer impedance correction table is sensiti
+- **GET_PHSVLT**: Use this API to return the PHSVLT. This API routine was first introduced in release 36.0.0.
+- **GET_PMAXMC**: Use this API to return the machine maximum active power (p.u. of machine MVA). This API routine was 
+- **GET_PMAXMCD**: Use this API to return the pmaxmcd. This API routine was first introduced in release 36.0.0.
+- **GET_PMECH**: Use this API to return the pmech. This API routine was first introduced in release 36.0.0.
+- **GET_PMINMC**: Use this API to return the machine minimum active power (p.u. of machine MVA). This API routine was 
+- **GET_PMINMCD**: Use this API to return the pminmcd. This API routine was first introduced in release 36.0.0.
+- **GET_PQCNOD**: Use this API to return the . This API routine was first introduced in release 36.0.0.
+- **GET_PQCONT**: Use this API to return the transformer signed bus sequence number of the bus whose voltage is contro
+- **GET_PSANGL**: Use this API to return the transformer winding 1 phase shift angle in radians . This API routine was
+- **GET_QAC**: Use this API to return the multi-terminal dc line converter tap setting. This API routine was first 
+- **GET_QACI**: Use this API to return the two terminal dc line inverter ac reactive power. This API routine was fir
+- **GET_QACR**: Use this API to return the two terminal dc line rectifier ac reactive power. This API routine was fi
+- **GET_QELEC**: Use this API to return the qelec. This API routine was first introduced in release 36.0.0.
+- **GET_QGENMC**: Use this API to return the machine reactive power (p.u. of system MVA). This API routine was first i
+- **GET_QMAXMC**: Use this API to return the machine maximum reactive power (p.u. of machine MVA). This API routine wa
+- **GET_QMINMC**: Use this API to return the machine minimum reactive power (p.u. of machine MVA). This API routine wa
+- **GET_RCI**: Use this API to return the two-terminal dc line inverter commutating transformer resistance per brid
+- **GET_RCOMP**: Use this API to return the two terminal dc line compounding resistance (ohm). This API routine was f
+- **GET_RCONV**: Use this API to return the multi-terminal dc line converter commutating resistance. This API routine
+- **GET_RCR**: Use this API to return the two terminal dc line rectifier commutating transformer resistance per bri
+- **GET_RDC**: Use this API to return the two terminal dc line resistance in ohms. This API routine was first intro
+- **GET_RLSTRT**: Use this API to return the rlstrt. This API routine was first introduced in release 36.0.0.
+- **GET_RMAX**: Use this API to return the transformer controlling quantity upper limit . This API routine was first
+- **GET_RMIN**: Use this API to return the transformer controlling quantity lower limit . This API routine was first
+- **GET_SBASE**: Use this API to return the system MVA base. This API routine was first introduced in release 36.0.0.
+- **GET_SETVAL**: Use this API to return the two terminal dc line current (A) or power (MW) demand. This API routine w
+- **GET_SHFRST**: Use this API to return the index of the first fixed shunt at a bus . This API routine was first intr
+- **GET_SHNEXT**: Use this API to return the index of next fixed shunt. This API routine was first introduced in relea
+- **GET_SHNTGB**: Use this API to return the fixed shunt admittance (p.u. of system MVA). This API routine was first i
+- **GET_SHNTID**: Use this API to return the fixed shunt id. This API routine was first introduced in release 36.1.0.
+- **GET_SHSTAT**: Use this API to return the fixed shunt status. This API routine was first introduced in release 36.0
+- **GET_SPEED**: Use this API to return the speed. This API routine was first introduced in release 36.0.0.
+- **GET_STATE**: Use this API to return the state variable. This API routine was first introduced in release 36.0.0.
+- **GET_STATE_DSCRPT**: Use this API to return the state_dscrpt. This API routine was first introduced in release 36.1.0.
+- **GET_STORE**: Use this API to return the contains information about past history of state variables. This API rout
+- **GET_STRT2D**: Use this API to return the strt2d. This API routine was first introduced in release 36.0.0.
+- **GET_STRTAU**: Use this API to return the strtau. This API routine was first introduced in release 36.0.0.
+- **GET_STRTCCT**: Use this API to return the strtcct. This API routine was first introduced in release 36.0.0.
+- **GET_STRTFC**: Use this API to return the strtfc. This API routine was first introduced in release 36.0.0.
+- **GET_STRTIM**: Use this API to return the strtim. This API routine was first introduced in release 36.0.0.
+- **GET_STRTIN**: Use this API to return the strtin. This API routine was first introduced in release 36.0.0.
+- **GET_STRTMD**: Use this API to return the strtmd. This API routine was first introduced in release 36.0.0.
+- **GET_STRTSS**: Use this API to return the strtss. This API routine was first introduced in release 36.0.0.
+- **GET_STRTVS**: Use this API to return the strtvs. This API routine was first introduced in release 36.0.0.
+- **GET_SWSAUX**: Use this API to return the swsaux. This API routine was first introduced in release 36.0.0.
+- **GET_SWSCNX**: Use this API to return the swscnx. This API routine was first introduced in release 36.0.0.
+- **GET_SWSHID**: Use this API to return the switched shunt id. This API routine was first introduced in release 36.0.
+- **GET_SWSHNB**: Use this API to return the switched shunt admittance increment for each step in the block in MVA . T
+- **GET_SWSHRM**: Use this API to return the bus sequence number of the bus where voltage or reactive power output is 
+- **GET_SWSREF**: Use this API to return the swsref. This API routine was first introduced in release 36.0.0.
+- **GET_TABLNO**: Use this API to return the transformer impedance correction table number . This API routine was firs
+- **GET_TAPI**: Use this API to return the two terminal dc line actual inverter tap. This API routine was first intr
+- **GET_TAPNO**: Use this API to return the transformer tap . This API routine was first introduced in release 36.0.0
+- **GET_TAPR**: Use this API to return the two terminal dc line actual rectifier tap. This API routine was first int
+- **GET_TBRATE**: Use this API to return the tbrate. This API routine was first introduced in release 36.0.0.
+- **GET_THRSHZ**: Use this API to return the THRSHZ. This API routine was first introduced in release 36.0.0.
+- **GET_TIME**: Use this API to return the TIME. This API routine was first introduced in release 36.0.0.
+- **GET_TOL**: Use this API to return the TOL. This API routine was first introduced in release 36.0.0.
+- **GET_TPLOAD**: Use this API to return the tpload. This API routine was first introduced in release 36.0.0.
+- **GET_TPNABL**: Use this API to return the transformer adjustment control flag. This API routine was first introduce
+- **GET_TQLOAD**: Use this API to return the tqload. This API routine was first introduced in release 36.0.0.
+- **GET_TRCONV**: Use this API to return the current change participation factor. This API routine was first introduce
+- **GET_TRI**: Use this API to return the two terminal dc line inverter transformer ratio. This API routine was fir
+- **GET_TRR**: Use this API to return the two terminal dc line rectifier transformer ratio. This API routine was fi
+- **GET_UEL_ACTIVE**: Use this API to return the uel_active. This API routine was first introduced in release 36.0.0.
+- **GET_VAR**: Use this API to return the scartch memory location for storing model floating point data. This API r
+- **GET_VAR_DSCRPT**: Use this API to return the var_dscrpt. This API routine was first introduced in release 36.1.0.
+- **GET_VCMODE**: Use this API to return the two terminal dc line switch dc voltage in kV. This API routine was first 
+- **GET_VDC**: Use this API to return the multi-terminal dc line dc bus voltage. This API routine was first introdu
+- **GET_VDCI**: Use this API to return the two terminal dc line inverter dc voltage. This API routine was first intr
+- **GET_VDCR**: Use this API to return the two terminal dc line rectifier dc voltage. This API routine was first int
+- **GET_VFEOUT**: Use this API to return the vfeout. This API routine was first introduced in release 36.0.0.
+- **GET_VG2IDX**: Use this API to return the index of the two-winding transformer vector group . This API routine was 
+- **GET_VMAX**: Use this API to return the transformer controlled quantity upper limit . This API routine was first 
+- **GET_VMIN**: Use this API to return the transformer controlled quantity lower limit . This API routine was first 
+- **GET_VOEL**: Use this API to return the voel. This API routine was first introduced in release 36.0.0.
+- **GET_VOLT**: Use this API to return the bus complex p.u. voltage in rectangular coordinates . This API routine wa
+- **GET_VOTHSG**: Use this API to return the vothsg. This API routine was first introduced in release 36.0.0.
+- **GET_VREF**: Use this API to return the vref. This API routine was first introduced in release 36.0.0.
+- **GET_VRFDBK**: Use this API to return the vrfdbk. This API routine was first introduced in release 36.0.0.
+- **GET_VSCACS**: Use this API to return the vscdc converter power weighting factor fraction. This API routine was fir
+- **GET_VSCCNV**: Use this API to return the vscdc converter reactive power seen from ac network. This API routine was
+- **GET_VSCDCS**: Use this API to return the vscdc converter converter ac current rating. This API routine was first i
+- **GET_VSCHED**: Use this API to return the two terminal dc line scheduled compounded dc voltage in kV. This API rout
+- **GET_VSCIDC**: Use this API to return the vscdc line current (amps). This API routine was first introduced in relea
+- **GET_VSCIMX**: Use this API to return the vscdc converter ac current rating. This API routine was first introduced 
+- **GET_VSCLSA**: Use this API to return the vscdc converter reactive power upper limit in mvar. This API routine was 
+- **GET_VSCLSB**: Use this API to return the vscdc converter reactive power lower limit in mvar. This API routine was 
+- **GET_VSCLSM**: Use this API to return the vscdc converter minimum converter losses. This API routine was first intr
+- **GET_VSCMDC**: Use this API to return the vscdc line dc control mode. This API routine was first introduced in rele
+- **GET_VSCMOD**: Use this API to return the vscdc converter reactive power seen from ac network at cong. This API rou
+- **GET_VSCNAM**: Use this API to return the vscdc converter ac control mode: 1 = ac voltage control, 2 = fixed ac pow
+- **GET_VSCPAC**: Use this API to return the vscdc converter a loss coefficient (kw). This API routine was first intro
+- **GET_VSCPSV**: Use this API to return the vscdc converter minimum converter losses. This API routine was first intr
+- **GET_VSCPWF**: Use this API to return the vscdc converter power weighting factor fraction. This API routine was fir
+- **GET_VSCQAC**: Use this API to return the vscdc converter b loss coefficient (kw/amp). This API routine was first i
+- **GET_VSCQMN**: Use this API to return the vscdc converter reactive power lower limit in MVAR. This API routine was 
+- **GET_VSCQMX**: Use this API to return the vscdc converter reactive power upper limit in MVAR. This API routine was 
+- **GET_VSCQSV**: Use this API to return the vscdc converter converter mva rating. This API routine was first introduc
+- **GET_VSCRDC**: Use this API to return the vscdc line resistance (ohm). This API routine was first introduced in rel
+- **GET_VSCREM**: Use this API to return the vscdc converter converter dc setpoint (kv or mw). This API routine was fi
+- **GET_VSCSIG**: Use this API to return the vscsig. This API routine was first introduced in release 36.0.0.
+- **GET_VSCSMX**: Use this API to return the vscdc converter MVA rating. This API routine was first introduced in rele
+- **GET_VSCTYP**: Use this API to return the vscdc converter active power seen from ac network at cong. This API routi
+- **GET_VSHNHI**: Use this API to return the switched shunt high voltage setpoint. This API routine was first introduc
+- **GET_VSHNLO**: Use this API to return the switched shunt low voltage setpoint. This API routine was first introduce
+- **GET_VUEL**: Use this API to return the vuel. This API routine was first introduced in release 36.0.0.
+- **GET_W0**: Use this API to return the system base frequency (radian/s). This API routine was first introduced i
+- **GET_W7PRG**: Use this API to return the specify the progress virtual device. This API routine was first introduce
+- **GET_W7RPT**: Use this API to return the specify the report virtual device. This API routine was first introduced 
+- **GET_WAEROT**: Use this API to return the waerot. This API routine was first introduced in release 36.0.0.
+- **GET_WAUXSG**: Use this API to return the wauxsg. This API routine was first introduced in release 36.0.0.
+- **GET_WEQCMD**: Use this API to return the weqcmd. This API routine was first introduced in release 36.0.0.
+- **GET_WINDRP**: Use this API to return the transformer winding 1 tap ratio . This API routine was first introduced i
+- **GET_WINDRS**: Use this API to return the transformer winding 2 tap ratio . This API routine was first introduced i
+- **GET_WIPCMD**: Use this API to return the wipcmd. This API routine was first introduced in release 36.0.0.
+- **GET_WIQCMD**: Use this API to return the wiqcmd. This API routine was first introduced in release 36.0.0.
+- **GET_WMCARYS**: Use this API to return the wmcarys. This API routine was first introduced in release 36.0.0.
+- **GET_WNDNUM**: Use this API to return the renewable machine index. This API routine was first introduced in release
+- **GET_WNDSP1**: Use this API to return the wndsp1. This API routine was first introduced in release 36.0.0.
+- **GET_WNDSP10**: Use this API to return the wndsp10. This API routine was first introduced in release 36.0.0.
+- **GET_WNDSP2**: Use this API to return the wndsp2. This API routine was first introduced in release 36.0.0.
+- **GET_WNDSP3**: Use this API to return the wndsp3. This API routine was first introduced in release 36.0.0.
+- **GET_WNDSP4**: Use this API to return the wndsp4. This API routine was first introduced in release 36.0.0.
+- **GET_WNDSP5**: Use this API to return the wndsp5. This API routine was first introduced in release 36.0.0.
+- **GET_WNDSP6**: Use this API to return the wndsp6. This API routine was first introduced in release 36.0.0.
+- **GET_WNDSP7**: Use this API to return the wndsp7. This API routine was first introduced in release 36.0.0.
+- **GET_WNDSP8**: Use this API to return the wndsp8. This API routine was first introduced in release 36.0.0.
+- **GET_WNDSP9**: Use this API to return the wndsp9. This API routine was first introduced in release 36.0.0.
+- **GET_WPCMND**: Use this API to return the wpcmnd. This API routine was first introduced in release 36.0.0.
+- **GET_WPITCH**: Use this API to return the wpitch. This API routine was first introduced in release 36.0.0.
+- **GET_WPORDR**: Use this API to return the wpordr. This API routine was first introduced in release 36.0.0.
+- **GET_WPRATE**: Use this API to return the wprate. This API routine was first introduced in release 36.0.0.
+- **GET_WPREFPTQ**: Use this API to return the wprefptq. This API routine was first introduced in release 36.0.0.
+- **GET_WPREFWGO**: Use this API to return the wprefwgo. This API routine was first introduced in release 36.0.0.
+- **GET_WQCMND**: Use this API to return the wqcmnd. This API routine was first introduced in release 36.0.0.
+- **GET_WROTID**: Use this API to return the wrotid. This API routine was first introduced in release 36.0.0.
+- **GET_WROTIQ**: Use this API to return the wrotiq. This API routine was first introduced in release 36.0.0.
+- **GET_WROTRI**: Use this API to return the wrotri. This API routine was first introduced in release 36.0.0.
+- **GET_WROTRV**: Use this API to return the wrotrv. This API routine was first introduced in release 36.0.0.
+- **GET_WROTVD**: Use this API to return the wrotvd. This API routine was first introduced in release 36.0.0.
+- **GET_WROTVQ**: Use this API to return the wrotvq. This API routine was first introduced in release 36.0.0.
+- **GET_WSTRTIN**: Use this API to return the wstrtin. This API routine was first introduced in release 36.0.0.
+- **GET_WTRBSP**: Use this API to return the wtrbsp. This API routine was first introduced in release 36.0.0.
+- **GET_WVLCTY**: Use this API to return the wvlcty. This API routine was first introduced in release 36.0.0.
+- **GET_XADIFD**: Use this API to return the xadifd. This API routine was first introduced in release 36.0.0.
+- **GET_XCI**: Use this API to return the two terminal dc line inverter commutating transformer reactance per bridg
+- **GET_XCONV**: Use this API to return the multi-terminal dc line converter commutating reactance. This API routine 
+- **GET_XCR**: Use this API to return the two terminal dc line rectifier commutating transformer reactance per brid
+- **GET_XTRAN**: Use this API to return the machine implicit step-up transformer impedance (p.u. of machine MVA). Thi
+- **GET_ZERNUM**: Use this API to return the flag to indicate if the branch is a zero impedance line, i.e., ZIL (value
+- **GET_ZSORCE**: Use this API to return the machine source impedance (p.u. of machine MVA). This API routine was firs
+- **GIC**: This API routine is obsolete. It has been replaced by the API routine  gic_2 . Use this API to calcu
+- **GIC_2**: This API routine is obsolete. It has been replaced by the API routine  gic_3 . Use this API to calcu
+- **GIC_2TDC**: Use this API to modify or add new two terminal dc GIC shunt data to the working case. This API routi
+- **GIC_2TDC_CHNG**: Use this API to modify new two terminal dc GIC shunt data from the working case. This API routine wa
+- **GIC_2TDC_PURG**: Use this API to purge new two terminal dc GIC shunt data from the working case. This API routine was
+- **GIC_3**: This API routine is obsolete. It has been replaced by the API routine  gic_4 . Use this API to calcu
+- **GIC_4**: This API routine is obsolete. It has been replaced by the API routine  gic_5 . Use this API to calcu
+- **GIC_5**: This API routine is obsolete. It has been replaced by the API routine  gic_6 . Use this API to calcu
+- **GIC_6**: This API routine is obsolete. It has been replaced by the API routine  gic_7 . Use this API to calcu
+- **GIC_7**: This API routine is obsolete. It has been replaced by the API routine  gic_8 . Use this API to calcu
+- **GIC_8**: Use this API to calculate Geomagnetically Induced Currents (GIC) in electric power system network as
+- **GIC_BRANCH_EFIELD_NN**: Use this API to calculate geoelectric efield induced in the network branches from specified geoelect
+- **GIC_BRN**: Use this API to modify or add new GIC branch data to the working case. This API routine was first in
+- **GIC_BRN_CHNG**: Use this API to modify new GIC branch data from the working case. This API routine was first introdu
+- **GIC_BRN_PURG**: Use this API to purge GIC branch data from the working case. This API routine was first introduced i
+- **GIC_EARTH1D_USR**: Use this API to modify or add new GIC User 1D Earth Model data to the working case. This API routine
+- **GIC_EARTH1D_USR_CHNG**: Use this API to modify GIC User 1D Earth Model data from the working case. This API routine was firs
+- **GIC_EARTH1D_USR_PURG**: Use this API to purge GIC User 1D Earth Model data from the working case. This API routine was first
+- **GIC_EFIELD_WAVESHAPE**: For Transformer Thermal Impact assessement due to geomagnetic disturbance event, set the geoelectric
+- **GIC_EFIELD_WAVESHAPE_REF**: For Transformer Thermal Impact assessement due to geomagnetic disturbance event, set the geoelectric
+- **GIC_EFIELD_WAVESHAPE_SUPP**: For Transformer Thermal Impact assessement due to geomagnetic disturbance event, set the geoelectric
+- **GIC_FACTS**: Use this API to modify or add new FACTS device GIC shunt data to the working case. This API routine 
+- **GIC_FACTS_CHNG**: Use this API to modify new FACTS device GIC shunt data from the working case. This API routine was f
+- **GIC_FACTS_PURG**: Use this API to purge new FACTS device GIC shunt data from the working case. This API routine was fi
+- **GIC_FXSH**: Use this API to modify or add new fixed shunt GIC shunt data to the working case. This API routine w
+- **GIC_FXSH_CHNG**: Use this API to modify fixed shunt GIC shunt data from the working case. This API routine was first 
+- **GIC_FXSH_PURG**: Use this API to purge fixed shunt GIC shunt data from the working case. This API routine was first i
+- **GIC_LOAD**: Use this API to modify or add new load GIC shunt data to the working case. This API routine was firs
+- **GIC_LOAD_CHNG**: Use this API to modify load GIC shunt data from the working case. This API routine was first introdu
+- **GIC_LOAD_PURG**: Use this API to purge load GIC shunt data from the working case. This API routine was first introduc
+- **GIC_MTDC**: Use this API to modify or add new multi terminal dc GIC shunt data to the working case. This API rou
+- **GIC_MTDC_CHNG**: Use this API to modify new multi terminal dc GIC shunt data from the working case. This API routine 
+- **GIC_MTDC_PURG**: Use this API to purge new multi terminal dc GIC shunt data from the working case. This API routine w
+- **GIC_MVARLOSS_SCALING_FACTORS**: Specify KFACTORS to determine transformer reactive power losses due to geomagnetic currents (GICs) f
+- **GIC_NEW**: Use this API to initialize all data records required for GIC analysis. It must be called prior to in
+- **GIC_PF**: Add activity GIC calculated Mvar Qloss in scaled manner to the working case to arrive at the converg
+- **GIC_PF_OPTIONS**: Use this API to specify the Newton-Raphson power flow solution options used in GIC. This API routine
+- **GIC_PURG**: Use this API to purge all GIC data from the working case. This API routine was first introduced in r
+- **GIC_READ**: Use this API to read GIC Data Text (.gic) File into the working case memory. This API routine was fi
+- **GIC_READ_EFIELD_GRID**: Use this API to read Geoelectric Efield Grid Data File into the working case memory. This API routin
+- **GIC_SUBSTN**: Use this API to modify or add new GIC sub station data to the working case. This API routine was fir
+- **GIC_SUBSTN_CHNG**: Use this API to modify GIC sub station data to the working case. This API routine was first introduc
+- **GIC_SUBSTN_PURG**: Use this API to purge GIC sub station data to the working case. This API routine was first introduce
+- **GIC_SWSH**: Use this API to modify or add new GIC switched shunt data to the working case. Use this when switche
+- **GIC_SWSH_CHNG**: Use this API to modify GIC switched shunt data from the working case. Use this when switched shunt i
+- **GIC_SWSH_PURG**: Use this API to purge GIC switched shunt data from the working case. Use this when switched shunt is
+- **GIC_THERMAL_IMPACT**: This API routine is obsolete. It has been replaced by the API routine  gic_thermal_impact_1 . Use th
+- **GIC_THERMAL_IMPACT_1**: Use this API to calculate Transformer Thermal Impact assessement GIC(t) curve using specified effect
+- **GIC_TRN**: Use this API to modify or add new GIC transformer data to the working case. This API routine was fir
+- **GIC_TRN_CHNG**: Use this API to modify GIC transformer data to the working case. This API routine was first introduc
+- **GIC_TRN_PURG**: Use this API to purge GIC transformer data from the working case. This API routine was first introdu
+- **GIC_VSCDC**: Use this API to modify or add new vscdc GIC shunt data to the working case. This API routine was fir
+- **GIC_VSCDC_CHNG**: Use this API to modify new vscdc GIC shunt data from the working case. This API routine was first in
+- **GIC_VSCDC_PURG**: Use this API to purge new vscdc GIC shunt data from the working case. This API routine was first int
+- **GIC_WRITE**: Use this API to write working case GIC Data to text (.gic) file. This API routine was first introduc
+- **GIC_WRITE_STN**: Use this API to write working case GIC Data to text (.gic) file version 4 that has substation data. 
+- **GMB_ADD_FACTS_DEV_MODEL**: Use this API to add a GMB FACTS device model to the specified FACTS device. If a model already exist
+- **GMB_ADD_PLANT_MODEL**: Use this API to add a plant related GMB model to a specified machine. If a model of the designated t
+- **GMB_ADD_SWSHUNT_MODEL**: This API routine is obsolete. It has been replaced by the API routine  gmb_add_swshunt_model_2 . Use
+- **GMB_ADD_SWSHUNT_MODEL_2**: Use this API to add a GMB switched shunt model to the specified switched shunt device. If a model al
+- **GNESTATUS**: Use this API to specify or return the status of a GNE device. This API routine was first introduced 
+- **GNET**: Use this API to change in-service generation to negative MVA load at all Type 2 and 3 buses in the s
+- **GNE_CHNG**: Use this API routine to modify the data of an existing GNE device in the working case (see PSSE Prog
+- **GNE_DATA**: Use this API routine to run the GNE device data specification function. It modifies the data of an e
+- **GRUN**: Use this API to calculate PSSE state-space dynamic simulations of turbine-governor response tests. T
+- **GSTR**: Use this API to initialize a PSSE dynamic simulation for governor response simulations and to specif
+- **GTRSUB**: Use this API to trip machine. This API routine was first introduced in release 36.0.0.
+- **HAR_2TDC**: Use this API to modify or add new harmonics Two Terminal DC data to the working case. This API routi
+- **HAR_2TDC_CHNG**: Use this API to modify harmonics Two Terminal DC data in the working case. This API routine was firs
+- **HAR_2TDC_PURG**: Use this API to purge specified harmonics Two Terminal DC data from the working case. This API routi
+- **HAR_ANALYSIS**: This API routine is obsolete. It has been replaced by the API routine  har_analysis_2 . Use this API
+- **HAR_ANALYSIS_2**: Use this API to run harmonics analysis. Harmonics analysis is performed to calculate (1) frequency s
+- **HAR_BRN**: Use this API to modify or add new harmonics branch data to the working case. This API routine was fi
+- **HAR_BRN_CHNG**: Use this API to modify harmonics branch data to the working case. This API routine was first introdu
+- **HAR_BRN_PURG**: Use this API to purge specified harmonics branch data from the working case. This API routine was fi
+- **HAR_CREATE_PFCASE**: Use this API to save working case updated for harmonic frequency and passive filters added as fixed 
+- **HAR_CURSRC**: Use this API to modify or add new harmonics current source table data to the working case. This API 
+- **HAR_CURSRC_CHNG**: Use this API to change harmonics current source table data in the working case. This API is used to 
+- **HAR_CURSRC_CHNG_NAME**: Use this API to change harmonics current source table name in the working case. This API is used to 
+- **HAR_CURSRC_CHNG_ONEPT**: Use this API to modify one data point to harmonics current source table in the working case. This AP
+- **HAR_CURSRC_NAME**: Use this API to add or change harmonics current source table name in the working case. This API is u
+- **HAR_CURSRC_ONEPT**: Use this API to modify or add new one data point to harmonics current source table in the working ca
+- **HAR_CURSRC_PURG**: Use this API to purge specified harmonics current source table data from the working case. This API 
+- **HAR_CURSRC_PURG_ONEPT**: Use this API to purge specified data point in harmonics current source table. This API routine was f
+- **HAR_EXISTS_DSTN_RESULTS**: Check if Harmonics Distortion Calculation results available in PSSE working memory from previously r
+- **HAR_EXISTS_FSCAN_RESULTS**: Check if Harmonics Frequency Scan results available in PSSE working memory from previously run harmo
+- **HAR_EXPORT_DSTN**: Use this API to export harmonics distortion calculation results to comma separated (.csv) file. The 
+- **HAR_EXPORT_FSCAN**: Use this API to export harmonics frequency scan results to comma separated (.csv) file. The harmonic
+- **HAR_FACTS**: Use this API to modify or add new harmonics FACTS device data to the working case. This API routine 
+- **HAR_FACTS_CHNG**: Use this API to modify harmonics FACTS device data in the working case. This API routine was first i
+- **HAR_FACTS_PURG**: Use this API to purge specified harmonics FACTS device data from the working case. This API routine 
+- **HAR_IMPCHAR**: Use this API to modify or add new harmonics impedance characteristics table data to the working case
+- **HAR_IMPCHAR_CHNG**: Use this API to change harmonics impedance characteristics table data in the working case. This API 
+- **HAR_IMPCHAR_CHNG_NAME**: Use this API to change harmonics impedance characteristics table name in the working case. This API 
+- **HAR_IMPCHAR_CHNG_ONEPT**: Use this API to modify one data point to harmonics impedance characteristics table in the working ca
+- **HAR_IMPCHAR_NAME**: Use this API to add or change harmonics impedance characteristics table name in the working case. Th
+- **HAR_IMPCHAR_ONEPT**: Use this API to modify or add new one data point to harmonics impedance characteristics table in the
+- **HAR_IMPCHAR_PURG**: Use this API to purge specified harmonics impedance characteristics table data from the working case
+- **HAR_IMPCHAR_PURG_ONEPT**: Use this API to purge specified data point in harmonics impedance characteristics table. This API ro
+- **HAR_INDMC**: Use this API to modify or add new harmonics induction machine data to the working case. This API rou
+- **HAR_INDMC_CHNG**: Use this API to modify harmonics induction machine data to the working case. This API routine was fi
+- **HAR_INDMC_PURG**: Use this API to purge specified harmonics induction machine data from the working case. This API rou
+- **HAR_LIMITS_SC_CURRENTS**: Use this API to calculate maximum short circuit currents to be used by api HAR_LIMITS_VIOLATIONS_CUR
+- **HAR_LIMITS_VIOLATIONS_CURRENT**: Use this API to export harmonics current distortion limits violations to text file, csv file or repo
+- **HAR_LIMITS_VIOLATIONS_VOLTAGE**: Use this API to export harmonics voltage distortion limits violations to text file, csv file or repo
+- **HAR_LOAD**: Use this API to modify or add new harmonics load data to the working case. This API routine was firs
+- **HAR_LOAD_CHNG**: Use this API to modify harmonics load data to the working case. This API routine was first introduce
+- **HAR_LOAD_PURG**: Use this API to purge specified harmonics load data from the working case. This API routine was firs
+- **HAR_MACH**: Use this API to modify or add new harmonics machine data to the working case. This API routine was f
+- **HAR_MACH_CHNG**: Use this API to modify harmonics machine data to the working case. This API routine was first introd
+- **HAR_MACH_PURG**: Use this API to purge specified harmonics machine data from the working case. This API routine was f
+- **HAR_MTDC**: Use this API to modify or add new harmonics Multi Terminal DC data to the working case. This API rou
+- **HAR_MTDC_CHNG**: Use this API to modify harmonics Multi Terminal DC data in the working case. This API routine was fi
+- **HAR_MTDC_PURG**: Use this API to purge specified harmonics Multi Terminal DC data from the working case. This API rou
+- **HAR_NEW**: Use this API to initialize all data records required for Harmonics analysis. It must be called prior
+- **HAR_PASSIVE_FILTER**: Use this API to modify or add new harmonics passive filter data to the working case. The passive fil
+- **HAR_PASSIVE_FILTER_CHNG**: Use this API to modify harmonics passive filter data in the working case. This API routine was first
+- **HAR_PASSIVE_FILTER_PURG**: Use this API to purge specified harmonics passive filter data from the working case. This API routin
+- **HAR_PURG**: Use this API to purge all harmonics data from the working case. This API routine was first introduce
+- **HAR_SET_PAR_LODMDL_CIGRE_MEASUREMENT**: MENT Use this API to set parameters for harmonics load data user model CIGRE_MEASUREMENT. This API r
+- **HAR_SET_PAR_LODMDL_CIGRE_MOTIVE**: Use this API to set parameters for harmonics load data user model CIGRE_MOTIVE. This API routine was
+- **HAR_SET_PAR_LODMDL_CIGRE_PASSIVE**: Use this API to set parameters for harmonics load data user model CIGRE_PASSIVE. This API routine wa
+- **HAR_SET_PAR_LODMDL_IEEE_2RL_PARALLEL**: Use this API to set parameters for harmonics load data user model IEEE_2RL_PARALLEL. This API routin
+- **HAR_SET_PAR_LODMDL_IEEE_IM**: Use this API to set parameters for harmonics load data user model IEEE_IM. This API routine was firs
+- **HAR_SET_PAR_LODMDL_IEEE_MEASUREMENT**: Use this API to set parameters for harmonics load data user model IEEE_MEASUREMENT. This API routine
+- **HAR_SET_PAR_LODMDL_IEEE_SKIN**: Use this API to set parameters for harmonics load data user model IEEE_SKIN. This API routine was fi
+- **HAR_SET_PAR_LODMDL_LARGE_ASYNC_MOTOR**: TOR Use this API to set parameters for harmonics load data user model LARGE_ASYNC_MOTOR. This API ro
+- **HAR_SET_RESN_THRESHOLDS**: Use this API to set parameters to filter resonances from harmonic analysis frequency scan response. 
+- **HAR_SET_RESN_THRESHOLDS_DEFAULT**: Use this API to set default parameters to filter resonances from harmonic analysis frequency scan re
+- **HAR_TRN**: Use this API to modify or add new harmonics transformer data to the working case. This API routine w
+- **HAR_TRN_CHNG**: Use this API to modify harmonics transformer data to the working case. This API routine was first in
+- **HAR_TRN_PURG**: Use this API to purge specified harmonics transformer data from the working case. This API routine w
+- **HAR_VLTSRC**: Use this API to modify or add new harmonics voltage source table data to the working case. This API 
+- **HAR_VLTSRC_CHNG**: Use this API to change harmonics voltage source table data in the working case. This API is used to 
+- **HAR_VLTSRC_CHNG_NAME**: Use this API to change harmonics voltage source table name in the working case. This API is used to 
+- **HAR_VLTSRC_CHNG_ONEPT**: Use this API to modify one data point to harmonics voltage source table in the working case. This AP
+- **HAR_VLTSRC_NAME**: Use this API to add or change harmonics voltage source table name in the working case. This API is u
+- **HAR_VLTSRC_ONEPT**: Use this API to modify or add new one data point to harmonics voltage source table in the working ca
+- **HAR_VLTSRC_PURG**: Use this API to purge specified harmonics voltage source table data from the working case. This API 
+- **HAR_VLTSRC_PURG_ONEPT**: Use this API to purge specified data point in harmonics voltage source table. This API routine was f
+- **HAR_VSCDC**: Use this API to modify or add new harmonics VSCDC data to the working case. This API routine was fir
+- **HAR_VSCDC_CHNG**: Use this API to modify harmonics VSCDC data in the working case. This API routine was first introduc
+- **HAR_VSCDC_PURG**: Use this API to purge specified harmonics VSCDC data from the working case. This API routine was fir
+- **IECS**: This API routine is obsolete. It has been replaced by the API routine  iecs_2 . Use this API to appl
+- **IECS_2**: This API routine is obsolete. It has been replaced by the API routine  iecs_3 . This API executes th
+- **IECS_3**: This API routine is obsolete. It has been replaced by the API routine  iecs_4 . This API executes th
+- **IECS_4**: This API executes the fourth release of the IEC short circuit calculations function. This API is use
+- **IECS_SCFILE**: This API reads IECS short circuit results from SCFILE and produces same IECS output report that was 
+- **ILFDEFAULTS**: Use this function to enter a set of default Initial Line Flow options for later use in an AC load fl
+- **IMMOD_PACK**: Use this API to remove entries that are marked as unused from the induction machine model contables.
+- **IMMOD_REMOVE**: Use this API to remove an induction machine model of a designated type from a specified machine. Thi
+- **IMMOD_STATUS**: Use this API to change the status of an induction machine model at a specified machine. This API rou
+- **IMMOD_UNCONNECTED**: Use this API to list or remove from dynamics working memory those induction machine models that are 
+- **IMMOD_USER**: Use this API to list user-written induction machine model definitions or to remove user-written indu
+- **IMNET**: Use this API routine to change the status of induction machines that are in-service to out-of-servic
+- **IMOUTAGE**: Use this API routine to change the status of induction machines that are in-service, but that have b
+- **IMPACTINTRFACEPARTFACT**: Use this function to generate an impact study for the systems interface participation factors (IPF).
+- **IMPACTSETBASECASE**: Use this function to generate an impact study on the base case. This API routine was first introduce
+- **IMPACTSETCONTINGENCY**: Use this function to generate an impact study on the specified contingency. This API routine was fir
+- **IMPACTTIESPARTFACT**: Use this function to generate an impact study providing a detailed report for all tie branches. This
+- **IMPACTTOTALPARTFACT**: Use this function to generate an impact study for the system totals participation factor (TPF). This
+- **IMPC**: Use this API to calculate the impact of transaction events on MW flows using a linear network (dc) m
+- **IMPEDANCE_CORRECTION_DATA**: This API routine is obsolete. It has been replaced by the API routine  impedance_correction_data_3 .
+- **IMPEDANCE_CORRECTION_DATA_3**: Use this API to modify the data of an existing transformer impedance correction table in the working
+- **IMPLEMENT_TRANSFER**: This API routine is obsolete. It has been replaced by the API routine  implement_transfer_2 . Use th
+- **IMPLEMENT_TRANSFER_2**: Use this API routine to apply a specified transfer using the same transfer dispatch methods that are
+- **IMPORT_ECDI**: Use this API to import data from an Economics Dispatch Data File, as prepared for use in activity EC
+- **IMPOSEPROFILE**: Use this API to impose generation/load at the given time point on profile curves. This API routine w
+- **INCLUDESELECTEDCONTS**: Use this function to include the selected contingencies. This API routine was first introduced in re
+- **INCREMENT_GREF**: Use this API to add a specified value to the value of the element of the GREF (governor reference) a
+- **INCREMENT_PREF**: Use this API to add a specified value to the value of PREF (Plant Controller active power reference)
+- **INCREMENT_QVREF**: Use this API to add a specified value to QVREF (Plant Controller reactive power / voltage reference)
+- **INCREMENT_SWSREF**: This API routine is obsolete. It has been replaced by the API routine  increment_swsref_2 . Use this
+- **INCREMENT_SWSREF_2**: Use this API to add a specified value to the value of the element of the SWREF (switched shunt refer
+- **INCREMENT_VREF**: Use this API to add a specified value to the value of the element of the VREF (voltage reference) ar
+- **INDUCTION_MACHINE_CHNG**: This API routine is obsolete. It has been replaced by the API routine  induction_machine_chng_2 . Us
+- **INDUCTION_MACHINE_CHNG_2**: Use this API routine to modify the data of an existing induction machine in the working case (see PS
+- **INDUCTION_MACHINE_DATA**: This API routine is obsolete. It has been replaced by the API routine  induction_machine_data_2 . Us
+- **INDUCTION_MACHINE_DATA_2**: Use this API routine to modify the data of an existing induction machine in the working case, or to 
+- **INITIAL_OPF_BARRIER_COEFF**: Use this API to specify or return the value of the initial OPF barrier coefficient. It may be used i
+- **INLF**: This API routine is obsolete. It has been replaced by the API routine  inlf_2 . Use this API to appl
+- **INLF_2**: Use this API routine to run the second release of the inertial and governor response power flow calc
+- **INTA**: Use this API to summarize tie flows between an interchange area and all other areas in the working c
+- **INTERFACEELEMENT_CHNG**: Use this API to modify the data of an existing interface element in the working case (see PSSE Progr
+- **INTERFACEELEMENT_DATA**: Use this API to modify the data of an existing interface element in the working case or to add a new
+- **INTERFACESENSITIVITY**: Use this function to generate the monitored elements sensitivities for specified interfaces This API
+- **INTERFACE_CHNG**: Use this API to modify the data of an existing interface in the working case (see PSSE Program Opera
+- **INTERFACE_DATA**: Use this API to modify the data of an existing interface in the working case or to add a new interfa
+- **INTERFACE_FLOW_COST_COEFF**: Use this API to specify or return the value of the coefficient for the interface flow objective. Thi
+- **INTZ**: Use this API to summarize tie flows between each zone and all other zones in the working case. This 
+- **INT_MODE1**: Use this API to get the INTEGRATOR BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model Fun
+- **INT_MODE2**: Use this API to get the INTEGRATOR BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model Fun
+- **INT_MODE3**: Use this API to get the INTEGRATOR BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model Fun
+- **ISOLATE2DCLINEBYBREAKER**: Use this API to isolate a two-terminal DC line using system or substation breakers. This API works i
+- **ISOLATE3WTBYBREAKER**: Use this API to isolate a three-winding transformer using system or substation breakers. This API wo
+- **ISOLATEBUSBYBREAKER**: Use this API to isolate a bus using system or substation breakers. This API works in conjunction wit
+- **ISOLATEFACTSBYBREAKER**: Use this API to isolate a FACTS device using system or substation breakers. This API works in conjun
+- **ISOLATEINDMACHINEBYBREAKER**: Use this API to isolate an induction machine using system or substation breakers. This API works in 
+- **ISOLATELINEBYBREAKER**: Use this API to isolate a two-winding transformer or non-transformer line using system or substation
+- **ISOLATELOADBYBREAKER**: Use this API to isolate a load using system or substation breakers. This API works in conjunction wi
+- **ISOLATEMACHINEBYBREAKER**: Use this API to isolate a machine using system or substation breakers. This API works in conjunction
+- **ISOLATEMSLINEBYBREAKER**: Use this API to isolate a multi-section line using system or substation breakers. This API works in 
+- **ISOLATEMTDCLINEBYBREAKER**: Use this API to isolate a multi-terminal dc line using system or substation breakers. This API works
+- **ISOLATENODEBYBREAKER**: Use this API to isolate a substation node using system or substation breakers. This API works in con
+- **ISOLATESHUNTBYBREAKER**: Use this API to isolate a fixed shunt using system or substation breakers. This API works in conjunc
+- **ISOLATESWDBYBREAKER**: Use this API to isolate a substation switching device using system or substation breakers. This API 
+- **ISOLATESWSHUNTBYBREAKER**: This API routine is obsolete. It has been replaced by the API routine  IsolateSwShuntByBreaker_2 . U
+- **ISOLATESWSHUNTBYBREAKER_2**: Use this API to isolate a switched shunt using system or substation breakers. This API works in conj
+- **ISOLATEVSCDCLINEBYBREAKER**: Use this API to isolate a VSC DC line using system or substation breakers. This API works in conjunc
+- **ISOLATE_LEVELS**: Use this API to specify or return the maximum number of levels to go outward when isolating an eleme
+- **JOIN**: The API combines two buses into a single bus. This API routine was first introduced in release 28.0.
+- **LAG_MODE1**: Use this API to get the LAG BLOCK WITHOUT LIMITS (IEEE Std. 421.5 2005). Usage is described in the M
+- **LAG_MODE2**: Use this API to get the LAG BLOCK WITHOUT LIMITS (IEEE Std. 421.5 2005). Usage is described in the M
+- **LAG_MODE3**: Use this API to get the LAG BLOCK WITHOUT LIMITS (IEEE Std. 421.5 2005). Usage is described in the M
+- **LAMP**: Use this API to print power flow solution output, including loadings in amps, in a traditional power
+- **LDCLIST**: Use this API to list load models connected to subsystem loads along with their storage locations in 
+- **LDLG_MODE1**: Use this API to get the LEAD-LAG BLOCK WITHOUT LIMITS (IEEE Std. 421.5 2005). Usage is described in 
+- **LDLG_MODE2**: Use this API to get the LEAD-LAG BLOCK WITHOUT LIMITS (IEEE Std. 421.5 2005). Usage is described in 
+- **LDLG_MODE3**: Use this API to get the LEAD-LAG BLOCK WITHOUT LIMITS (IEEE Std. 421.5 2005). Usage is described in 
+- **LDLIST**: Use this API to list load models connected to subsystem loads along with their storage locations in 
+- **LDMODC_PACK**: Use this API to remove entries that are marked as unused from the load component model connection ta
+- **LDMODC_REMOVE**: Use this API to remove a load component related model of a designated type from a specified load or 
+- **LDMODC_STATUS**: Use this API to change the status of a load related model of a designated type for all subsystem loa
+- **LDMODC_UNCONNECTED**: Use this API to list or remove from dynamics working memory those load Component models that are as-
+- **LDMODC_USER**: Use this API to list user-written load component model definitions or to remove user-written load mo
+- **LDMOD_PACK**: Use this API to remove entries that are marked as unused from the load model connection tables and t
+- **LDMOD_REMOVE**: Use this API to remove a load related model of a designated type from a specified load or subsystem.
+- **LDMOD_STATUS**: Use this API to change the status of a load related model of a designated type for all subsystem loa
+- **LDMOD_STATUS2**: Use this API to change the status of a load related model of a designated type at a specified load. 
+- **LDMOD_UNCONNECTED**: Use this API to list or remove from dynamics working memory those load related models that are assig
+- **LDMOD_USER**: Use this API to list user-written load model definitions or to remove user-written load model defini
+- **LDSHED**: Use this API to shed fraction of load. Usage is described in the Model Functions Chapter of the Mode
+- **LINESW**: Use this API to trip and reclose branches. Usage is described in the Model Functions Chapter of the 
+- **LINES_PER_PAGE**: Use this API to specify or return the page length limits for the four output devices; also retrieve 
+- **LINES_PER_PAGE_ONE_DEVICE**: Use this API to specify or return the page length limit and device name for one of the four output d
+- **LINE_SHUNT_REPORTING**: Use this API to specify or return the option to enable or disable the line shunt reporting. This API
+- **LINRCL**: Use this API to reclose branches including 2-winding transformer. Usage is described in the Model Fu
+- **LINTRP**: Use this API to LINTRP. Usage is described in the Model Functions Chapter of the Model Library Manua
+- **LIST**: Use this API routine to tabulate the power flow working case in a form suitable for problem data doc
+- **LISTACCONTDETAILS**: Use this function to provide an AC contingency details report. This API routine was first introduced
+- **LISTACCONTSUMMARY**: Use this function to provide an AC contingency summary report. This API routine was first introduced
+- **LISTAREAS**: Use this function for a quick list of all areas. This API routine was first introduced in release 35
+- **LISTBUSES**: Use this function to a report of the list of buses. This API routine was first introduced in release
+- **LISTCONTINGENCYSAVEDCASES**: Use this API routine to obtain a report listing some or all of the system conditions preserved in a 
+- **LISTEXCLUDES**: Use this function to list the constraints or contingencies to be excluded. This API routine was firs
+- **LISTGENERATORS**: Use this function to a report of the list of generators. This API routine was first introduced in re
+- **LISTPHASESHIFTERS**: Use this function to a report of the list of phase shifters. This API routine was first introduced i
+- **LISTSELCONTINGENCIES**: Use this function to list the selected contingencies. This API routine was first introduced in relea
+- **LISTZONES**: Use this function for a quick list of all zones. This API routine was first introduced in release 35
+- **LIST_BFLOW**: Use this function for a quick report of base case flows. This API routine was first introduced in re
+- **LIST_BIMPACT**: Use this function for a quick report of base case impact on selected contingencies. This API routine
+- **LIST_CFLOW**: Use this function for a quick report of contingency flows for selected contingencies. This API routi
+- **LIST_CIMPACT**: Use this function for a quick report of study transfer impact on selected contingencies. This API ro
+- **LIST_CONTINS**: Use this function for a quick list of all defined contingencies. This API routine was first introduc
+- **LIST_CONTINS_WISL**: Use this function for a quick list of all contingencies with island. This API routine was first intr
+- **LIST_LODF**: Use this function for a quick report of LODF factors. This API routine was first introduced in relea
+- **LIST_LODF_WISL**: Use this function for a quick report of LODF factors with island. This API routine was first introdu
+- **LIST_MONELS**: Use this function for a quick list of all monitored elements. This API routine was first introduced 
+- **LIST_PTDF**: Use this function for a quick report of PTDF/TDF reference bus factors on monitored elements. This A
+- **LIST_PTDFC**: Use this function for a quick report of ALL reference bus factors on contingency branches. This API 
+- **LIST_SYSTEMS**: Use this function for a quick list of all subsystems. This API routine was first introduced in relea
+- **LLRF**: Use this API to apply the line loading relief calculation using a linear network (dc) model. It must
+- **LOADTYPE**: Use this API to get the load type. This API routine was first introduced in release 36.0.0.
+- **LOADTYPE_CHNG**: Use this API to modify load type data in the working case (see PSSE Program Operation Manual, Load T
+- **LOADTYPE_DATA**: Use this API to modify load type data in the working case (see PSSE Program Operation Manual, Load T
+- **LOAD_ARRAY_CHANNEL**: Use this API to add an output channel containing the active or reactive component of a designated lo
+- **LOAD_CHNG_4**: This API routine is obsolete. It has been replaced by the API routine  load_chng_5 . Use this API ro
+- **LOAD_CHNG_5**: This API routine is obsolete. It has been replaced by the API routine  load_chng_6 . Use this API ro
+- **LOAD_CHNG_6**: This API routine is obsolete. It has been replaced by the API routine  load_chng_7 . Use this API ro
+- **LOAD_CHNG_7**: Use this API routine to modify the data of an existing load in the working case (see PSSE Program Op
+- **LOAD_DATA**: This API routine is obsolete. It has been replaced by the API routine  load_data_3 . Use this API to
+- **LOAD_DATA_3**: This API routine is obsolete. It has been replaced by the API routine  load_data_4 . Use this API to
+- **LOAD_DATA_4**: This API routine is obsolete. It has been replaced by the API routine  load_data_5 . Use this API ro
+- **LOAD_DATA_5**: This API routine is obsolete. It has been replaced by the API routine  load_data_6 . Use this API ro
+- **LOAD_DATA_6**: This API routine is obsolete. It has been replaced by the API routine  load_data_7 . Use this API ro
+- **LOAD_DATA_7**: Use this API routine to modify the data of an existing load in the working case, or to add a new loa
+- **LOAD_REDUCTION**: Use this API to tabulate the amount of load reduction in a specified subsystem due to the voltage at
+- **LODCHK**: Use this API to load array index. This API routine was first introduced in release 36.0.0.
+- **LOGSUBSYSTEMLOADMODEL**: Use this API to writing out the load information in load model DOCU output. Usage is described in th
+- **LONG_TITLE_DATA**: Use this API to change the sixteen line long title in the working case (see PSSE Program Operation M
+- **LOUT**: Use this API to print the power flow solution results in a traditional power flow report format. Bus
+- **LSTO**: Use this API to list OPF working case data in a form suitable for data documentation. This API routi
+- **LTAP**: Use this API to insert a bus at a designated location along a line. This API routine was first intro
+- **MACCC**: This API routine is obsolete. It has been replaced by the API routine  maccc_2 . Use this API to run
+- **MACCC_2**: Use this API to run the second release of multiple level contingency analysis. User-specified and au
+- **MACCC_3**: Use this API to run the third release of multiple level contingency analysis. User-specified and aut
+- **MACCC_PARALLEL**: Use this API to run the multiple level contingency analysis in parallel when the number of contingen
+- **MACCC_PARALLEL_2**: Use this API to run the multiple level contingency analysis in parallel when the number of contingen
+- **MACCC_TRIP_COR**: This API routine is obsolete. It has been replaced by the API routine  maccc_trip_cor_2 . Use this A
+- **MACCC_TRIP_COR_2**: This API routine is obsolete. It has been replaced by the API routine  maccc_trip_cor_3 . This API i
+- **MACCC_TRIP_COR_3**: This API is the third release of function to run multiple AC contingency analysis with tripping simu
+- **MACCC_TRIP_COR_4**: This API is the third release of function to run multiple AC contingency analysis with tripping simu
+- **MACCC_WITH_COR**: This API routine is obsolete. It has been replaced by the API routine  maccc_with_cor_2 . Use this A
+- **MACCC_WITH_COR_2**: This API routine is obsolete. It has been replaced by the API routine  maccc_with_cor_3 . This API i
+- **MACCC_WITH_COR_3**: This API is the third release of function to run multiple AC contingency analysis with corrective ac
+- **MACCC_WITH_COR_4**: This API is the third release of function to run multiple AC contingency analysis with corrective ac
+- **MACCC_WITH_TRIP**: This API routine is obsolete. It has been replaced by the API routine  maccc_with_trip_2 . Use this 
+- **MACCC_WITH_TRIP_2**: Use this API to run the second version of multiple level contingency analysis with tripping simulati
+- **MACCC_WITH_TRIP_3**: Use this API to run the second version of multiple level contingency analysis with tripping simulati
+- **MACCC_WITH_TRIP_PARALLEL**: Use this API to run the multiple level contingency analysis with tripping simulation in parallel whe
+- **MACCC_WITH_TRIP_PARALLEL_2**: Use this API to run the multiple level contingency analysis with tripping simulation in parallel whe
+- **MACHINE_CAP_CURVE_CHNG**: Use this API routine to modify the capability curve data of an existing machine in the working case.
+- **MACHINE_CAP_CURVE_DATA**: Use this API routine to specify or modify the capability curve data of an existing machine in the wo
+- **MACHINE_CHNG_2**: This API routine is obsolete. It has been replaced by the API routine  machine_chng_3 . Use this API
+- **MACHINE_CHNG_3**: Use this API routine to modify the data of an existing machine in the working case (see PSSE Program
+- **MACHINE_CHNG_4**: This API routine is obsolete. It has been replaced by the API routine  machine_chng_5 . Use this API
+- **MACHINE_CHNG_5**: Use this API routine to modify the data of an existing machine in the working case (see PSSE Program
+- **MACHINE_DATA**: This API routine is obsolete. It has been replaced by the API routine  machine_data_2 . Use this API
+- **MACHINE_DATA_2**: This API routine is obsolete. It has been replaced by the API routine  machine_data_3 . Use this API
+- **MACHINE_DATA_3**: Use this API to modify the data of an existing machine in the working case, or to add a new machine 
+- **MACHINE_DATA_4**: This API routine is obsolete. It has been replaced by the API routine  machine_data_5 . Use this API
+- **MACHINE_DATA_5**: Use this API to modify the data of an existing machine in the working case, or to add a new machine 
+- **MATRIX_GROWTH_FACTOR**: Use this API to specify or return the value of the matrix growth factor option setting. This API rou
+- **MBID2DC**: Use this API to change the name of the specified two-terminal dc line. This API routine was first in
+- **MBID3WND**: Use this API to change the identifier of the specified three-winding transformer. This API routine w
+- **MBIDATRN**: Use this API to change the identifier of the specified inter-area transfer. This API routine was fir
+- **MBIDBRN**: Use this API to change the identifier of the specified non-transformer branch or two-winding transfo
+- **MBIDFACTS**: Use this API to change the name of the specified FACTS device. This API routine was first introduced
+- **MBIDGNE**: Use this API routine to change the GNE device name of the specified GNE device. This API routine was
+- **MBIDINDMAC**: Use this API routine to change the identifier of the specified induction machine. This API routine w
+- **MBIDINTF**: Use this API to change the interface name of the specified interface flow model in the working case.
+- **MBIDLOAD**: Use this API to change the identifier of the specified load. This API routine was first introduced i
+- **MBIDMAC**: Use this API to change the identifier of the specified machine. This API routine was first introduce
+- **MBIDMDC**: Use this API to change the name of the specified multi-terminal dc line. This API routine was first 
+- **MBIDMSL**: Use this API to change the identifier of the specified multi-section line. This API routine was firs
+- **MBIDNCS**: Fault Analysis, or Short Circuit, Data Changing APIs contains API routines specific to adding, modif
+- **MBIDSHUNT**: Use this API to change the identifier of the specified fixed bus shunt. This API routine was first i
+- **MBIDSWSHUNT**: Use this API to change the identifier of the specified switched bus shunt. This API routine was firs
+- **MBIDVD**: Use this API to change the voltage droop control name of the specified voltage droop control in the 
+- **MBIDVSC**: Use this API to change the VSC dc line name of the specified VSC dc line. This API routine was first
+- **MBID_SWD_RATING**: Use this API to change the SWD rating table name This API routine was first introduced in release 36
+- **MCRE**: Use this API to read a Machine Impedance Data File and add the data specified in it to the working c
+- **MDETAILBRANCHES**: Use this function to generate a detailed report by monitored branches. This API routine was first in
+- **MDETAILINTERFACES**: Use this function to generate a detailed report by monitored interfaces. This API routine was first 
+- **MDETAILVOLTAGEBUSES**: Use this function to generate a detailed report by monitored voltage buses. This API routine was fir
+- **MINIMIZE_ADJ_BUS_SHUNTS**: Use this API to specify or return the value of the OPF minimize adjustable bus shunts (var compensat
+- **MINIMIZE_FUEL_COST**: Use this API to specify or return the value of the OPF minimize fuel cost objective option. The Mini
+- **MINIMIZE_INTERFACE_FLOWS**: Use this API to specify or return the value of the OPF minimize interface flows objective option. Us
+- **MINIMIZE_LOAD_ADJUSTMENTS**: Use this API to specify or return the value of the OPF minimize adjustable bus load objective option
+- **MINIMIZE_P_LOSSES**: Use this API to specify or return the value of the OPF minimize active power loss objective option. 
+- **MINIMIZE_P_SLACK**: Use this API to specify or return the value of the OPF minimize active power slack objective option.
+- **MINIMIZE_Q_LOSSES**: Use this API to specify or return the value of the OPF minimize reactive power loss objective option
+- **MINIMIZE_Q_SLACK**: Use this API to specify or return the value of the OPF minimize reactive power slack objective optio
+- **MINIMIZE_REACTIVE_RESERVE**: Use this API to specify or return the value of the OPF minimize reactive reserve objective option. T
+- **MINIMIZE_SERIES_COMP**: Use this API to specify or return the value of the OPF minimize series compensation (adjustable bran
+- **MLST**: Use this API to list plant models connected to subsystem machines along with their storage locations
+- **MODELID**: Use this API to get the compose model ID. This API routine was first introduced in release 36.0.0.
+- **MODESW**: Use this API to get the switched-shunt control mode, 0: locked, 1: discrete adjustment controlling v
+- **MODIFYDISPATCH**: Use this function to modify the dispatch study transaction. This API routine was first introduced in
+- **MODR**: Use this API to uniformly increase or decrease the line resistances of in-service nontransformer bra
+- **MONELIMPACT**: Use this function to generate a monitored elements impact analysis report This API routine was first
+- **MONSENSALLSUBBRANCHES**: Use this function to report on the subsystem branch factors for the selected branches. This API rout
+- **MONSENSALLSUBFLOWGATES**: Use this function to report on the subsystem branch factors for the selected flowgates. This API rou
+- **MONSENSALLSUBINTERFACES**: Use this function to report on the subsystem branch factors for the selected interfaces. This API ro
+- **MONSENSALLTRANBRANCHES**: Use this function to display the transactions impact on ALL branches. This API routine was first int
+- **MONSENSALLTRANFLOWGATES**: Use this function to display the transactions impact on ALL flowgates. This API routine was first in
+- **MONSENSALLTRANINTERFACES**: Use this function to display the transactions impact on ALL interfaces. This API routine was first i
+- **MONSENSSINGLESUBBRANCHES**: Use this function to display the subsystem sensitivities for the first selected branch. This API rou
+- **MONSENSSINGLESUBFLOWGATES**: Use this function to display the subsystem sensitivities for the first selected flowgate. This API r
+- **MONSENSSINGLESUBINTERFACES**: Use this function to display the subsystem sensitivities for the first selected interface. This API 
+- **MONSENSSUBSPARTBRANCHES**: Use this function to generate a sensitivity analysis for study transfer on the selected branches. Th
+- **MONSENSSUBSPARTFLOWGATES**: Use this function to generate a sensitivity analysis for study transfer on the selected flowgates. T
+- **MONSENSSUBSPARTINTERFACES**: Use this function to generate a sensitivity analysis for study transfer on the selected interfaces. 
+- **MONSENSTRANBRANCHES**: Use this function to display the transactions impact on the selected branches. This API routine was 
+- **MONSENSTRANFLOWGATES**: Use this function to display the transactions impact on the selected flowgates. This API routine was
+- **MONSENSTRANINTERFACES**: Use this function to display the transactions impact on the selected interfaces. This API routine wa
+- **MOVE3WND**: Use this API to disconnect the third bus of a specified three-winding transformer from the bus to wh
+- **MOVEBRN**: Use this API to disconnect the to bus of a specified non-transformer branch or two-winding transform
+- **MOVEINDMAC**: Use this API routine to disconnect the specified induction machine from the bus to which it is curre
+- **MOVEINDMACS**: Use this API routine to disconnect all of the induction machines at the specified bus, and reconnect
+- **MOVELOAD**: Use this API to disconnect the specified load from the bus to which it is currently connected, and r
+- **MOVELOADS**: Use this API to disconnect all of the load from the specified bus, and reconnect it to a designated 
+- **MOVEMAC**: Use this API to disconnect the specified machine from the bus to which it is currently connected, an
+- **MOVEPLNT**: Use this API to disconnect all of the machines from the specified bus, and reconnect it to a designa
+- **MOVESHUNT**: Use this API to disconnect the specified fixed shunt from the bus to which it is currently connected
+- **MOVESHUNTS**: Use this API to disconnect all of the fixed shunts from the specified bus and reconnect them to a de
+- **MOVESWS**: This API routine is obsolete. It has been replaced by the API routine  MoveSwShunt . Use this API to
+- **MOVESWSHUNT**: Use this API to disconnect the specified switched shunt from the bus to which it is currently connec
+- **MOVESWSHUNTS**: Use this API to disconnect all of the switched shunts from the specified bus and reconnect them to a
+- **MOV_ALPHA**: Use this API to specify or return the value of the MOV iteration ALPHA option setting. This API rout
+- **MOV_ITERATIONS**: Use this API to specify or return the value of the maximum MOV iterations option setting. This API r
+- **MOV_TOLERANCE**: Use this API to specify or return the value of the MOV iteration tolerance option setting. This API 
+- **MRUN**: Use this API to calculate PSSE extended term dynamic simulations. This API routine was first introdu
+- **MSLV**: Use this API to apply the modified Gauss-Seidel power flow calculation. This API routine was first i
+- **MSTR**: Use this API to initialize a PSSE dynamic simulation for extended term simulations and to specify th
+- **MSUM**: Use this API to print a summary of mileage by owner. This API routine was first introduced in releas
+- **MTDC**: Use this API to produce a report of bus voltages and flows for each in-service multi-terminal dc lin
+- **MTDCAUXMOD_REMOVE**: Use this API to remove an auxiliary signal model from the specified auxiliary signal index of the de
+- **MTDCAUXMOD_STATUS**: Use this API to change the status of the auxiliary signal model at the specified auxiliary signal in
+- **MTDCLMOD_REMOVE**: Use this API to remove the multi-terminal dc line model from a specified multi-terminal dc line. Thi
+- **MTDCLMOD_STATUS**: Use this API to change the status of the multi-terminal dc line model at a specified multi-terminal 
+- **MULTACFCITC**: Use this function to calculation the effects of a series of AC FCITC Transfers This API routine was 
+- **MULTDCFCITC**: Use this function to calculation the effects of a series of Linear FCITC Transfers This API routine 
+- **MULTIPLEPARALLELTRANSFERS**: Use this function to display the impact of a selected set of parallel transfers on one study transfe
+- **MULTIPLESTUDYTRANSFERS**: Use this function to display the impact of one additional transaction on a whole group of study tran
+- **MULTISECTION_REPORTING**: Use this API to specify or return the option to enable or disable multi-section line reporting. This
+- **MULTI_SECTION_LINE_DATA**: Use this API to modify the definition of an existing multi-section line grouping in the working case
+- **MULTI_SECTION_LINE_EDIT**: Use this API to modify the status and/or metered end designation of an existing multi-section line g
+- **MULTI_TERM_DC_BUS_DATA**: Use this API to modify the data of a dc bus of an existing multi-terminal dc line in the working cas
+- **MULTI_TERM_DC_CONVR_DATA**: Use this API to modify the data of a dc converter of an existing multi-terminal dc line in the worki
+- **MULTI_TERM_DC_LINE_CHNG**: Use this API routine to modify the control mode and mode switch voltage of an existing multi-termina
+- **MULTI_TERM_DC_LINE_DATA**: Use this API to modify the control mode and mode switch voltage of an existing multi-terminal dc lin
+- **MULTI_TERM_DC_LINK_DATA**: Use this API to modify the data of a dc link of an existing multi-terminal dc line in the working ca
+- **MUSTOPTDEFS**: Use this function to enter a set of default MUST Options for later use in Transfer Analysis calculat
+- **MUSTRESULTSEXIST**: Use this API to if ALA/MUST bubble results exist in the ALA/MUST engine. This API routine was first 
+- **MUSTSTART**: Use this function to startup pss must module from within the Python environment. This function will 
+- **MUSTSTOP**: Use this function to shutdown pss must module from within the Python environment. This API routine w
+- **MWMI**: Use this API to apply the MAPP MW-mile calculation . This API routine was first introduced in releas
+- **MWOMWMSF**: Use this API to tabulate generation (MW) on MW-mile shift factors for a specified transaction event.
+- **MWOMWOSF**: Use this API to tabulate generation (MW) on MW-ohm shift factors for a specified transaction event. 
+- **N11_ACCC**: This API routine is obsolete. It has been replaced by the API routine  n11_accc_2 . This API is used
+- **N11_ACCC_2**: This API is the second release of N-1-1 contingency analysis solution. This API is used to perform N
+- **N11_ACCC_3**: This API is the second release of N-1-1 contingency analysis solution. This API is used to perform N
+- **N11_ACCC_PARALLEL**: Use this API to run the N-1-1 contingency analysis in parallel when the number of contingency proces
+- **N11_ACCC_PARALLEL_2**: Use this API to run the N-1-1 contingency analysis in parallel when the number of contingency proces
+- **N11_ACCC_PSCOPF**: This API routine is obsolete. It has been replaced by the API routine  n11_accc_pscopf_2 . The API i
+- **N11_ACCC_PSCOPF_2**: The API is the second release of N-1-1 contingency analysis solution in either corrective mode or se
+- **N11_ACCC_PSCOPF_3**: The API is the second release of N-1-1 contingency analysis solution in either corrective mode or se
+- **NETG**: Use this API to change the in-service generation to negative MVA load at all Type 2 and 3 buses exce
+- **NEWCAS**: This API routine is obsolete. It has been replaced by the API routine  newcase_2 . Use this API to i
+- **NEWCASE_2**: This API is the second release of the function used to initialize a new power flow case. All existin
+- **NEWOPF**: Use this API to initialize the working case with default OPF data for all bus oriented data records.
+- **NEWSEQ**: Use this API to initialize the fault analysis data arrays, set them to default values, and set the f
+- **NEWTON_TOLERANCE**: Use this API to specify or return the value of the default Newton-Raphson convergence tolerance. Thi
+- **NEW_DIMENSION**: Use this API to reset PSSE to an increased bus size level. This API routine was first introduced in 
+- **NON_DIVERGENT**: Use this API to specify or return the option to specify or return the option to enable or disable th
+- **NON_TRANS_PERCENT_UNITS**: Use this API to set the non-transformer branch percent units option setting to either MVA or current
+- **NOPF**: Use this API to run the Optimal Power Flow solution. Subsystems that have been specified will be opt
+- **NOTMID**: Use this API to write out information if the model is not ready for use in extended term simulation.
+- **NSOL**: Use this API to apply the decoupled Newton-Raphson power flow calculation. This API routine was firs
+- **NUMBER_THREADS**: Use this API to specify or return the number of processors available for parallel operations. This A
+- **NUMBUS**: Use this API to get the external bus number. This API routine was first introduced in release 36.0.0
+- **NWINT_MODE1**: Use this API to get the NON-WINDUP INTEGRATOR BLOCK (IEEE Std. 421.5 2005). Usage is described in th
+- **NWINT_MODE2**: Use this API to get the NON-WINDUP INTEGRATOR BLOCK (IEEE Std. 421.5 2005). Usage is described in th
+- **NWINT_MODE3**: Use this API to get the NON-WINDUP INTEGRATOR BLOCK (IEEE Std. 421.5 2005). Usage is described in th
+- **NWLAG_MODE1**: Use this API to get the NON-WINDUP LAG BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model
+- **NWLAG_MODE2**: Use this API to get the NON-WINDUP LAG BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model
+- **NWLAG_MODE3**: Use this API to get the NON-WINDUP LAG BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model
+- **NWLDLG_MODE1**: Use this API to get the NON-WINDUP LEAD-LAG BLOCK (IEEE Std. 421.5 2005). Usage is described in the 
+- **NWLDLG_MODE2**: Use this API to get the NON-WINDUP LEAD-LAG BLOCK (IEEE Std. 421.5 2005). Usage is described in the 
+- **NWLDLG_MODE3**: Use this API to get the NON-WINDUP LEAD-LAG BLOCK (IEEE Std. 421.5 2005). Usage is described in the 
+- **NWPIB_MODE1**: Use this API to get the NWPIB_MODE1. Usage is described in the Model Functions Chapter of the Model 
+- **NWPIB_MODE2**: Use this API to get the NWPIB_MODE2. Usage is described in the Model Functions Chapter of the Model 
+- **NWPIB_MODE3**: Use this API to get the NWPIB_MODE3. Usage is described in the Model Functions Chapter of the Model 
+- **NWPID_MODE1**: Use this API to get the NON-WINDUP PID BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model
+- **NWPID_MODE2**: Use this API to get the NON-WINDUP PID BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model
+- **NWPID_MODE3**: Use this API to get the NON-WINDUP PID BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model
+- **NWPIPW_MODE1**: Use this API to get the NWPIPW_MODE1. Usage is described in the Model Functions Chapter of the Model
+- **NWPIPW_MODE2**: Use this API to get the NWPIPW_MODE2. Usage is described in the Model Functions Chapter of the Model
+- **NWPIPW_MODE3**: Use this API to get the NWPIPW_MODE3. Usage is described in the Model Functions Chapter of the Model
+- **NWPI_MODE1**: Use this API to get the NON-WINDUP PID BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model
+- **NWPI_MODE2**: Use this API to get the NON-WINDUP PID BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model
+- **NWPI_MODE3**: Use this API to get the NON-WINDUP PID BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model
+- **OPEN_BUS_VOLTAGE_LIMITS**: Use this API to specify or return the value of the OPF solution option to automatically adjust bus v
+- **OPF_ADJBRX_INDV**: Use this API to add an individual adjustable branch reactance data record to the working case. It ma
+- **OPF_ADJBRX_SUBSYS**: Use this API to add or modify all OPF branch reactance data records in a specified subsystem of the 
+- **OPF_ADJLOAD_TBL**: Use this API to add an individual adjustable bus load table record to the working case. It may also 
+- **OPF_ADJVAR_INDV**: This API routine is obsolete. It has been replaced by the API routine  opf_adjvar_indv_2 . Use this 
+- **OPF_ADJVAR_INDV_2**: Use this API to add an individual OPF adjustable bus shunt data record to the working case. It may a
+- **OPF_ADJVAR_SUBSYS**: Use this API to add or modify all OPF adjustable bus shunt records in a specified subsystem of the w
+- **OPF_APDSP_TBL**: Use this API to add an individual active power dispatch table record to the working case. It may als
+- **OPF_BARRIER_STEP_LENGTH**: Use this API to specify or return the value of the barrier function step length setting. This API ro
+- **OPF_BRFLW_3WT_INDV**: Use this API to add a flow constraint record for an individual winding of a three-winding transforme
+- **OPF_BRFLW_BRN_INDV**: Use this API to add an individual branch or two-winding transformer flow constraint record to the wo
+- **OPF_BRFLW_SUBSYS**: Use this API to add or modify all branch flow data records in a specified subsystem of the working c
+- **OPF_BUS_INDV**: This API routine is obsolete. It has been replaced by the API routine  opf_bus_indv_2 . Use this API
+- **OPF_BUS_INDV_2**: Use this API to add OPF bus voltage magnitude data to the working case. This API routine was first i
+- **OPF_BUS_SUBSYS**: Use this API to add OPF bus attribute data for all records in a specified subsystem of the working c
+- **OPF_CHANGE_3WT_FLOW_ID**: Use this API to change the identifier of a flow constraint record for an individual winding of a thr
+- **OPF_CHANGE_ADJVAR_ID**: This API routine is obsolete. It has been replaced by the API routine  opf_change_adjvar_id . Use th
+- **OPF_CHANGE_BRN_FLOW_ID**: Use this API to change the identifier of a branch or two-winding transformer OPF flow constraint rec
+- **OPF_CLAMP_DECAY_FACTOR**: Use this API to specify or return the value of the clamp equation decay factor. This API works in co
+- **OPF_CSTTBL_LIN**: Use this API to add a linear cost curve table record to the working case. It may also be used to mod
+- **OPF_CSTTBL_POLY**: Use this API to add a polynomial and exponential cost curve table record to the working case. It may
+- **OPF_CSTTBL_QUAD**: Use this API to add a quadratic cost curve table record to the working case. It may also be used to 
+- **OPF_FINAL_CLAMP_TOL**: Use this API to specify or return the value of the final clamp tolerance. This API works in conjunct
+- **OPF_FIXED_VOLTAGE_PENALTY**: Use this API to specify or return the value of the penalty for fixed voltage excursions. This API ro
+- **OPF_FIX_ALL_GENERATORS**: Use this API to specify or return the value of the OPF option to treat all generators as nonoptimize
+- **OPF_FIX_PHASE_SHIFTERS**: Use this API to specify or return the value of the OPF option to fix transformer phase shift angle s
+- **OPF_FIX_SWITCHED_SHUNTS**: Use this API to specify or return the value of the OPF option to fix switched shunt settings. This A
+- **OPF_FIX_TAP_RATIOS**: Use this API to specify or return the value of the OPF option to fix transformer tap ratio settings.
+- **OPF_GENDSP_INDV**: Use this API to add generator dispatch data to an individual record in the working case. This API ro
+- **OPF_GENDSP_SUBSYS**: Use this API to add OPF generator dispatch data to all records in a specified subsystem of the worki
+- **OPF_GENRSV_INDV**: Use this API to add an individual generator reserve data record to the working case. It may also be 
+- **OPF_GENRSV_SUBSYS**: Use this API to add or modify all OPF generator reserve records in a specified subsystem of the work
+- **OPF_GEN_RCAP_INDV**: Use this API to add an individual generation reactive capability data record to the working case. It
+- **OPF_GEN_RCAP_SUBSYS**: Use this API to add or modify all OPF generator reactive capability records in a specified subsystem
+- **OPF_INITIAL_CLAMP_TOL**: Use this API to specify or return the value of the initial clamp tolerance. This API works in conjun
+- **OPF_INTERIOR_SHIFT_FACTOR**: Use this API to specify or return the value of the interior shift factor multiplier. This value indi
+- **OPF_INTFLW_3WT**: Use this API to add a participating three-winding transformer winding to a specified interface flow 
+- **OPF_INTFLW_BRN**: Use this API to add a participating branch to a specified interface flow constraint in the working c
+- **OPF_INTFLW_MAIN**: Use this API to add an interface flow constraint record to the working case. It may also be used to 
+- **OPF_INTFLW_RESET**: Use this API to remove all interface branches associated with a particular interface flow constraint
+- **OPF_LAMBDA_TOLERANCE**: Use this API to specify or return the value of the Lagrange multiplier blow-up tolerance during an o
+- **OPF_LF_CONTROL_PENALTY**: Use this API to specify or return the value of the quadratic penalty for loadflow controls. This pen
+- **OPF_LNCEQN_ADJLOAD**: Use this API to add a participating adjustable bus load variable to a specified linear constraint de
+- **OPF_LNCEQN_ADJVAR**: Use this API to add a participating adjustable bus shunt variable to a specified linear constraint d
+- **OPF_LNCEQN_BRFLOW**: Use this API to add a participating branch flow variable to a specified linear constraint dependency
+- **OPF_LNCEQN_INTFLOW**: Use this API to add a participating interface flow constraint variable to a specified linear constra
+- **OPF_LNCEQN_MAIN**: Use this API to add a linear constraint dependency record to the working case. It may also be used t
+- **OPF_LNCEQN_PGEN**: Use this API to add a participating active power dispatch variable to a specified linear constraint 
+- **OPF_LNCEQN_QGEN**: Use this API to add a participating reactive power dispatch variable of a specified linear constrain
+- **OPF_LNCEQN_RESET**: Use this API to remove all participating variables from a particular OPF linear constraint dependenc
+- **OPF_LNCEQN_SWSHUNT**: This API routine is obsolete. It has been replaced by the API routine  opf_lnceqn_swshunt_2 . Use th
+- **OPF_LNCEQN_SWSHUNT_2**: Use this API to add a participating switched shunt variable to a specified linear constraint depende
+- **OPF_LNCEQN_TRAN**: Use this API to add a participating transformer control variable to a specified linear constraint de
+- **OPF_LNCEQN_VANG**: This API routine is obsolete. It has been replaced by the API routine  opf_lnceqn_vang_2 . Use this 
+- **OPF_LNCEQN_VANG_2**: Use this API to add a participating bus voltage angle variable to a specified linear constraint depe
+- **OPF_LNCEQN_VMAG**: This API routine is obsolete. It has been replaced by the API routine  opf_lnceqn_vmag_2 . Use this 
+- **OPF_LNCEQN_VMAG_2**: Use this API to add a participating bus voltage magnitude variable to a specified linear constraint 
+- **OPF_LOAD_INDV**: Use this API to add an individual OPF bus load data record to the working case. It may also be used 
+- **OPF_LOAD_SUBSYS**: Use this API to add or modify all OPF bus load data records in a specified subsystem of the working 
+- **OPF_MAX_TAP_RATIO_STEP**: Use this API to specify or return the value of the maximum transformer tap ratio step. This API rout
+- **OPF_MIN_TAP_RATIO_STEP**: Use this API to set or return the value of the minimum transformer tap ratio step. This API routine 
+- **OPF_PERRSV_GEN**: Use this API to add a participating generation reserve unit to a previously defined period reserve c
+- **OPF_PERRSV_MAIN**: Use this API to add a period reserve constraint record to the working case. It may also be used to m
+- **OPF_PERRSV_RESET**: Use this API to remove all generation reserve units associated with a particular period reserve cons
+- **OPF_REGULATE_AREA_INT**: Use this API to set or return the value of the OPF option to regulate area interchange. This API rou
+- **OPF_ROUND_SWITCHED_SHUNTS**: Use this API to set or return the value of the OPF solution option to discretize switched shunts. Th
+- **OPF_ROUND_TAP_RATIOS**: Use this API to set or return the value of the OPF solution option to round transformer tap ratio se
+- **OPF_SCALE_QGEN_LIMITS**: Use this API to set or return the value of the OPF option to scale reactive generation limits in the
+- **OPF_STEP_LENGTH_TOLERANCE**: Use this API to set or return the value of the OPF minimum barrier step length tolerance. This API r
+- **OPF_USE_GENERATOR_VSCHED**: Use this API to set or return the value of the OPF option to employ the generator scheduled voltage.
+- **OPTO**: Please use the individual OPF option setting API's described in this section. This API routine was f
+- **ORD2_MODE1**: Use this API to get the 2ND ORDER BLOCK WITHOUT LIMITS. Usage is described in the Model Functions Ch
+- **ORD2_MODE2**: Use this API to get the 2ND ORDER BLOCK WITHOUT LIMITS. Usage is described in the Model Functions Ch
+- **ORD2_MODE3**: Use this API to get the 2ND ORDER BLOCK WITHOUT LIMITS. Usage is described in the Model Functions Ch
+- **ORDR**: Use this API to calculate a sparsity preserving ordering of buses in preparation for the processing 
+- **OSYS**: Use this API to define an owner subsystem. This API routine was first introduced in release 30.0.0.
+- **OSYSDEF**: Use this API to set the definition of an owner subsystem. This can be used to toggle a particular ow
+- **OSYSINIT**: Use this API to initialize or re-initialize an owner subsystem. This API routine was first introduce
+- **OTDF**: Use this API to tabulate vectors of distribution factors using a linear network (dc) model. This API
+- **OUTPUTMODELMSGS**: Use this API to write out messages during simulation initialization. This API routine was first intr
+- **OUTPUT_Y_MATRIX**: Use this API to display the network admittance matrix for a subsystem of the working case in the for
+- **OUTS**: Use this API to tabulate those components in the working case that are removed from service. This AP
+- **OWNER_DATA**: Use this API to modify owner data in the working case (see PSSE Program Operation Manual, Interarea 
+- **OWNM**: This API routine is obsolete. It has been replaced by the API routine  ownm_2 . Use this API routine
+- **OWNM_2**: This API routine is obsolete. It has been replaced by the API routine  ownm_3 . This API routine is 
+- **OWNM_3**: This API routine is the third release of the owner renumbering function. Use this API routine to rea
+- **OWNR**: Use this API to tabulate owner totals by owner. This API routine was first introduced in release 28.
+- **PARALLELDETAILTRANSFER**: Use this function to generate a detailed report on FCITC adjustments for the selected transfer. This
+- **PARALLELFCITCSUMMARY**: Use this function to generate a summary on FCITC adjustments for several Parallel transfers. This AP
+- **PARALLELTRANSFERDETAIL**: Use this function to generate a detailed report on FCITC adjustments for a parallel transfer. This A
+- **PATH**: Use this API to specify a directory pathname. Then, whenever a simple filename preceded by an amper-
+- **PBUS_ADD_MOD**: Use this API to add or modify transaction event participating bus data. This API routine was first i
+- **PBUS_DELETE**: Use this API to remove a bus from the set of buses that are participating in a transaction event. Th
+- **PHASE_SHIFT_ADJUSTMENT**: Use this API to specify or return the option to enable or disable the phase shift adjustment. This A
+- **PID_MODE1**: Use this API to get the PID BLOCK WITHOUT LIMITS (IEEE Std. 421.5 2005). Usage is described in the M
+- **PID_MODE2**: Use this API to get the PID BLOCK WITHOUT LIMITS (IEEE Std. 421.5 2005). Usage is described in the M
+- **PID_MODE3**: Use this API to get the PID BLOCK WITHOUT LIMITS (IEEE Std. 421.5 2005). Usage is described in the M
+- **PI_MODE1**: Use this API to get the PI BLOCK WITHOUT LIMITS. Usage is described in the Model Functions Chapter o
+- **PI_MODE2**: Use this API to get the PI BLOCK WITHOUT LIMITS. Usage is described in the Model Functions Chapter o
+- **PI_MODE3**: Use this API to get the PI BLOCK WITHOUT LIMITS. Usage is described in the Model Functions Chapter o
+- **PLANT_BUS_SECTION_CHNG**: This API routine is obsolete. It has been replaced by the API routine  plant_chng_3 . Use this API r
+- **PLANT_CHNG**: This API routine is obsolete. It has been replaced by the API routine  plant_chng_3 . Use this API r
+- **PLANT_CHNG_3**: This API routine is obsolete. It has been replaced by the API routine  plant_chng_4 . Use this API r
+- **PLANT_CHNG_4**: Use this API routine to modify the data of an existing plant that is part of a substation in the wor
+- **PLANT_DATA**: This API routine is obsolete. It has been replaced by the API routine  plant_data_3 . Use this API t
+- **PLANT_DATA_3**: This API routine is obsolete. It has been replaced by the API routine  plant_data_4 . Use this API t
+- **PLANT_DATA_4**: Use this API to modify the data of an existing plant in the working case, or to add a new plant to t
+- **PLMOD_CONSISTENCY**: Use this API to check consistency among the plant related models referenced at each machine. This AP
+- **PLMOD_PACK**: Use this API to remove entries that are marked as unused from the plant model connection tables and 
+- **PLMOD_REMOVE**: Use this API to remove a plant related model of a designated type from a specified machine. This API
+- **PLMOD_STATUS**: Use this API to change the status of a plant related model of a designated type at a specified machi
+- **PLMOD_UNCONNECTED**: Use this API to list or remove from dynamics working memory those plant related models that are assi
+- **PLMOD_USER**: Use this API to list user-written plant model definitions or to remove user-written plant model defi
+- **POLY**: Use this API to calculate interchange limits of a study system against two opposing systems using a 
+- **POUT**: Use this API to print the power flow solution results with boundary condition and flow information o
+- **POWERFLOWMODE**: Use this API to switch PSSE from dynamics mode to power flow mode. (This API would normally be fol- 
+- **POWER_OUTPUT**: Use this API to specify or return the option to display power output in either MVA or kVA. This API 
+- **PP_ACCC**: Use this API to report the results of the AC contingency calculation function. This API routine was 
+- **PP_ACCC_MULTI_CASE**: This API routine is obsolete. It has been replaced by the API routine  accc_multiple_run_report . Us
+- **PRINTRPT**: Use this function to display a report as specified below. This API routine was first introduced in r
+- **PRINT_OUTAGED_BRANCHES**: Use this API to specify or return the option to enable or disable whether to print out-of-service br
+- **PRINT_WINDING_BUSES**: Use this API to specify or return the option to enable or disable whether to print winding "to" buse
+- **PRODUCE_OPF_LOG_FILE**: Use this API to set or return the value of the OPF solution option to produce an OPF solution log fi
+- **PROGRESS_OUTPUT**: Use this API to specify the progress output device. This API routine was first introduced in release
+- **PROMPT_OUTPUT**: Use this API to specify the prompt output device. This API routine was first introduced in release 3
+- **PRTI**: Use this API to print the 16 line long title. This API routine was first introduced in release 29.0.
+- **PSAS**: Use this API to convert a PSAS Command File into a PSSE Response File. This API routine was first in
+- **PSCASE**: Use this function to enter a PSSE SAV case file into pss must module. This API routine was first int
+- **PSCOPF**: This API routine is obsolete. It has been replaced by the API routine  pscopf_2 . This API is used t
+- **PSCOPF_2**: This API is the second release of Preventive Security Constrained Optimal Power Flow solution (PSCOP
+- **PSEB**: Use this API to convert a PSEB command file into a PSSE response file. This API routine was first in
+- **PSILD**: Use this API to get the load adjustment multiplier. This API routine was first introduced in release
+- **PSSEHALT**: This API routine is obsolete. It has been replaced by the API routine  pssehalt_2 . Use this API to 
+- **PSSEHALT_2**: Use this API to end the operation of PSSE, closes all associated files and returns to the calling ap
+- **PTOTAL**: Use this API to power totals (AL subsystem). Usage is described in the Model Functions Chapter of th
+- **PTOTAR**: Use this API to power totals (AR subsystem). Usage is described in the Model Functions Chapter of th
+- **PTOTOW**: Use this API to power totals (Owner subsystem). Usage is described in the Model Functions Chapter of
+- **PTOTZN**: Use this API to power totals (ZN subsystem). Usage is described in the Model Functions Chapter of th
+- **PURG**: Use this API routine to delete specified outaged equipment items from the working case. This API rou
+- **PURG2DC**: Use this API to delete the specified two-terminal dc line from the working case. This API routine wa
+- **PURG3WND**: Use this API to delete the specified three-winding transformer from the working case. This API routi
+- **PURGAREA**: Use this API to delete areas with no equipment assigned to them from the working case. This API rout
+- **PURGATRN**: Use this API to delete the specified inter-area transfer from the working case. This API routine was
+- **PURGBRN**: Use this API to delete the specified non-transformer branch or two-winding transformer from the work
+- **PURGCAPCURVE**: Use this API to delete the specified machine's capability curve from the working case. This API rout
+- **PURGE_ALL_OPF_DATA**: Use this API to purge and re-initialize all OPF data records in the working case. Unlike the NEWOPF_
+- **PURGE_MULTI_TERM_DC_BUS**: Use this API to delete the specified dc bus from the specified multi-terminal dc line in the working
+- **PURGE_MULTI_TERM_DC_CONVR**: Use this API to delete the specified converter from the specified multi-terminal dc line in the work
+- **PURGE_MULTI_TERM_DC_LINK**: Use this API to delete the specified dc link from the specified multi-terminal dc line in the workin
+- **PURGE_OPF_ADJBRX_INDV**: Use this API to purge an individual adjustable branch reactance data record from the working case. T
+- **PURGE_OPF_ADJBRX_SUBSYS**: Use this API to purge all OPF branch reactance data records from a specified subsystem of the workin
+- **PURGE_OPF_ADJLOAD_TBL**: Use this API to purge an individual adjustable bus load table from the working case. This API routin
+- **PURGE_OPF_ADJVAR_INDV**: This API routine is obsolete. It has been replaced by the API routine  purge_opf_adjvar_indv_3 . Use
+- **PURGE_OPF_ADJVAR_INDV_3**: Use this API to purge an individual OPF adjustable bus shunt data record from the working case. This
+- **PURGE_OPF_ADJVAR_SUBSYS**: Use this API to purge all OPF adjustable bus shunt records from a specified subsystem of the working
+- **PURGE_OPF_APDSP_TBL**: Use this API to purge an individual active power dispatch table record from the working case. This A
+- **PURGE_OPF_BRFLW_3WT**: Use this API to purge an individual flow constraint record of a three-winding transformer from the w
+- **PURGE_OPF_BRFLW_BRN**: Use this API to purge an individual branch or two-winding transformer flow constraint record from th
+- **PURGE_OPF_BRFLW_SUBSYS**: Use this API to purge all branch flow data records in a specified subsystem in the working case. Thi
+- **PURGE_OPF_BUS_INDV**: This API routine is obsolete. It has been replaced by the API routine  purge_opf_bus_indv_3 . Use th
+- **PURGE_OPF_BUS_INDV_3**: Use this API to purge (re-initialize) OPF bus voltage magnitude data for an individual bus or bus se
+- **PURGE_OPF_BUS_SUBSYS**: Use this API to purge (re-initialize) OPF bus attribute data for all records in a specified subsyste
+- **PURGE_OPF_CSTTBL_LIN**: Use this API to purge an optimal power flow linear cost curve record from the working case. This API
+- **PURGE_OPF_CSTTBL_POLY**: Use this API to purge an optimal power flow polynomial and exponential cost curve record from the wo
+- **PURGE_OPF_CSTTBL_QUAD**: Use this API to purge an optimal power flow quadratic cost curve record from the working case. This 
+- **PURGE_OPF_GENDSP_INDV**: Use this API to purge generator dispatch data for an individual record from the working case. This A
+- **PURGE_OPF_GENDSP_SUBSYS**: Use this API to purge generator dispatch data for all records from a specified subsystem of the work
+- **PURGE_OPF_GENRSV_INDV**: Use this API to purge an individual optimal power flow generator reserve data record from the workin
+- **PURGE_OPF_GENRSV_SUBSYS**: Use this API to purge all OPF generator reserve records in a specified subsystem from the working ca
+- **PURGE_OPF_GEN_RCAP_INDV**: Use this API to purge an individual OPF generation reactive capability data record from the working 
+- **PURGE_OPF_GEN_RCAP_SUBSYS**: Use this API to purge all OPF generator reactive capability records in a specified subsystem from th
+- **PURGE_OPF_INTFLW**: Use this API to purge an OPF interface flow constraint record, including all of its participating br
+- **PURGE_OPF_INTFLW_3WT**: Use this API to remove a participating three-winding transformer winding from a specified OPF interf
+- **PURGE_OPF_INTFLW_BRN**: Use this API to remove a participating branch from a specified OPF interface flow constraint in the 
+- **PURGE_OPF_LNCEQN**: Use this API to purge an OPF linear constraint dependency record, including all of its participating
+- **PURGE_OPF_LNCEQN_ADJLOAD**: Use this API to remove a participating adjustable bus load variable from a specified OPF linear cons
+- **PURGE_OPF_LNCEQN_ADJVAR**: Use this API to remove a participating adjustable bus shunt variable from a specified OPF linear con
+- **PURGE_OPF_LNCEQN_BRFLOW**: Use this API to remove a participating branch flow variable from a specified OPF linear constraint d
+- **PURGE_OPF_LNCEQN_INTFLOW**: Use this API to remove a participating interface flow constraint variable from a specified OPF linea
+- **PURGE_OPF_LNCEQN_PGEN**: Use this API to remove a participating active power dispatch variable from a specified OPF linear co
+- **PURGE_OPF_LNCEQN_QGEN**: Use this API to remove a participating reactive power dispatch variable from a specified OPF linear 
+- **PURGE_OPF_LNCEQN_SWSHUNT**: This API routine is obsolete. It has been replaced by the API routine  purge_opf_lnceqn_swshunt_2 . 
+- **PURGE_OPF_LNCEQN_SWSHUNT_2**: Use this API to remove a participating switched shunt variable from a specified OPF linear constrain
+- **PURGE_OPF_LNCEQN_TRAN**: Use this API to remove a participating transformer control variable from a specified OPF linear cons
+- **PURGE_OPF_LNCEQN_VANG**: This API routine is obsolete. It has been replaced by the API routine  purge_opf_lnceqn_vang_2 . Use
+- **PURGE_OPF_LNCEQN_VANG_2**: Use this API to remove a participating bus voltage angle variable from a specified OPF linear constr
+- **PURGE_OPF_LNCEQN_VMAG**: This API routine is obsolete. It has been replaced by the API routine  purge_opf_lnceqn_vmag_2 . Use
+- **PURGE_OPF_LNCEQN_VMAG_2**: Use this API to remove a participating bus voltage magnitude variable from a specified OPF linear co
+- **PURGE_OPF_LOAD_INDV**: Use this API to purge (re-initialize) an individual OPF bus load data record from the working case. 
+- **PURGE_OPF_LOAD_SUBSYS**: Use this API to purge (re-initialize) all OPF bus load data records in a specified subsystem of the 
+- **PURGE_OPF_PERRSV**: Use this API to purge an OPF period reserve constraint record and its association with participating
+- **PURGE_OPF_PERRSV_GEN**: Use this API to remove a participating period reserve unit from a specified OPF period reserve const
+- **PURGE_TSPF_CHANNEL**: Use this API to delete all Time Series Power Flow profiles for an element. This API routine was firs
+- **PURGE_TSPF_CHANNEL_ALL**: Use this API to remover all time series power flow channels for a selected element. This API routine
+- **PURGE_TSPF_PROFILE**: Use this API to delete Time Series Power Flow profile by profile name. This API routine was first in
+- **PURGE_TSPF_PROFILECURVE**: Use this API to delete Time Series Power Flow profile curve by curvesetid and curvecol and index. Th
+- **PURGE_TSPF_PROFILECURVESET**: Use this API to delete Time Series Power Flow profile curve set by profile curvesetid. This API rout
+- **PURGE_TSPF_PROFILEDATA**: Use this API to delete Time Series Power Flow profile data by curvesetid and curvecol and index. Thi
+- **PURGFACTS**: Use this API to delete the specified FACTS device from the working case. This API routine was first 
+- **PURGGNE**: Use this API routine to delete the specified GNE device from the working case. This API routine was 
+- **PURGINDMAC**: Use this API routine to delete the specified induction machine from the working case. This API routi
+- **PURGINDMACS**: Use this API routine to delete all induction machines from the specified bus in the working case. Th
+- **PURGLOAD**: Use this API to delete the specified load from the working case. This API routine was first introduc
+- **PURGLOADS**: Use this API to delete all loads from the specified bus in the working case. This API routine was fi
+- **PURGMAC**: Use this API to delete the specified machine from the working case. This API routine was first intro
+- **PURGMDC**: Use this API to delete the specified multi-terminal dc line from the working case. This API routine 
+- **PURGMSL**: Use this API to delete the specified multi-section line grouping from the working case. This API rou
+- **PURGMUT**: Use this API to delete the specified zero sequence mutual coupling from the working case. This API r
+- **PURGOWNER**: Use this API to delete owners with no equipment assigned to them from the working case. This API rou
+- **PURGPLNT**: Use this API to delete the plant and machine data at the specified bus from the working case. This A
+- **PURGSHUNT**: Use this API to delete the specified fixed bus shunt from the working case. This API routine was fir
+- **PURGSHUNTS**: Use this API to delete all fixed shunts from the specified bus in the working case. This API routine
+- **PURGSWS**: Use this API to delete all switched shunts from the specified bus in the working case. This API rout
+- **PURGSWSHUNT**: Use this API to delete the specified switched bus shunt from the working case. This API routine was 
+- **PURGVSC**: Use this API to delete the specified VSC dc line from the working case. This API routine was first i
+- **PURGZONE**: Use this API to delete zones with no equipment assigned to them from the working case. This API rout
+- **PURG_INTERFACE**: Use this API to delete an existing interface flow model from the working case. This API routine was 
+- **PURG_INTERFACE_ELEMENT**: Use this API to delete an existing interface element from the speficied interface. This API routine 
+- **PURG_LOADTYPE**: Use this API to delete an existing load type from the working case. This API routine was first intro
+- **PURG_SWD_RATING**: Use this API to purge an entry of Switching device rating table This API routine was first introduce
+- **PURG_VOLTAGE_DROOP**: Use this API to delete an existing voltage droop control from the working case. This API routine was
+- **PV_ENGINE**: This API routine is obsolete. It has been replaced by the API routine  pv_engine_1a . Use this API r
+- **PV_ENGINE_1A**: This API routine is obsolete. It has been replaced by the API routine  pv_engine_2 . Use this API ro
+- **PV_ENGINE_2**: This API routine is obsolete. It has been replaced by the API routine  pv_engine_3 . Use this API to
+- **PV_ENGINE_3**: This API routine is obsolete. It has been replaced by the API routine  pv_engine_4 . Use this API to
+- **PV_ENGINE_4**: This API routine is obsolete. It has been replaced by the API routine  pv_engine_5 . Use this API ro
+- **PV_ENGINE_5**: This API routine is obsolete. It has been replaced by the API routine  pv_engine_6 . Use this API ro
+- **PV_ENGINE_6**: Use this API routine to run the PV analysis calculation engine. It provides for a different set of a
+- **P_LOSSES_COST_COEFF**: Use this API to set or return the value of the coefficient for the active power loss objective (OPF 
+- **QV_ENGINE**: This API routine is obsolete. It has been replaced by the API routine  qv_engine_2 . Use this API to
+- **QV_ENGINE_2**: This API routine is obsolete. It has been replaced by the API routine  qv_engine_3 . Use this API ro
+- **QV_ENGINE_3**: This API routine is obsolete. It has been replaced by the API routine  qv_engine_4 . Use this API ro
+- **QV_ENGINE_4**: Use this API routine to run the QV analysis calculation engine. This API routine was first introduce
+- **Q_LOSSES_COST_COEFF**: Use this API to set or return the value of the coefficient for the reactive power loss objective. Th
+- **RANK**: Use this API to estimate the severity of designated single branch outage contingencies and builds a 
+- **RANK_BRN_AND_MAC**: Use this API to estimate the severity of designated single element outage contingencies and builds a
+- **RATE**: This API routine is obsolete. It has been replaced by the API routine  rate_2 . Use this API to chec
+- **RATE_2**: This API routine is obsolete. It has been replaced by the API routine  rate_3 . Use this API to chec
+- **RATE_3**: Use this API to check branch and system switching device loadings. This API routine was first introd
+- **RATE_INTERFACE**: Use this API to check interface loadings. This API routine was first introduced in release 36.0.0.
+- **RATINGSETTEXTDATA**: This API routine is obsolete. It has been replaced by the API routine  brn_ratings_name_data . Use t
+- **RATING_SET**: This API routine is obsolete. It has been replaced by the API routine  brn_rating_default . Use this
+- **RAWD**: This API routine is obsolete. It has been replaced by the API routine  rawd_2 . Use this API to repl
+- **RAWDX**: This API routine is obsolete. It has been replaced by the API routine  writerawxsubsys . Use this AP
+- **RAWD_2**: Use this API to replicate the working case in the form of a power flow raw data file. This API routi
+- **RAWX_TO_CSV**: Use this API to export rawx (extended raw data) table to a CSV (comma-separated values) file. This A
+- **RCL3WT**: Use this API to reclose 3-winding transformer. This API routine was first introduced in release 36.0
+- **RDCH**: Use this API to read power flow change data into the working case. This API routine was first introd
+- **RDCHRAWVERSION**: Use this API to read a Power Flow Change Raw Data File into the working case. Allowed raw file forma
+- **RDEQ**: Use this API to build an electrical equivalent of radial and, optionally, two-point Type 1 buses out
+- **RDEXCHGFILE**: Use this function to enter a file listing the constraints or contingencies to be excluded. This API 
+- **RDMONCONFILE**: Use this function to enter both a monitored elements file and a contingency description file. You mu
+- **RDMUSTFILES**: Use this function to enter a subsytems definition file, a monitored elements file and a contingency 
+- **RDSUBFILE**: Use this function to enter a subsystem definition file. This API routine was first introduced in rel
+- **REACTIVE_RESV_COST_COEFF**: Use this API to set or return the value of the coefficient for the reactive reserve objective. This 
+- **READ**: Use this API to read a power flow raw data file and add all the data specified in it to the working 
+- **READACCONTFILE**: Use this function to read an AC contingency analysis results file into the ACCONT activity. This API
+- **READCAPCURVES**: Use this API to read data contained in a Machine Capability Curve Data File into the working case. T
+- **READRAWDATA**: Use this function to enter a PSSE RAW case file. This API routine was first introduced in release 35
+- **READRAWVERSION**: Use this API to read a power flow raw data file and add all the data specified in it to the working 
+- **READRAWX**: Use this API to read an extended raw data file and add all the data specified to the working case. T
+- **READSUB**: Use this API to read a power flow raw data file and add subsystem data specified in it to the workin
+- **READSUBRAWVERSION**: Use this API to read a power flow raw data file and add subsystem data specified in it to the workin
+- **READX**: This API routine is obsolete. It has been replaced by the API routine  readrawx . Use this API to re
+- **REAREABUS**: Use this function to change the area assigned to a bus. This API routine was first introduced in rel
+- **RECN**: Use this API to electrically reconnect a bus. This API routine was first introduced in release 28.0.
+- **REGB**: Use this API to tabulate those buses where voltages are controlled by generation, switched shunts, a
+- **RELIND**: This API routine is obsolete. It has been replaced by the API routine  relind_2 . Use this API to ru
+- **RELIND_2**: Use this API to run probabilistic reliability assessment for transmission systems. Probabilistic ind
+- **REMM**: Use this API to read transaction event data from a transactions raw data file and add it to PSSE wor
+- **REMOVEEXCLUDES**: Use this function to remove all excluded constraints and contingencies. This API routine was first i
+- **REPORT_OUTPUT**: Use this API to specify the report output device. This API routine was first introduced in release 3
+- **RESQ**: Use this API to read sequence data from a sequence data file and add it to the working case. This AP
+- **RESQVERSION**: Use this API to read a network sequence data file and add all the data specified in it to the workin
+- **RESTORESTATESFROMISOLATE**: Use this API to restore the network working case back to its original state; the state prior to all 
+- **RESULT_TABLE_OUTPUT**: Use this API to get and set the default tabular output. This API routine was first introduced in rel
+- **RETI**: Use this API to read the long title from an input file into the working case. This API routine was f
+- **RETRY_PSSUSERPF**: Use this API to allow the loading or use of the Powerflow Customization Interface (PCI) implementati
+- **REV29_NAMES**: Use this API to set the extended bus name input format to either the PSSE-29 or PSSE-30 format. This
+- **REZONEBUS**: Use this function to change the zone assigned to a bus. This API routine was first introduced in rel
+- **RLLIST**: Use this API to list line relay models connected to subsystem buses along with their storage locatio
+- **RLMOD_PACK**: Use this API to remove entries that are marked as unused from the line relay model connection tables
+- **RLMOD_REMOVE**: Use this API to remove the line relay model in the designated relay slot of the from bus end of a sp
+- **RLMOD_STATUS**: Use this API to change the status of the line relay model in the designated relay slot of the from b
+- **RLMOD_UNCONNECTED**: Use this API to list or remove from dynamics working memory those line relay models that are assigne
+- **RLMOD_USER**: Use this API to list user-written line relay model definitions or to remove user-written line relay 
+- **RNFI**: Use this API to reproduce the results of a working case bus renumbering operation in auxiliary data 
+- **ROPF**: Use this API to read an Optimal Power Flow Raw Data File. This API routine was first introduced in r
+- **RSOL**: Use this API to perform a robust power flow solution (activity RSOL). This API routine was first int
+- **RSTR**: Use this API to read a dynamics Snapshot File into PSSE working memory. This API routine was first i
+- **RUN**: Use this API to calculate PSSE state-space dynamic simulations. This API routine was first introduce
+- **RUNLASTSOLUTION**: Use this API to run the last known power flow solution. A power flow solution is 'know' if the solut
+- **RWCM**: Use this API to replicate the working case in IEEE common tape format. This API routine was first in
+- **RWDY**: Use this API to replicate portions of dynamics model data in the form of either a breaker duty data 
+- **RWMA**: Use this API to replicate machine parametric data from the working case in the form of a machine imp
+- **RWMM**: Use this API to replicate transaction event data in the form of a transactions data file. This API r
+- **RWOP**: Use this API to replicate the OPF data contained in the working case in the form of an Optimal Power
+- **RWSQ**: This API routine is obsolete. It has been replaced by the API routine  rwsq_2 . Use this API to repl
+- **RWSQ_2**: Use this API to replicate the sequence data contained in the working case in the form of a sequence 
+- **SAVE**: Use this API to save the PSSE working case in a saved case file. This API routine was first introduc
+- **SAVEACCONTFILE**: Use this function to save the AC contingency analysis results to a file from the ACCONT activity. Th
+- **SAVEFLOWGATES**: Use this function to generate a list of flowgates in a format which can be read back into MUST. This
+- **SAVESELECTEDCONTS**: Use this function to display the selected contingencies formatted for inclusion in a contingency def
+- **SAVESUBSYSTEMS**: Use this function to generate a list of participating subsystems in a format which can be read back 
+- **SAVEXCHGFILE**: Use this function to list all excluded constraints and contingencies in a form suitable for capturin
+- **SCAL**: This API routine is obsolete. It has been replaced by the API routine  scal_4 . Use this API to unif
+- **SCAL_2**: This API routine is obsolete. It has been replaced by the API routine  scal_4 . Use this API routine
+- **SCAL_3**: This API routine is obsolete. It has been replaced by the API routine  scal_4 . Use this API routine
+- **SCAL_4**: Use this API routine to uniformly increase or decrease any or all specified bus quantities for a spe
+- **SCEDANALYSIS**: Use this function to determine a generation pattern to minimize generation cost or remove branch ove
+- **SCEQ**: Use this API to construct network equivalents of the positive and zero sequence networks and calcula
+- **SCGR**: This API routine is obsolete. It has been replaced by the API routine  ascc_2 . This API no longer p
+- **SCMU**: This API routine is obsolete. It has been replaced by the API routine  scmu_2 . Use this API to calc
+- **SCMU_2**: Use this API to calculate simultaneous unbalances. It must be called once with APIOPT set to 1, once
+- **SCOP**: Use this API to tabulate unbalanced fault solution output. It gives fault currents arriving at a bus
+- **SELECTACTIVECONTS**: Use this function to select only active contingencies. This API routine was first introduced in rele
+- **SELECTALLCONTS**: Use this function to select ALL contingencies to report. This API routine was first introduced in re
+- **SELECTCOMPLEXCONTS**: Use this function to select only complex (not single branch opening) contingencies. This API routine
+- **SELECTCONVERGECONTS**: Use this function to select only contingencies that did converge. This API routine was first introdu
+- **SELECTDISABLEDCONTS**: Use this function to select only contingencies disabled due to data errors. This API routine was fir
+- **SELECTEXCLUDEDCONTS**: Use this function to select only user excluded contingencies. This API routine was first introduced 
+- **SELECTGENCONTS**: Use this function to select only contingencies with generation adjustments. This API routine was fir
+- **SELECTHISEVCONTS**: Use this function to select only contingencies with higher severity index. This API routine was firs
+- **SELECTIMBALANCECONTS**: Use this function to select only imbalanced contingencies (load+gener+losses) to report. This API ro
+- **SELECTISLANDCONTS**: Use this function to select only contingencies causing separations. This API routine was first intro
+- **SELECTLOADCONTS**: Use this function to select only contingencies with load adjustments. This API routine was first int
+- **SELECTLOSEVCONTS**: Use this function to select only contingencies with lower severity index. This API routine was first
+- **SELECTNOTCONVERGECONTS**: Use this function to select only contingencies that did not converge. This API routine was first int
+- **SELECTNOVIOLCONTS**: Use this function to select only contingencies without violations. This API routine was first introd
+- **SELECTSINGLEBRANCHCONTS**: Use this function to select only single branch contingencies opening without islands. This API routi
+- **SELECTSPECIFICCONTS**: Use this function to select only specified contingencies. This API routine was first introduced in r
+- **SELECTVIOLCONTS**: Use this function to select only contingencies with violations. This API routine was first introduce
+- **SENSITIVITY_FLOW**: This API is used to calculate sensitivity factors of a branch flow to MW power at buses, MW power at
+- **SENSITIVITY_FLOWS**: This API is used to calculate sensitivity factors of flows on the branches in a subsystem to MW powe
+- **SENSITIVITY_INTERFACE**: This API is used to calculate sensitivity factors of an interface flow to MW power at buses, MW powe
+- **SENSITIVITY_VOLTAGE**: This API is used to calculate sensitivity factors of a bus voltage to MW and MVar power at buses, MW
+- **SENSITIVITY_VOLTAGES**: This API is used to calculate sensitivity factors of bus voltages in a subsystem to MW and MVar powe
+- **SEQD**: This API routine is obsolete. It has been replaced by the API routine  seqd_2 . Use this API to fact
+- **SEQD_2**: Use this API routine to factorize the sequence matrices in preparation for unbalanced fault calculat
+- **SEQUENCE_NETWORK_SETUP**: Use this API to specify or return the option to enable or disable automatic fault analysis sequence 
+- **SEQ_3_WIND_GROUNDING_DATA**: Use this API to modify the zero sequence grounding data of an existing three-winding transformer in 
+- **SEQ_3_WIND_WINDING_DATA**: Use this API to modify the zero sequence impedance data of one winding of an existing three-winding 
+- **SEQ_BRANCH_DATA**: This API routine is obsolete. It has been replaced by the API routine  seq_branch_data_3 . Use this 
+- **SEQ_BRANCH_DATA_3**: Use this API to modify the zero sequence data of an existing non-transformer branch in the working c
+- **SEQ_BUS_DATA**: Bus load sequence data is now accessible as load sequence data. Use this API routine to modify the s
+- **SEQ_FIXED_SHUNT_DATA**: Use this API to modify the zero sequence data of an existing fixed bus shunt in the working case (se
+- **SEQ_INDUCTION_MACH_DATA**: This API routine is obsolete. It has been replaced by the API routine  seq_induction_mach_data_2 . U
+- **SEQ_INDUCTION_MACH_DATA_2**: Use this API routine to modify the sequence data of an existing induction machine in the working cas
+- **SEQ_LOAD_DATA**: Use this API routine to modify the sequence data of an existing load in the working case (see PSSE P
+- **SEQ_MACHINE_DATA**: This API routine is obsolete. It has been replaced by the API routine  seq_machine_data_3 . Use this
+- **SEQ_MACHINE_DATA_3**: This API routine is obsolete. It has been replaced by the API routine  seq_machine_data_4 . Use this
+- **SEQ_MACHINE_DATA_4**: Use this API routine to modify the sequence data of an existing machine in the working case (see PSS
+- **SEQ_MACHINE_NCS_DATA**: Use this API routine to modify a machine's existing non-conventional source fault current contributi
+- **SEQ_MACHINE_NCS_DATA_PURG**: Use this API routine to delete a machine's existing non-conventional source fault current contributi
+- **SEQ_MUTUAL_DATA**: Use this API to modify existing zero sequence mutual impedance data in the working case or to add a 
+- **SEQ_NCS_FLT_CNTRB_CHNG**: This API routine was first introduced in release 34.0.0.
+- **SEQ_NCS_FLT_CNTRB_DATA**: This API routine is obsolete. It has been replaced by the API routines SEQ_NCS_TABLE_DATA and SE- Q_
+- **SEQ_NCS_FLT_CNTRB_PURG**: This API routine is obsolete. It has been replaced by the API routine  SEQ_MACHINE_NCS_DATA_PURG . T
+- **SEQ_NCS_TABLE_DATA**: Use this API to modify the data of an existing non-conventional source fault contribution table in t
+- **SEQ_NCS_TABLE_ONEPT**: Use this API to modify the one data point of an existing non-conventional source fault contribution 
+- **SEQ_NCS_TABLE_PURG**: Use this API to delete an existing non-conventional source fault contribution table from the working
+- **SEQ_NCS_TABLE_PURG_ONEPT**: Use this API to delete specified data point in an existing non-conventional source fault contributio
+- **SEQ_NCS_TABLE_TYPE**: Use this API to get NCS table type. This API routine was first introduced in release 35.2.0.
+- **SEQ_SWITCHED_SHUNT_DATA**: This API routine is obsolete. It has been replaced by the API routine  SEQ_SWITCHED_SHUNT_DATA_3 . U
+- **SEQ_SWITCHED_SHUNT_DATA_3**: Use this API to modify the zero sequence data of an existing switched shunt in the working case (see
+- **SEQ_THREE_WINDING_DATA**: This API routine is obsolete. It has been replaced by the API routine  seq_three_winding_data_3 . Us
+- **SEQ_THREE_WINDING_DATA_3**: Use this API to modify the zero sequence data of an existing three-winding transformer in the workin
+- **SEQ_TWO_WINDING_DATA**: This API routine is obsolete. It has been replaced by the API routine  seq_two_winding_data_3 . Use 
+- **SEQ_TWO_WINDING_DATA_3**: Use this API to modify the zero sequence data of an existing two-winding transformer in the working 
+- **SETEXCLUDEDBRANCHES**: Use this function to exclude branches by from bus, to bus and exclusion option. This API routine was
+- **SETEXCLUDEDCONTINGENCIES**: Use this function to exclude contingencies by contingency ID. This API routine was first introduced 
+- **SETEXCLUDEDFLOWGATES**: Use this function to exclude flowgates by flowgate ID This API routine was first introduced in relea
+- **SETEXCLUDEDINTERFACES**: Use this function to exclude interfaces by interface ID and exclusion option This API routine was fi
+- **SETEXCLUDEDVOLTAGEBUSES**: Use this function to exclude Voltage Buses by bus ID and exclusion option This API routine was first
+- **SET_ANGLE**: This section describes the routines that can set the current values of internal variables. For those
+- **SET_BSWICH**: Use this API to set the actual total shunt admittance presently switched on at the bus in MVA. This 
+- **SET_CDGNFR**: Use this API to set the distributed generation load quantities in pu of system MVA. This API routine
+- **SET_CFDLFR**: Use this API to set the complex (gross) constant power, current and admittance loads in p.u. of syst
+- **SET_CHNFIL_TYPE**: Use this API to set/Get the channel output file type (extended type or not). This API routine was fi
+- **SET_CHRICN**: Use this API to set the used to stored character ICON (sized to as many as number of ICONs used by a
+- **SET_CLODFR**: Use this API to set the complex (net) constant power, current and admittance loads in p.u. of system
+- **SET_CON**: Use this API to set the real (floating point) model data. This API routine was first introduced in r
+- **SET_CON_DSCRPT**: Use this API to set the con_dscrpt. This API routine was first introduced in release 36.0.0.
+- **SET_CURNT**: Use this API to set the current injection at a bus. This API routine was first introduced in release
+- **SET_DISABLE_RUN**: Use this API to enable or disable the simulation option setting that precludes dynamic simulation ru
+- **SET_DSTATE**: Use this API to set the derivative of state variable. This API routine was first introduced in relea
+- **SET_ECOMP**: Use this API to set the ecomp. This API routine was first introduced in release 36.0.0.
+- **SET_EFD**: Use this API to set the efd. This API routine was first introduced in release 36.0.0.
+- **SET_ETERM**: Use this API to set the eterm. This API routine was first introduced in release 36.0.0.
+- **SET_FCTREF**: Use this API to set the fctref. This API routine was first introduced in release 36.0.0.
+- **SET_FREQ_RELAY_V_THRESH**: This API is used to set voltage threshold for use in frequency relay models. This API routine was fi
+- **SET_GB**: Use this API to set the negative reciprocal of the actual branch or transformer impedance in p.u. of
+- **SET_GBLINE**: Use this API to set the negative reciprocal of the nominal ac line impedance. This API routine was f
+- **SET_GENANG**: This API routine is obsolete. It has been replaced by the API routine  set_genang_2 . Use this API t
+- **SET_GENANG_2**: This API routine is obsolete. It has been replaced by the API routine  set_genang_3 . Use this API t
+- **SET_GENANG_3**: Use this API to enable or disable the simulation option setting that scans for generators for which 
+- **SET_GENANG_SUBSYS_FLAG**: Use this API api for get/set the flag that is used for the subsystem defintion for performing scan f
+- **SET_GENPWR**: Use this API to enable or disable the simulation option setting that scans for generators for which 
+- **SET_GENSPDEV**: Use this API to enable or disable the simulation option setting that scans for generators for which 
+- **SET_GENSPDEV_SUBSYS_FLAG**: Use this API api for get/set the flag that is used for the subsystem defintion for performing scans 
+- **SET_GREF**: Use this API to set the gref. This API routine was first introduced in release 36.0.0.
+- **SET_ICON**: Use this API to set the Integer constants. This API routine was first introduced in release 36.0.0.
+- **SET_ICON_DSCRPT**: Use this API to set the icon_dscrpt. This API routine was first introduced in release 36.0.0.
+- **SET_IMARYS**: Use this API to set the imarys. This API routine was first introduced in release 36.0.0.
+- **SET_IMCCNX**: Use this API to set the imccnx. This API routine was first introduced in release 36.0.0.
+- **SET_IMELTRQ**: Use this API to set the imeltrq. This API routine was first introduced in release 36.0.0.
+- **SET_IMLDTRQ**: Use this API to set the imldtrq. This API routine was first introduced in release 36.0.0.
+- **SET_IMSPARE**: Use this API to set the imspare. This API routine was first introduced in release 36.0.0.
+- **SET_IMTPLOD**: Use this API to set the imtplod. This API routine was first introduced in release 36.0.0.
+- **SET_IMTQLOD**: Use this API to set the imtqlod. This API routine was first introduced in release 36.0.0.
+- **SET_INPUT_DEV**: Use this API to set the terminal input device to a file. This API routine was first introduced in re
+- **SET_INTICN**: Use this API to set the scartch memory location for storing integer data (sized to as many as number
+- **SET_ISORCE**: Use this API to set the machine complex Norton current source (p.u. of system MVA) . This API routin
+- **SET_KPAUSE**: Use this API to set the KPAUSE. This API routine was first introduced in release 36.0.0.
+- **SET_KTRIP**: Use this API to set the KTRIP. This API routine was first introduced in release 36.0.0.
+- **SET_LCREF**: Use this API to set the lcref. This API routine was first introduced in release 36.0.0.
+- **SET_LDDGNFL**: Use this API to set the DER status on the load record. This API routine was first introduced in rele
+- **SET_LDSTAT**: Use this API to set the load status. This API routine was first introduced in release 36.0.0.
+- **SET_LOAD_MODEL_THRESH**: This API is used to set the MW, P over Q, and load bus voltage thresholds for load models. This API 
+- **SET_MACBLKD**: Use this API to set the macblkd. This API routine was first introduced in release 36.0.0.
+- **SET_MCARYS**: Use this API to set the mcarys. This API routine was first introduced in release 36.0.0.
+- **SET_MCSTAT**: Use this API to set the machine staus. This API routine was first introduced in release 36.0.0.
+- **SET_MDC**: Use this API to set the two terminal dc line control mode: 0 = blocked, 1 = power, 2 = current. This
+- **SET_MODEL_DEBUG_OUTPUT_FLAG**: Use this API to enable or disable the simulation option setting for dynamic model debug output. This
+- **SET_NETFRQ**: Use this API to enable or disable the simulation option setting that models the frequency dependence
+- **SET_NEXT_CHANNEL**: Use this API to assign the next available channel index value. This API routine was first introduced
+- **SET_NEXT_ICON**: Use this API to assign the next available ICON index value. This API routine was first introduced in
+- **SET_NEXT_VAR**: Use this API to assign the next available VAR index value. This API routine was first introduced in 
+- **SET_NINTEG**: Use this API to set the NINTEG. This API routine was first introduced in release 36.0.0.
+- **SET_NLWTRB**: Use this API to set the nlwtrb. This API routine was first introduced in release 36.0.0.
+- **SET_NUMLOD**: Use this API to set the numlod. This API routine was first introduced in release 36.0.0.
+- **SET_NUMSWS**: Use this API to set the numsws. This API routine was first introduced in release 36.0.0.
+- **SET_NUMTRM**: Use this API to set the bus array index. This API routine was first introduced in release 36.0.0.
+- **SET_OEL_ACTIVE**: Use this API to set the oel_active. This API routine was first introduced in release 36.0.0.
+- **SET_OLDERV**: Use this API to set the earlier value of derivative of state variable. This API routine was first in
+- **SET_OPF_REPORT_SUBSYSTEM**: Use this API to define the subsystem to be used when producing the opf output report. The records co
+- **SET_OSSCAN**: Use this API to enable or disable the simulation option setting that scans for out-of-step condition
+- **SET_OSSCAN_2**: This API routine is obsolete. It has been replaced by the API routine  SET_OSSCAN_2 . Use this API t
+- **SET_OSSCAN_SUBSYS_FLAG**: Use this API api for get/set the flag that is used for the subsystem defintion for performing scans 
+- **SET_PELEC**: Use this API to set the pelec. This API routine was first introduced in release 36.0.0.
+- **SET_PHSVLT**: Use this API to set the PHSVLT. This API routine was first introduced in release 36.0.0.
+- **SET_PMAXMCD**: Use this API to set the pmaxmcd. This API routine was first introduced in release 36.0.0.
+- **SET_PMECH**: Use this API to set the pmech. This API routine was first introduced in release 36.0.0.
+- **SET_PMINMCD**: Use this API to set the pminmcd. This API routine was first introduced in release 36.0.0.
+- **SET_PROGRESS_VERBOSE**: Use this API to to set the option progress message verbose value. This value is used to show or not 
+- **SET_PSANGL**: Use this API to set the transformer winding 1 phase shift angle in radians . This API routine was fi
+- **SET_QELEC**: Use this API to set the qelec. This API routine was first introduced in release 36.0.0.
+- **SET_RELANG**: Use this API to enable or disable the simulation option setting that expresses the ANGLE array relat
+- **SET_RELSCN**: Use this API to enable or disable the simulation option setting that scans branches using a generic 
+- **SET_RELSCN_SUBSYS_FLAG**: Use this API api for get/set the flag that is used for the subsystem defintion for performing scans 
+- **SET_SHNTGB**: Use this API to set the fixed shunt admittance (p.u. of system MVA). This API routine was first intr
+- **SET_SHSTAT**: Use this API to set the fixed shunt status. This API routine was first introduced in release 36.0.0.
+- **SET_SPEED**: Use this API to set the speed. This API routine was first introduced in release 36.0.0.
+- **SET_STATE**: Use this API to set the state variable. This API routine was first introduced in release 36.0.0.
+- **SET_STATE_DSCRPT**: Use this API to set the state_dscrpt. This API routine was first introduced in release 36.1.0.
+- **SET_STORE**: Use this API to set the contains information about past history of state variables. This API routine
+- **SET_SWSAUX**: Use this API to set the swsaux. This API routine was first introduced in release 36.0.0.
+- **SET_SWSCNX**: Use this API to set the swscnx. This API routine was first introduced in release 36.0.0.
+- **SET_SWSHNB**: Use this API to set the switched shunt admittance increment for each step in the block in MVA . This
+- **SET_SWSREF**: Use this API to set the swsref. This API routine was first introduced in release 36.0.0.
+- **SET_TBRATE**: Use this API to set the tbrate. This API routine was first introduced in release 36.0.0.
+- **SET_TPLOAD**: Use this API to set the tpload. This API routine was first introduced in release 36.0.0.
+- **SET_TQLOAD**: Use this API to set the tqload. This API routine was first introduced in release 36.0.0.
+- **SET_UEL_ACTIVE**: Use this API to set the uel_active. This API routine was first introduced in release 36.0.0.
+- **SET_VAR**: Use this API to set the scartch memory location for storing model floating point data. This API rout
+- **SET_VAR_DSCRPT**: Use this API to set the var_dscrpt. This API routine was first introduced in release 36.1.0.
+- **SET_VDC**: Use this API to set the multi-terminal dc line dc bus voltage. This API routine was first introduced
+- **SET_VFEOUT**: Use this API to set the vfeout. This API routine was first introduced in release 36.0.0.
+- **SET_VLTSCN**: Use this API to enable or disable the simulation option setting that scans buses for high or low val
+- **SET_VLTSCN_SUBSYS_FLAG**: Use this API api for get/set the flag that is used for the subsystem definition for performing scans
+- **SET_VOEL**: Use this API to set the voel. This API routine was first introduced in release 36.0.0.
+- **SET_VOLTAGE_DIP_CHECK**: This API is used to enable or disable the simulation option setting which scans buses for voltage di
+- **SET_VOLTAGE_REC_CHECK**: This API is used to enable or disable the simulation option setting which scans buses for voltage re
+- **SET_VOLT_VIOL_SUBSYS_FLAG**: This API is used to set the flag to denote the bus subsystem to be used for voltage violation (volta
+- **SET_VOTHSG**: Use this API to set the vothsg. This API routine was first introduced in release 36.0.0.
+- **SET_VREF**: Use this API to set the vref. This API routine was first introduced in release 36.0.0.
+- **SET_VRFDBK**: Use this API to set the vrfdbk. This API routine was first introduced in release 36.0.0.
+- **SET_VSCMDC**: Use this API to set the vscdc line dc control mode. This API routine was first introduced in release
+- **SET_VSCPAC**: Use this API to set the vscdc converter a loss coefficient (kw). This API routine was first introduc
+- **SET_VSCQAC**: Use this API to set the vscdc converter b loss coefficient (kw/amp). This API routine was first intr
+- **SET_VSCTYP**: Use this API to set the vscdc converter active power seen from ac network at cong. This API routine 
+- **SET_VUEL**: Use this API to set the vuel. This API routine was first introduced in release 36.0.0.
+- **SET_WAEROT**: Use this API to set the waerot. This API routine was first introduced in release 36.0.0.
+- **SET_WAUXSG**: Use this API to set the wauxsg. This API routine was first introduced in release 36.0.0.
+- **SET_WEQCMD**: Use this API to set the weqcmd. This API routine was first introduced in release 36.0.0.
+- **SET_WINDRP**: Use this API to set the transformer winding 1 tap ratio . This API routine was first introduced in r
+- **SET_WINDRS**: Use this API to set the transformer winding 2 tap ratio . This API routine was first introduced in r
+- **SET_WIPCMD**: Use this API to set the wipcmd. This API routine was first introduced in release 36.0.0.
+- **SET_WIQCMD**: Use this API to set the wiqcmd. This API routine was first introduced in release 36.0.0.
+- **SET_WMCARYS**: Use this API to set the wmcarys. This API routine was first introduced in release 36.0.0.
+- **SET_WNDSP1**: Use this API to set the wndsp1. This API routine was first introduced in release 36.0.0.
+- **SET_WNDSP10**: Use this API to set the wndsp10. This API routine was first introduced in release 36.0.0.
+- **SET_WNDSP2**: Use this API to set the wndsp2. This API routine was first introduced in release 36.0.0.
+- **SET_WNDSP3**: Use this API to set the wndsp3. This API routine was first introduced in release 36.0.0.
+- **SET_WNDSP4**: Use this API to set the wndsp4. This API routine was first introduced in release 36.0.0.
+- **SET_WNDSP5**: Use this API to set the wndsp5. This API routine was first introduced in release 36.0.0.
+- **SET_WNDSP6**: Use this API to set the wndsp6. This API routine was first introduced in release 36.0.0.
+- **SET_WNDSP7**: Use this API to set the wndsp7. This API routine was first introduced in release 36.0.0.
+- **SET_WNDSP8**: Use this API to set the wndsp8. This API routine was first introduced in release 36.0.0.
+- **SET_WNDSP9**: Use this API to set the wndsp9. This API routine was first introduced in release 36.0.0.
+- **SET_WPCMND**: Use this API to set the wpcmnd. This API routine was first introduced in release 36.0.0.
+- **SET_WPITCH**: Use this API to set the wpitch. This API routine was first introduced in release 36.0.0.
+- **SET_WPORDR**: Use this API to set the wpordr. This API routine was first introduced in release 36.0.0.
+- **SET_WPRATE**: Use this API to set the wprate. This API routine was first introduced in release 36.0.0.
+- **SET_WPREFPTQ**: Use this API to set the wprefptq. This API routine was first introduced in release 36.0.0.
+- **SET_WPREFWGO**: Use this API to set the wprefwgo. This API routine was first introduced in release 36.0.0.
+- **SET_WQCMND**: Use this API to set the wqcmnd. This API routine was first introduced in release 36.0.0.
+- **SET_WROTID**: Use this API to set the wrotid. This API routine was first introduced in release 36.0.0.
+- **SET_WROTIQ**: Use this API to set the wrotiq. This API routine was first introduced in release 36.0.0.
+- **SET_WROTRI**: Use this API to set the wrotri. This API routine was first introduced in release 36.0.0.
+- **SET_WROTRV**: Use this API to set the wrotrv. This API routine was first introduced in release 36.0.0.
+- **SET_WROTVD**: Use this API to set the wrotvd. This API routine was first introduced in release 36.0.0.
+- **SET_WROTVQ**: Use this API to set the wrotvq. This API routine was first introduced in release 36.0.0.
+- **SET_WTRBSP**: Use this API to set the wtrbsp. This API routine was first introduced in release 36.0.0.
+- **SET_WVLCTY**: Use this API to set the wvlcty. This API routine was first introduced in release 36.0.0.
+- **SET_XADIFD**: Use this API to set the xadifd. This API routine was first introduced in release 36.0.0.
+- **SET_ZSORCE_RECONCILE_FLAG**: Use this API to enable or disable the simulation option setting for automatic ZSORCE reconciliation.
+- **SGLACFCITC**: Use this function to calculation the effects of a Single AC FCITC Transfer This API routine was firs
+- **SGLDCFCITC**: Use this function to calculation the effects of a Single Linear FCITC Transfer This API routine was 
+- **SHNT**: Use this API to tabulate fixed and/or switched bus shunts contained in the working case. This API ro
+- **SHORT_CIRCUIT_COORDINATES**: Use this API to specify or return the option to set the fault analysis voltage and current output co
+- **SHORT_CIRCUIT_MODELING**: Use this API to specify or return the option for the fault analysis modeling setting; either normal 
+- **SHORT_CIRCUIT_UNITS**: Use this API to specify or return the option to set the fault analysis voltage and current output un
+- **SHORT_CIRCUIT_WARNING**: Use this API to specify or return the option to enable or disable the fault analysis warning option 
+- **SHORT_CIRCUIT_Z_COORDINATES**: Use this API to specify or return the option to set the fault analysis output impedance coordinates 
+- **SHORT_CIRCUIT_Z_UNITS**: Use this API to specify or return the option to set the fault analysis output impedance units to eit
+- **SHOW**: Use this API to tabulate summaries of Saved Case and/or Snapshot Files. This API routine was first i
+- **SHOWMODEL**: Use this API to display model ID. This API routine was first introduced in release 36.0.0.
+- **SHOWPARAMS**: Use this function to display all of the option parameters currently in use for any given menu in pss
+- **SHOWTABLE**: Directs a report table to output console. Use API_NAME instead to redirect report table output to th
+- **SHOWTABLEBYINDEX**: This API routine was first introduced in release 35.0.0.
+- **SHOW_MODEL_INDICIES**: Use this API to outputs starting CON, STATE, VAR and ICON indices for model DOCU output. Usage is de
+- **SHUNT**: Use this API to get the total in-service shunt admittance at bus (MVA). This API routine was first i
+- **SHUNT_CHNG**: This API routine is obsolete. It has been replaced by the API routine  shunt_chng_2 . Use this API r
+- **SHUNT_CHNG_2**: Use this API routine to modify the data of an existing fixed bus shunt in the working case (see PSSE
+- **SHUNT_DATA**: Use this API to modify the data of an existing fixed bus shunt in the working case or to add a new f
+- **SHUNT_DATA_2**: Use this API to modify the data of an existing fixed bus shunt in the working case or to add a new f
+- **SIZE**: Use this API to obtain a summary of the number of components in the working case (activity SIZE). Th
+- **SIZE_DS**: Use this API to obtain a summary of utilization in the general purpose dynamics data storage arrays 
+- **SNAP**: Use this API to save PSSE dynamics working memory into a Snapshot file. This API routine was first i
+- **SOLUTION_PARAMETERS**: This API routine is obsolete. It has been replaced by the API routine  solution_parameters_2 . Use t
+- **SOLUTION_PARAMETERS_2**: This API routine is obsolete. It has been replaced by the API routine  solution_parameters_3 . Use t
+- **SOLUTION_PARAMETERS_3**: This API routine is obsolete. It has been replaced by the API routine  solution_parameters_4 . Use t
+- **SOLUTION_PARAMETERS_4**: This API routine is obsolete. It has been replaced by the API routine  solution_parameters_5 . Use t
+- **SOLUTION_PARAMETERS_5**: Use this API to modify the power flow solution parameters in the working case (see PSSE Program Oper
+- **SOLV**: Use this API to apply the Gauss-Seidel power flow calculation. This API routine was first introduced
+- **SPCB**: Use this API to calculate positive sequence equivalents of branch unbalances. This API routine was f
+- **SPIL**: Use this API to calculate transmission interchange limits using a linear network (dc) model. This AP
+- **SPLT**: Use this API to add a bus to the working case and place a zero impedance line between bus BUS and th
+- **SQEX**: Use this API to tabulate all fault analysis data pertaining to a specified bus. This API routine was
+- **SQLI**: Use this API to tabulate the sequence data in a form suitable for problem data documentation. This A
+- **SRAIND**: Use this API to run the substation reliability analysis. It applies failure modes and affects analys
+- **STATION_2DC_BUS_TERM_CHNG**: Use this API to change the station two-term dc rectifier or inverter node terminal connection in the
+- **STATION_2DC_CONV_TERM_CHNG**: This API changes both node terminal connections of an existing two-term dc rectifier and inverter te
+- **STATION_ADJVAR_TERM_CHNG**: Use this API to change a substation OPF adjustable bus shunt node terminal connection in the working
+- **STATION_AMPOUT**: Use this API to print current within a substation. This API routine was first introduced in release 
+- **STATION_BRANCH_TERM_CHNG**: Use this API to access existing station branch terminal data in the working case. This API routine w
+- **STATION_BRANCH_TERM_MOVE**: Use this API to move one terminal node connection of a branch in the working case. The second bus ar
+- **STATION_BUILD_CONFIG**: Use this API to automatically build a general layout configuration for a bus being built within a su
+- **STATION_BUS_PURG**: This API routine was first introduced in release 34.2.0.
+- **STATION_CHNG**: Use this API to modify the data of an existing substation data in the working case. This API routine
+- **STATION_DATA**: Use this API to modify the data of an existing substation data in the working case, or to add a new 
+- **STATION_FACTS_BUS_TERM_CHNG**: Use this API to change the station FACTS device node terminal data connection in the working case. T
+- **STATION_FACTS_TERM_CHNG**: This API changes the FACTS device sending and terminal end node terminal connections. A new API, sta
+- **STATION_INDMACHINE_TERM_CHNG**: Use this API to change a substation induction machine node terminal connection in the working case. 
+- **STATION_LIST**: Use this API to list components in a substation. This API routine was first introduced in release 34
+- **STATION_LOAD_TERM_CHNG**: Use this API to access existing station load terminal data in the working case. This API routine was
+- **STATION_MACHINE_TERM_CHNG**: Use this API to change a substation machine terminal connection in the working case. This API routin
+- **STATION_MTDC_BUS_TERM_CHNG**: Use this API to change the station multi-terminal converter node terminal connection in the working 
+- **STATION_MTDC_TERM_CHNG**: This API changes both node terminal connections of an existing multi-terminal converter in the worki
+- **STATION_NODE_CHNG**: Use this API to modify the data of an existing substation node in the working case. This API routine
+- **STATION_NODE_DATA**: Use this API to modify the data of an existing substation node in the working case, or to add a new 
+- **STATION_NODE_NUMBER**: Use this API to change a node number in an existing substation. This API routine was first introduce
+- **STATION_NODE_PURG**: Use this API to delete a node in an existing substation. This API routine was first introduced in re
+- **STATION_NUMBER**: Use this API to change a substation number for an existing substation. This API routine was first in
+- **STATION_POUT**: This API routine is obsolete. It has been replaced by the API routine  station_pout_2 . Use this API
+- **STATION_POUT_2**: Use this API to print power flows within a substation. This API routine was first introduced in rele
+- **STATION_PURG**: Use this API to delete a substation and all node-breaker components within that substation from the 
+- **STATION_SHUNT_TERM_CHNG**: Use this API to change a substation fixed shunt terminal connection in the working case. This API ro
+- **STATION_SWD_CHNG**: This API routine is obsolete. It has been replaced by the API routine  station_swd_chng_2 . Use this
+- **STATION_SWD_CHNG_2**: Use this API to modify the data of an existing station switching device in the working case. This AP
+- **STATION_SWD_DATA**: This API routine is obsolete. It has been replaced by the API routine  station_swd_data_2 . Use this
+- **STATION_SWD_DATA_2**: Use this API to modify the data of an existing substation switching device in the working case, or t
+- **STATION_SWD_MBID**: Use this API to modify the circuit identifier of an existing station switching device in the working
+- **STATION_SWD_MOVE**: Use this API to move the "to" node of an existing substation switching device in the working case. T
+- **STATION_SWD_PURG**: Use this API to delete an existing substation switching device in the working case. This API routine
+- **STATION_SWS_SHUNT_TERM_CHNG**: This API routine is obsolete. It has been replaced by the API routine  station_sws_shunt_term_chng_2
+- **STATION_SWS_SHUNT_TERM_CHNG_2**: Use this API to change a substation switched shunt node terminal connection in the working case. Thi
+- **STATION_THREE_WND_TERM_CHNG**: Use this API to access existing substation three-winding transformer terminal data in the working ca
+- **STATION_THREE_WND_TERM_MOVE**: Use this API to move one terminal node connection of a three-winding transformer in the working case
+- **STATION_TREE**: Use this API routine to check the node breaker model and the consistency between node breaker and bu
+- **STATION_VSCDC_BUS_TERM_CHNG**: Use this API to change the vsc dc converter node terminal connection in the working case. This api i
+- **STATION_VSCDC_CONV_TERM_CHNG**: This API changes both node terminal connections of an existing vsc dc converter in the working case.
+- **STOP**: This API routine is obsolete. It has been replaced by the API routine  stop_2 . Use this API to end 
+- **STOP_2**: Use this API to end the operation of PSSE. This API routine was first introduced in release 32.0.0.
+- **STRT**: This API routine is obsolete. It has been replaced by the API routine  strt_2 . Use this API to init
+- **STRT_2**: This API routine is the second release of the dynamic simulation initialization function. Use this A
+- **SUBS**: Use this API to summarize conditions in the working case by tabulating the conditions at each swing 
+- **SUBSYSTEMS**: Use this function to generate a subsystem report. This API routine was first introduced in release 3
+- **SUMMARYCONTINGENCIES**: Use this function to display a summary of the selected contingencies. This API routine was first int
+- **SWCAP**: Use this API to simulate time delay. Usage is described in the Model Functions Chapter of the Model 
+- **SWD_RATING_CHNG**: Use this API to modify the description or rating 1 thru 12 in the switching device rating table spec
+- **SWD_RATING_DATA**: Use this API to add and modify the description or rating 1 thru 12 in the existing switching device 
+- **SWD_RATING_DEFAULT**: Use this API to specify or return the current default swditching device rating set. This API routine
+- **SWD_RATING_NAME_SET**: Use this API to change the names, types, units and descriptions for a particular switching device ra
+- **SWINGBUSES**: Use this function to a report of swing buses. This API routine was first introduced in release 35.0.
+- **SWITCHED_SHUNT_ADJUSTMENT**: Use this API to specify or return the option to enable or disable switched shunt adjustment. This AP
+- **SWITCHED_SHUNT_CHNG_3**: This API routine is obsolete. It has been replaced by the API routine  switched_shunt_chng_4 . Use t
+- **SWITCHED_SHUNT_CHNG_4**: This API routine is obsolete. It has been replaced by the API routine  switched_shunt_chng_5 . Use t
+- **SWITCHED_SHUNT_CHNG_5**: This API routine is obsolete. It has been replaced by the API routine  switched_shunt_chng_6 . Use t
+- **SWITCHED_SHUNT_CHNG_6**: Use this API routine to modify the data of an existing switched shunt in the working case (see PSSE 
+- **SWITCHED_SHUNT_DATA**: This API routine is obsolete. It has been replaced by the API routine  switched_shunt_data_3 . Use t
+- **SWITCHED_SHUNT_DATA_3**: This API routine is obsolete. It has been replaced by the API routine  switched_shunt_data_4 . Use t
+- **SWITCHED_SHUNT_DATA_4**: This API routine is obsolete. It has been replaced by the API routine  switched_shunt_data_5 . Use t
+- **SWITCHED_SHUNT_DATA_5**: This API routine is obsolete. It has been replaced by the API routine  switched_shunt_data_6 . Use t
+- **SWITCHED_SHUNT_DATA_6**: Use this API to modify the data of an existing switched shunt in the working case or to add a new sw
+- **SWSLIST**: Use this API to list switched shunt models connected to subsystem buses along with their storage loc
+- **SWSMOD_PACK**: Use this API to remove entries that are marked as unused from the switched shunt model connection ta
+- **SWSMOD_REMOVE**: This API routine is obsolete. It has been replaced by the API routine  swsmod_remove_2 . Use this AP
+- **SWSMOD_REMOVE_2**: Use this API to remove the switched shunt model from a specified switched shunt. This API routine wa
+- **SWSMOD_STATUS**: This API routine is obsolete. It has been replaced by the API routine  swsmod_status_2 . Use this AP
+- **SWSMOD_STATUS_2**: Use this API to change the status of the switched shunt model at a specified switched shunt device. 
+- **SWSMOD_UNCONNECTED**: Use this API to list or remove from dynamics working memory those switched shunt models that are as-
+- **SWSMOD_USER**: Use this API to list user-written switched shunt model definitions or to remove user-written switche
+- **SWSSTAT**: Use this API to get the switched shunt status, true if in-service. This API routine was first introd
+- **SYSTEM_SWD_CHNG**: This API routine is obsolete. It has been replaced by the API routine  system_swd_chng_2 . Use this 
+- **SYSTEM_SWD_CHNG_2**: Use this API to modify the data of an existing system switching device in the working case, or to ad
+- **SYSTEM_SWD_DATA**: This API routine is obsolete. It has been replaced by the API routine  system_swd_data_2 . Use this 
+- **SYSTEM_SWD_DATA_2**: Use this API to add or modify the data of an existing system switching device in the working case, o
+- **TAP_ADJUSTMENT**: Use this API to specify or return the option for the default tap adjustment setting; either disabled
+- **TEXT**: This API does nothing. Its purpose is to provide recordable documentation. This API routine was firs
+- **TFLG**: Use this API to set or reset the adjustment control mode flags for all automatically adjustable tran
+- **THREE_WINDING_DATA**: This API routine is obsolete. It has been replaced by the API routines three_wnd_impedance_data and 
+- **THREE_WND_IMPEDANCE_DATA**: This API routine is obsolete. It has been replaced by the API routine  three_wnd_imped_data_3 . Use 
+- **THREE_WND_IMPED_CHNG_3**: This API routine is obsolete. It has been replaced by the API routine  three_wnd_imped_chng_4 . Use 
+- **THREE_WND_IMPED_CHNG_4**: Use this API routine to modify the impedance data of an existing three-winding transformer in the wo
+- **THREE_WND_IMPED_DATA_3**: This API routine is obsolete. It has been replaced by the API routine  three_wnd_imped_data_4 . Use 
+- **THREE_WND_IMPED_DATA_4**: Use this API routine to modify the impedance data of an existing three-winding transformer in the wo
+- **THREE_WND_WINDING_DATA**: This API routine is obsolete. It has been replaced by the API routine  three_wnd_winding_data_3 . Us
+- **THREE_WND_WINDING_DATA_3**: This API routine is obsolete. It has been replaced by the API routine  three_wnd_winding_data_4 . Us
+- **THREE_WND_WINDING_DATA_4**: This API routine is obsolete. It has been replaced by the API routine  three_wnd_winding_data_5 . Us
+- **THREE_WND_WINDING_DATA_5**: Use this API to modify the data of one winding of an existing three-winding transformer in the worki
+- **TIES**: Use this API to tabulate the flows on all area tie lines, with tie flows grouped by area. This API r
+- **TIEZ**: Use this API to tabulate the flows on all zone tie lines, with tie flows grouped by zone. This API r
+- **TIME**: Use this API to tabulate timing statistics. This API routine was first introduced in release 29.0.0.
+- **TLST**: Use this API to tabulate those transformers in the working case where off-nominal turns ratio or pha
+- **TLTG**: Use this API to calculate transmission interchange limits using a linear network (dc) model. This AP
+- **TPCH**: Use this API to check the adjustment data associated with voltage or flow controlling transformers. 
+- **TRANSACTION_ADD_MOD**: Use this API to add or modify transaction event data in PSSE working memory. This API routine was fi
+- **TRANSACTION_DELETE**: Use this API to delete a transaction event from PSSE working memory. This API routine was first intr
+- **TRANSFER_CHNG**: Use this API routine to modify the data of an inter-area transfer in the working case (see PSSE Prog
+- **TRANSFER_DATA**: Use this API routine to modify the data of an inter-area transfer in the working case, or to add a n
+- **TRANSFORMER_PERCENT_UNITS**: Use this API to specify or return the option to set the transformer percent units to either MVA or c
+- **TRANSMISSION_LINE_UNITS**: Use this API to to specify or return the option set the transmission line units to either per unit o
+- **TREE**: Use this API to check for the existence of in-service ac islands that do not contain a Type 3 (swing
+- **TRIG_VOLT_VIOLATION_CHECK**: This API is used to trigger voltage violation (voltage recovery, voltage dip) checks. This API routi
+- **TRP3WT**: Use this API to trip 3-winding transformer. This API routine was first introduced in release 36.0.0.
+- **TSPF**: Use this API to run the time series power flow solution. This API routine was first introduced in re
+- **TSPF_CHANNEL_CHNG**: Use this API to select time series power flow Cchannels. This API routine was first introduced in re
+- **TSPF_CHANNEL_DATA**: Use this API to select time series power flow Cchannels. This API routine was first introduced in re
+- **TSPF_OUTPUT_PMATRIX**: Use this API to output the profile curves within one profile set in the matrix format. This API rout
+- **TSPF_OUTPUT_PMATRIX_2**: Use this API to output the profile curves within one profile set in the matrix format. This API rout
+- **TSPF_PROFILECURVESET_CHNG**: Use this API routine to modify the data of an existing Time Series Power Flow profile curve set. Thi
+- **TSPF_PROFILECURVESET_DATA**: Use this API routine to modify the data of an existing Time Series Power Flow profile curve set, or 
+- **TSPF_PROFILEDATA_CHNG**: Use this API routine to modify the data of an existing Time Series Power Flow profile curve value. T
+- **TSPF_PROFILEDATA_DATA**: Use this API routine to modify the data of an existing Time Series Power Flow profile curve value, o
+- **TSPF_PROFILE_CHNG**: Use this API routine to modify the data of an existing Time Series Power Flow profile. This API rout
+- **TSPF_PROFILE_DATA**: Use this API routine to modify the data of an existing Time Series Power Flow profile, or to add a n
+- **TTDCAUXMOD_REMOVE**: Use this API to remove an auxiliary signal model from the specified injection point of the designate
+- **TTDCAUXMOD_STATUS**: Use this API to change the status of the auxiliary signal model at the specified injection point of 
+- **TTDCLMOD_REMOVE**: Use this API to remove the two-terminal dc line model from a specified two-terminal dc line. This AP
+- **TTDCLMOD_STATUS**: Use this API to change the status of the two-terminal dc line model at a specified two-terminal end 
+- **TWO_TERMINAL_DC_LINE_CHNG**: Use this API routine to modify the link data of an existing two-terminal dc line in the working case
+- **TWO_TERMINAL_DC_LINE_DATA**: Use this API routine to modify the link data of an existing two-terminal dc line in the working case
+- **TWO_TERM_DC_CONVERTER_DATA_3**: Use this API to modify the data of a dc converter of an existing two-terminal dc line in the working
+- **TWO_TERM_DC_CONVR_DATA**: This API routine is obsolete. It has been replaced by the API routine  two_term_dc_converter_data_3 
+- **TWO_WINDING_CHNG_4**: This API routine is obsolete. It has been replaced by the API routine  two_winding_chng_5 . Use this
+- **TWO_WINDING_CHNG_5**: This API routine is obsolete. It has been replaced by the API routine  two_winding_chng_6 . Use this
+- **TWO_WINDING_CHNG_6**: Use this API routine to modify the data of an existing two-winding transformer in the working case (
+- **TWO_WINDING_DATA**: This API routine is obsolete. It has been replaced by the API routine  two_winding_data_3 . Use this
+- **TWO_WINDING_DATA_3**: This API routine is obsolete. It has been replaced by the API routine  two_winding_data_4 . Use this
+- **TWO_WINDING_DATA_4**: This API routine is obsolete. It has been replaced by the API routine  two_winding_data_5 . Use this
+- **TWO_WINDING_DATA_5**: This API routine is obsolete. It has been replaced by the API routine  two_winding_data_6 . Use this
+- **TWO_WINDING_DATA_6**: Use this API to modify the data of an existing two-winding transformer in the working case, or to ad
+- **TYSL**: Use this API to run switching study network solutions. This API routine was first introduced in rele
+- **UEL2CUDM**: Use this API to calls the PSSE model UEL2C. Usage is described in the Model Functions Chapter of the
+- **USER**: Use this API to run the user-written activity, subroutine USERAC. This API routine was first introdu
+- **USE_DUAL_CRITERIA**: Use this API to set or return the value of the OPF solution option to apply the power flow mismatch 
+- **USE_EMERGENCY_FLOW_LIMITS**: Use this API to set or return the value of the OPF solution option to impose the emergency flow limi
+- **USE_EMERGENCY_VOLT_LIMITS**: Use this API to set or return the value of the OPF solution option to impose the emergency bus volta
+- **VAMM**: Use this API to tabulate the vector absolute MW-mile report. This API routine was first introduced i
+- **VAMO**: Use this API to tabulate the vector absolute MW-ohm report. This API routine was first introduced in
+- **VCHK**: Use this API to tabulate those buses where voltage magnitude is outside a specified range. This API 
+- **VIOLSELCONTINGENCIES**: Use this function to report the violations by selected contingencies. This API routine was first int
+- **VOLTAGE_DROOP_CHNG**: Use this API routine to modify the voltage droop control in the working case(see PSSE Program Operat
+- **VOLTAGE_DROOP_DATA**: Use this API routine to modify the voltage droop control in the working case, or to add a new voltag
+- **VOLTAGE_INPUT**: Use this API to specify or return the voltage input option setting; either per unit or kV. This API 
+- **VOLTAGE_OUTPUT**: Use this API to specify or return the voltage output option setting; either per unit or kV. This API
+- **VSC_DC_CONVERTER_DATA**: This API routine is obsolete. It has been replaced by the API routine  vsc_dc_converter_data_3 . Use
+- **VSC_DC_CONVERTER_DATA_3**: Use this API to modify the data of a dc converter of an existing VSC dc line in the working case (se
+- **VSC_DC_LINE_CHNG**: Use this API routine to modify the link data of an existing VSC dc line in the working case (see PSS
+- **VSC_DC_LINE_DATA**: Use this API routine to modify the link data of an existing VSC dc line in the working case, or to a
+- **VSDCAUXMOD_REMOVE**: Use this API to remove an auxiliary signal model from the specified injection point of the designate
+- **VSDCAUXMOD_STATUS**: Use this API to change the status of the auxiliary signal model at the specified injection point of 
+- **VSDCLMOD_REMOVE**: Use this API to remove the VSC dc line model from a specified VSC dc line. This API routine was firs
+- **VSDCLMOD_STATUS**: Use this API to change the status of the VSC dc line model at a specified VSC dc line. This API rout
+- **VSMO**: Use this API to tabulate the vector MW-ohm report. This API routine was first introduced in release 
+- **WNLIST**: Use this API to list wind models connected to subsystem buses along with their storage locations in 
+- **WNMOD_CONSISTENCY**: Use this API to check consistency among the renewable machine related models referenced at each ma- 
+- **WNMOD_PACK**: Use this API to remove entries that are marked as unused from the wind model connection tables and t
+- **WNMOD_REMOVE**: Use this API to remove a renewable machine related model of a designated type from a specified renew
+- **WNMOD_STATUS**: Use this API to change the status of a renewable machine related model of a designated type at a spe
+- **WNMOD_UNCONNECTED**: Use this API to list or remove from dynamics working memory those renewable machine related models t
+- **WNMOD_USER**: Use this API to list user-written renewable machine model definitions or to remove user-written rene
+- **WRITECAPCURVES**: Use this API to write the capability curve data in the working case in the form of a Capability Curv
+- **WRITEEXCLUDES**: Use this function to write all excluded constraints and contingencies. This API routine was first in
+- **WRITERAWDATA**: Use this function to WRITE a PSSE RAW case file from the current MUST data. This API routine was fir
+- **WRITERAWVERSION**: Use this API to replicate the working case in the form of power flow raw data file compatible with P
+- **WRITERAWX**: Use this API to write an extended raw data file from data in the current working case. This API rout
+- **WRITERAWXSUBSYS**: Use this API to write an extended raw data file from data in the current working case, specifying a 
+- **WRITESEQVERSION**: This API routine is obsolete. It has been replaced by the API routine  writeseqversion_2 . Use this 
+- **WRITESEQVERSION_2**: Use this API to replicate the working case in the form of a network sequence data file compatible wi
+- **WRITE_OPF_OPTIONS_FILE**: Use this API to save the PSSE OPF solution option settings to the PSSOPF.OPT file. This API routine 
+- **WRITE_OPTIONS_FILE**: Use this API to save the present values of the PSSE program option settings to the file psse.opt. Th
+- **WSHOUT_MODE1**: Use this API to get the WASH-OUT BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model Func-
+- **WSHOUT_MODE2**: Use this API to get the WASH-OUT BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model Func-
+- **WSHOUT_MODE3**: Use this API to get the WASH-OUT BLOCK (IEEE Std. 421.5 2005). Usage is described in the Model Func-
+- **XEQV**: Use this API to build an electrical equivalent of the portion of the working case outside of a speci
+- **ZONE**: This API routine is obsolete. It has been replaced by the API routine  zone_2 . Use this API to tabu
+- **ZONEBUBBLE**: Use this function to update values for the Zone Bubble Diagram. This API routine was first introduce
+- **ZONESINAREAS**: Use this function to a report of zones in areas. This API routine was first introduced in release 35
+- **ZONESUMMARY**: Use this function to generate an zone summary report. This API routine was first introduced in relea
+- **ZONE_2**: Use this API to tabulate zone totals by zone. This API routine was first introduced in release 32.0.
+- **ZONE_AREA**: Use this API to tabulate zone totals by zone, along with subtotals by area. This API routine was fir
+- **ZONE_DATA**: Use this API to modify zone data in the working case (see PSSE Program Operation Manual, Zone Data).
+- **ZONM**: This API routine is obsolete. It has been replaced by the API routine  zonm_2 . Use this API to reas
+- **ZONM_2**: Use this API routine to reassign the buses, loads and/or induction machines in a specified subsystem
+- **ZSYS**: Use this API to define a zone subsystem. This API routine was first introduced in release 30.0.0.
+- **ZSYSDEF**: Use this API to set the definition of an zone subsystem. This can be used to toggle a particular zon
+- **ZSYSINIT**: Use this API to initialize or re-initialize a zone subsystem. This API routine was first introduced 
